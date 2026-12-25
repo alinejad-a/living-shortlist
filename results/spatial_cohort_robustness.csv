@@ -1,0 +1,6 @@
+variant,measurements,shortlist,fewer_pct_mean,fewer_pct_min,fewer_pct_max,final_top_rejected_at_100_pct,number_one_rejected_at_100_pct
+As shown on the page,144,15,4.55,3.57,5.58,66.45,46.6
+Shortlist of 10,144,10,3.9,0.0,8.03,70.44,54.6
+Shortlist of 25,144,25,5.26,3.95,6.22,56.02,33.6
+Another random seed,144,15,7.64,2.96,16.67,68.03,47.4
+"Tumour and stroma only, no border, shortlist of 10",72,10,4.25,1.79,6.56,60.6,43.0

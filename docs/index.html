@@ -1,0 +1,958 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Living shortlist</title>
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{ /* layout: headline numbers on top, then four tabs: which patient next, rejected targets, the evidence on three cohorts, and a forecast for the reader's own cohort. Single dark theme by choice: it matches the carousel this demo belongs to. */
+  --ground:#0F1419; --panel:#171D25; --line:#2A3441; --text:#EEF2F6; --muted:#9AA7B5; --soft:#C4CDD8;
+  --good:#4CC38A; --bad:#FF8A7A; --data:#E8B84A; --method:#8FB8FF;
+  --display:"Space Grotesk",system-ui,sans-serif; --body:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif; --mono:"JetBrains Mono",ui-monospace,Menlo,monospace;
+  color-scheme:dark }
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--ground);color:var(--text);font:15px/1.55 var(--body)}
+h1,h2,h3{font-family:var(--display);text-wrap:balance;margin:0}
+.mono,code{font-family:var(--mono);font-size:.9em}
+a{color:var(--method)}
+button,input,select{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--method);outline-offset:2px}
+.eyebrow{font:500 12px/1.3 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.num{font-variant-numeric:tabular-nums}
+.page{max-width:1180px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
+/* first visit: the header shows at once, the rest waits for data.js behind a spinner */
+#loading{display:none}
+body.loading main,body.loading footer,body.loading .tiles,body.loading .pricebar,body.loading .tabbar{display:none}
+body.loading #loading{display:flex;flex-direction:column;align-items:center;gap:8px;padding:72px 20px 110px;text-align:center}
+#loading .spin{width:34px;height:34px;margin-bottom:8px;border-radius:50%;border:3px solid var(--line);border-top-color:var(--good);animation:spin .9s linear infinite}
+#loading b{font:600 17px/1.3 var(--display)}
+#loading span{color:var(--muted);max-width:46ch}
+#loading.failed .spin{display:none}
+@keyframes spin{to{transform:rotate(360deg)}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body class="loading">
+
+<style>
+.top{padding:30px 0 26px;border-bottom:1px solid var(--line)}
+.top h1{font-size:clamp(28px,3.8vw,42px);line-height:1.1;margin:12px 0 10px;max-width:22ch}
+.top h1 em{font-style:normal;color:var(--good)}
+.top p{max-width:70ch;color:var(--soft);margin:0}
+.tiles{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:22px}
+@media (max-width:980px){.tiles{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:480px){.tiles{grid-template-columns:minmax(0,1fr)}}
+.tile{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:14px 16px}
+.tile b{display:block;font:600 30px/1.1 var(--display)}
+.tile span{display:block;color:var(--muted);font-size:13px;margin-top:4px}
+.tile.one b{color:var(--good)} .tile.two b{color:var(--data)}
+.pricebar{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;margin-top:16px;font-size:13.5px;color:var(--soft)}
+.pricebar input{width:104px}
+input[type=number],select{background:var(--panel);border:1px solid var(--line);border-radius:7px;padding:6px 9px;color:var(--text)}
+.tabbar{position:sticky;top:0;z-index:5;background:var(--ground);border-bottom:1px solid var(--line)}
+.tabbar .page{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;padding-top:12px;padding-bottom:12px}
+.tabbar .short{display:none}
+.tabbar button{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:10px 14px;cursor:pointer;text-align:left;line-height:1.3}
+.tabbar button .eyebrow{display:block;margin-bottom:4px}
+.tabbar button b{display:block;font:600 16px/1.25 var(--display)}
+.tabbar button span.sub{display:block;font-size:12.5px;color:var(--muted);margin-top:2px}
+.tabbar button[aria-selected="true"]{border-color:var(--good);background:#1b2530}
+.tabbar button[aria-selected="true"] b{color:var(--good)}
+@media (max-width:980px){.tabbar button span.sub{display:none}}
+@media (max-width:760px){.tabbar .long,.tabbar button .eyebrow{display:none} .tabbar .short{display:inline} .tabbar button{text-align:center}
+  .tabbar button span.sub{display:none} .tabbar button b{font-size:14px} .tabbar button{padding:8px 10px} .tabbar .page{gap:6px} .tabbar button .eyebrow{font-size:10px;letter-spacing:.04em}}
+</style>
+<header class="top"><div class="page">
+  <div class="eyebrow">Living shortlist / working demo / built by Alireza Alinejad</div>
+  <h1>The same shortlist with fewer patients. <em>And a measure of how far a small shortlist can be trusted.</em></h1>
+  <p>A tested method for target discovery, patient-aware and target-aware. It chooses which kind of patient to profile next, and it keeps every go or no-go decision under watch as the cohort grows. Everything below is a replay on three public breast cancer cohorts with known outcomes: two expression trials and one spatial single-cell cohort.</p>
+  <div class="tiles" id="tiles"></div>
+  <div class="pricebar">
+    <label for="price">Price of one spatial slide, in US dollars</label>
+    <input type="number" id="price" min="0" step="1" inputmode="numeric">
+    <label for="perSlide">Patients per slide</label>
+    <input type="number" id="perSlide" min="1" max="40" step="1" value="1" inputmode="numeric" style="width:72px">
+    <span id="priceNote"></span>
+  </div>
+</div></header>
+<div id="loading" role="status" aria-live="polite">
+  <div class="spin" aria-hidden="true"></div>
+  <b>Loading the replay results</b>
+  <span>500 replays for each way of choosing patients, on three public cohorts. A first visit can take a few seconds.<noscript> This page needs JavaScript to draw them.</noscript></span>
+</div>
+<nav class="tabbar" aria-label="Parts"><div class="page" role="tablist">
+  <button type="button" role="tab" id="tab-patients" aria-controls="patients" aria-selected="true"><span class="eyebrow">Part 1 / patients</span><b><span class="long">Which patient next?</span><span class="short">Patients</span></b><span class="sub">The same shortlist with fewer patients</span></button>
+  <button type="button" role="tab" id="tab-decisions" aria-controls="decisions" aria-selected="false"><span class="eyebrow">Part 2 / shortlist</span><b><span class="long">How far can a shortlist be trusted?</span><span class="short">Shortlist</span></b><span class="sub">Measured, with decisions that are re-checked</span></button>
+  <button type="button" role="tab" id="tab-robustness" aria-controls="robustness" aria-selected="false"><span class="eyebrow">Part 3 / evidence</span><b><span class="long">Does it hold up?</span><span class="short">Evidence</span></b><span class="sub">A spatial cohort, a second trial, other choices</span></button>
+  <button type="button" role="tab" id="tab-yours" aria-controls="yours" aria-selected="false"><span class="eyebrow">Part 4 / your cohort</span><b><span class="long">What would it save you?</span><span class="short">Your cohort</span></b><span class="sub">Forecast it from counts, before any slide</span></button>
+</div></nav>
+
+<style>
+section.part{padding:34px 0 8px;scroll-margin-top:92px}
+.part>.page>h2{font-size:clamp(22px,2.6vw,28px);margin:6px 0 8px}
+.part>.page>p.lead{max-width:74ch;color:var(--soft);margin:0 0 18px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:18px 20px;margin-bottom:18px}
+.card h3{font-size:18px;margin-bottom:4px}
+.card p.note{color:var(--muted);font-size:13px;margin:0 0 12px;max-width:80ch}
+.legend{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:13px;color:var(--soft);margin:6px 0 4px}
+.legend i{display:inline-block;width:22px;height:3px;border-radius:2px;vertical-align:middle;margin-right:7px}
+.legend i.band{height:10px;opacity:.35}
+canvas{display:block;width:100%}
+.readout{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:14px 24px;align-items:center;margin-top:14px}
+@media (max-width:760px){.readout{grid-template-columns:minmax(0,1fr)}}
+.readout label{display:block;font-size:13px;color:var(--muted);margin-bottom:6px}
+input[type=range]{width:100%;accent-color:var(--good)}
+.say{font:500 17px/1.45 var(--display)}
+.say b{color:var(--good)} .say small{display:block;font:400 13px/1.5 var(--body);color:var(--muted);margin-top:4px}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:13.5px}
+th,td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:middle;white-space:nowrap}
+th{font:500 12px/1.35 var(--mono);color:var(--muted);letter-spacing:.02em;white-space:normal;vertical-align:bottom}
+td.r,th.r{text-align:right}
+.bar{display:inline-block;height:10px;border-radius:2px;vertical-align:middle;margin-right:8px;min-width:2px}
+.bar.rnd{background:var(--method)} .bar.gui{background:var(--good)}
+.chip{display:inline-block;font:500 11px/1.2 var(--mono);letter-spacing:.04em;text-transform:uppercase;padding:4px 7px;border-radius:5px;border:1px solid currentColor}
+.chip.go{color:var(--good)} .chip.no{color:var(--muted)} .chip.alert{color:var(--data)} .chip.flip{color:var(--method)} .chip.bad{color:var(--bad)}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:8px;overflow:hidden}
+.seg button{background:none;border:0;padding:7px 13px;cursor:pointer;color:var(--soft)}
+.seg button[aria-pressed="true"]{background:#223042;color:var(--text);box-shadow:inset 0 -2px 0 var(--good)}
+.btn{background:#223042;border:1px solid var(--line);border-radius:8px;padding:7px 13px;cursor:pointer}
+.btn:hover{border-color:var(--muted)}
+.row{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center}
+</style>
+
+<main id="main">
+<section class="part" id="patients" role="tabpanel" aria-labelledby="tab-patients"><div class="page">
+  <div class="eyebrow">Part 1 / patient-aware</div>
+  <h2>Which patient should you profile next?</h2>
+  <p class="lead">A target ranking compares responders with non-responders inside each tumour subtype. Patients who arrive by chance fill some of those groups and starve others. Choosing the kind of patient that is most under-represented reaches the same shortlist with fewer patients. Knowing the response in advance is possible for archived samples. When only the subtype is known, a weaker version of the same rule still applies.</p>
+
+  <div class="steps" style="margin-bottom:18px">
+    <div class="step"><span class="eyebrow">Rule 1</span><b>Bank first</b><p>Store every sample when the patient arrives. Do not spend the slide yet.</p></div>
+    <div class="step"><span class="eyebrow">Rule 2</span><b>Profile when the outcome is known</b><p>Once responses are recorded, profile a first wave that covers every subtype and both outcomes.</p></div>
+    <div class="step"><span class="eyebrow">Rule 3</span><b>Choose the later waves</b><p>For each later wave, take the kind of patient the ranking needs most. Statisticians call this two-phase sampling in waves.</p></div>
+  </div>
+
+  <div class="card">
+    <h3>The same shortlist with fewer patients</h3>
+    <p class="note" id="curveNote"></p>
+    <div class="legend">
+      <span><i style="background:var(--good)"></i>chosen by subtype and response</span>
+      <span><i style="background:var(--data)"></i>chosen by subtype only</span>
+      <span><i style="background:var(--method)"></i>patients as they come</span>
+      <span><i class="band" style="background:var(--muted)"></i>8 of 10 replays fall in the band</span>
+    </div>
+    <canvas id="curve" height="340" role="img" aria-label="Targets of the final top 25 that are on the shortlist, by number of patients, for guided and random choice"></canvas>
+    <div class="readout">
+      <div>
+        <label for="nsel">Size of the chosen cohort: <b class="num" id="nselOut"></b> patients</label>
+        <input type="range" id="nsel" min="100" max="800" step="10" value="300">
+      </div>
+      <div class="say" id="say"></div>
+    </div>
+  </div>
+
+  <div class="card">
+    <h3>At each review size</h3>
+    <p class="note">How many patients a cohort that grows by chance needs to hold as many of the final top 25 as a chosen cohort.</p>
+    <div class="scroll"><table id="equalTable"></table></div>
+  </div>
+
+  <div class="card">
+    <h3>How large is the saving? It follows the outcome balance</h3>
+    <p class="note" id="forecastNote"></p>
+    <div class="scroll"><table id="forecastTable"></table></div>
+    <p class="note" id="forecastSay" style="margin-top:12px"></p>
+  </div>
+
+  <div class="card">
+    <h3>If you cannot wait for the outcome: what each piece of information is worth</h3>
+    <p class="note" id="predNote"></p>
+    <div class="scroll"><table id="predTable"></table></div>
+    <p class="note" id="predSay" style="margin-top:12px"></p>
+  </div>
+
+</div></section>
+
+<section class="part" id="decisions" role="tabpanel" aria-labelledby="tab-decisions" hidden><div class="page">
+  <div class="eyebrow">Part 2 / target-aware</div>
+  <h2>How far can a small shortlist be trusted?</h2>
+  <p class="lead" id="decLead"></p>
+
+  <div class="card">
+    <h3>Decided once, never revisited</h3>
+    <p class="note">If the shortlist is fixed at a review and nobody re-checks it: how many of the final top 25 were rejected, and how often the eventual number one was among them.</p>
+    <div class="scroll"><table id="onceTable"></table></div>
+  </div>
+
+  <div class="card">
+    <h3>The same instability in every cohort</h3>
+    <p class="note">The first review of 100 patients, with patients taken as they come, in each replayed cohort. The last three columns count the final-top targets a team holds as go at 300 patients.</p>
+    <div class="scroll"><table id="acrossTable"></table></div>
+  </div>
+
+  <div class="card">
+    <div class="row" style="justify-content:space-between">
+      <h3>Three ways to keep a shortlist</h3>
+      <div class="seg" id="alertWay" role="group" aria-label="Way of choosing patients"></div>
+    </div>
+    <p class="note">How many of the final top 25 a team holds as go at each review: if the first decision is never revisited, if the list is re-analysed at every second review, and if every decision is re-checked at every review. The last column is the decision log, which waits for a second review in a row before it reopens a target, so it runs one review behind.</p>
+    <div class="scroll"><table id="keepTable"></table></div>
+  </div>
+
+  <div class="card">
+    <h3>Alerts: how often are they right?</h3>
+    <p class="note">A rejected target that reaches the shortlist raises an alert. Early alerts are noisy, so waiting for a second or third review in a row pays off.</p>
+    <div class="scroll"><table id="alertTable"></table></div>
+    <div class="row" style="margin-top:16px;font-size:13.5px;color:var(--soft)">
+      <label for="alertCost">Cost of following up one alert, in US dollars</label>
+      <input type="number" id="alertCost" min="0" step="1000" value="20000" inputmode="numeric" style="width:120px">
+      <span style="color:var(--muted)">an example value: type your own</span>
+    </div>
+    <div class="scroll" style="margin-top:8px"><table id="costTable"></table></div>
+  </div>
+
+  <style>
+  .replay{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:18px 26px;align-items:start}
+  @media (max-width:940px){.replay{grid-template-columns:minmax(0,1fr)}}
+  .stepper{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0}
+  .stepper button{background:var(--ground);border:1px solid var(--line);border-radius:7px;padding:6px 10px;cursor:pointer;font:500 13px var(--mono);color:var(--soft)}
+  .stepper button[aria-pressed="true"]{border-color:var(--good);color:var(--good)}
+  .build{display:grid;grid-template-columns:auto 1fr;gap:2px 14px;font-size:13px;margin:8px 0 12px}
+  .build dt{color:var(--muted)} .build dd{margin:0}
+  .mix{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-bottom:14px}
+  .mix div{font-size:11.5px;color:var(--muted);line-height:1.3}
+  .mix .pair{display:flex;gap:3px;align-items:flex-end;height:38px;margin-bottom:4px}
+  .mix .pair i{flex:1;background:var(--method);border-radius:2px 2px 0 0;min-height:2px}
+  .mix .pair i+i{background:var(--good)}
+  .events{display:grid;gap:8px;margin-bottom:6px}
+  .event{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:baseline;font-size:13.5px}
+  .event .genes{font-family:var(--mono);font-size:13px;color:var(--soft)}
+  .event button{background:none;border:0;padding:0;cursor:pointer;color:var(--soft);font:inherit;text-decoration:underline dotted;text-underline-offset:3px}
+  .event button:hover{color:var(--text)}
+  .shortlist{max-height:440px;overflow:auto;border:1px solid var(--line);border-radius:9px}
+  .shortlist table{font-size:13px}
+  .shortlist th{position:sticky;top:0;background:var(--panel)}
+  .shortlist tr{cursor:pointer} .shortlist tr:hover td{background:#1c232d}
+  .shortlist tr[aria-current="true"] td{background:#1f2833}
+  .shortlist td:first-child{box-shadow:none} .shortlist tr[aria-current="true"] td:first-child{box-shadow:inset 3px 0 0 var(--good)}
+  .up{color:var(--good)} .down{color:var(--bad)} .flat{color:var(--muted)}
+  #geneLog th,#geneLog td{padding:7px 5px} #geneLog .chip{padding:3px 5px}
+  </style>
+  <div class="card">
+    <h3>Replay one cohort and read its decision log</h3>
+    <p class="note" id="replayNote"></p>
+    <div class="row">
+      <div class="seg" id="exWay" role="group" aria-label="Way of choosing patients"></div>
+      <label for="exHist" style="font-size:13.5px;color:var(--soft)">History</label>
+      <select id="exHist"></select>
+      <label style="font-size:13.5px;color:var(--soft)"><input type="checkbox" id="hindsight"> show the final rank (hindsight)</label>
+    </div>
+    <div class="stepper" id="stepper" role="group" aria-label="Review"></div>
+    <div class="replay">
+      <div>
+        <dl class="build" id="build"></dl>
+        <div class="mix" id="mix"></div>
+        <div class="events" id="events"></div>
+        <div class="shortlist scroll"><table id="shortTable"></table></div>
+      </div>
+      <div>
+        <h3 class="mono" id="geneName" style="font-weight:500"></h3>
+        <p class="note" id="geneNote"></p>
+        <canvas id="path" height="300" role="img" aria-label="Rank of the selected target at each review"></canvas>
+        <div class="scroll" style="margin-top:10px"><table id="geneLog"></table></div>
+      </div>
+    </div>
+  </div>
+</div></section>
+
+<section class="part" id="robustness" role="tabpanel" aria-labelledby="tab-robustness" hidden><div class="page">
+  <div class="eyebrow">Part 3 / evidence</div>
+  <h2>Does it hold up on other data and under other choices?</h2>
+  <p class="lead">A result that depends on one cut-off, one gene list or one dataset is not worth building on. This part runs the same code on a spatial single-cell cohort, on a second expression trial measured on another array platform, and on the main trial under other choices. It then removes known biology from every gene, and reports one story that did not survive.</p>
+  <div class="card">
+    <div class="row" style="justify-content:space-between">
+      <h3>A spatial cohort: proteins in single cells, by place in the tissue</h3>
+      <div class="seg" id="spWhich" role="group" aria-label="Outcome"></div>
+    </div>
+    <p class="note" id="spNote" style="margin-top:6px"></p>
+    <div class="legend">
+      <span><i style="background:var(--good)"></i>chosen by subtype and outcome</span>
+      <span><i style="background:var(--data)"></i>chosen by subtype only</span>
+      <span><i style="background:var(--method)"></i>patients as they come</span>
+    </div>
+    <canvas id="curve3" height="340" role="img" aria-label="Spatial cohort: measurements of the final top 15 on the shortlist, by number of patients"></canvas>
+    <div class="scroll" style="margin-top:14px"><table id="spTable"></table></div>
+    <p class="note" id="spSay" style="margin-top:12px"></p>
+    <p class="note" id="spTop"></p>
+    <div class="scroll"><table id="spRobust"></table></div>
+  </div>
+  <div class="card">
+    <h3>The same trial under other choices</h3>
+    <p class="note" id="robustNote"></p>
+    <div class="scroll"><table id="robustTable"></table></div>
+  </div>
+  <div class="card">
+    <h3 id="secondTitle">A second trial</h3>
+    <p class="note" id="secondNote"></p>
+    <div class="legend">
+      <span><i style="background:var(--good)"></i>chosen by subtype and response</span>
+      <span><i style="background:var(--data)"></i>chosen by subtype only</span>
+      <span><i style="background:var(--method)"></i>patients as they come</span>
+    </div>
+    <canvas id="curve2" height="340" role="img" aria-label="Second trial: targets of the final top 25 on the shortlist, by number of patients"></canvas>
+    <div class="scroll" style="margin-top:14px"><table id="secondTable"></table></div>
+    <p class="note" id="secondSay" style="margin-top:12px"></p>
+  </div>
+  <div class="card">
+    <h3>With known biology removed</h3>
+    <p class="note" id="adjNote"></p>
+    <div class="scroll"><table id="adjTable"></table></div>
+    <p class="note" id="adjSay" style="margin-top:12px"></p>
+  </div>
+  <div class="card">
+    <h3>A story that did not hold: named targets</h3>
+    <p class="note" id="knownNote"></p>
+    <div class="scroll"><table id="knownTable"></table></div>
+    <p class="note" id="knownSay" style="margin-top:12px"></p>
+  </div>
+</div></section>
+
+<section class="part" id="yours" role="tabpanel" aria-labelledby="tab-yours" hidden><div class="page">
+  <div class="eyebrow">Part 4 / your cohort</div>
+  <h2>What would it save on your cohort?</h2>
+  <p class="lead">The saving can be forecast before any slide is run. It needs one small table: how many archived patients of each subtype had each outcome. No expression data is needed, and nothing you type leaves this page.</p>
+  <style>
+  .arch{grid-template-columns:minmax(0,1fr) 92px 92px}
+  .arch input[type=text]{background:var(--panel);border:1px solid var(--line);border-radius:7px;padding:6px 9px;color:var(--text);width:100%}
+  </style>
+  <div class="card">
+    <h3>Forecast the saving from counts</h3>
+    <p class="note">Start from one of the replayed cohorts, or type your own archive. For the replayed cohorts the last column shows what the replay measured, so you can judge the forecast.</p>
+    <div class="row"><div class="seg" id="fcPreset" role="group" aria-label="Example archive" style="flex-wrap:wrap"></div></div>
+    <div class="calc" style="margin-top:14px">
+      <div>
+        <div class="kinds arch" id="fcRows"></div>
+        <div class="row" style="margin-top:12px">
+          <button class="btn" id="fcAdd" type="button">Add a subtype</button>
+          <button class="btn" id="fcDel" type="button">Remove the last</button>
+        </div>
+        <p class="note" id="fcMix" style="margin-top:12px"></p>
+      </div>
+      <div>
+        <div class="scroll"><table id="fcTable"></table></div>
+        <div class="verdict" id="fcVerdict"></div>
+      </div>
+    </div>
+  </div>
+  <style>
+  .calc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px 28px}
+  @media (max-width:860px){.calc{grid-template-columns:minmax(0,1fr)}}
+  .kinds{display:grid;grid-template-columns:minmax(0,1fr) 78px 78px;gap:8px 10px;align-items:center;font-size:13.5px}
+  .kinds .h{font:500 12px var(--mono);color:var(--muted)}
+  .kinds input{width:100%}
+  .gain{display:grid;grid-template-columns:minmax(0,190px) minmax(0,1fr) 54px;gap:7px 10px;align-items:center;font-size:13px}
+  .gain .t{height:12px;background:#202a36;border-radius:3px;overflow:hidden}
+  .gain .t i{display:block;height:100%;background:var(--method);border-radius:3px}
+  .gain .best{color:var(--good);font-weight:600} .gain .best+.t i{background:var(--good)}
+  .gain .none{color:var(--muted)}
+  .verdict{margin-top:14px;padding:12px 14px;border:1px solid var(--good);border-radius:9px;font:500 15px/1.45 var(--display)}
+  .verdict small{display:block;font:400 13px/1.5 var(--body);color:var(--muted);margin-top:3px}
+  </style>
+  <div class="card">
+    <h3>During the study: what does the cohort need next?</h3>
+    <p class="note">The example uses the main trial&rsquo;s subtypes. Enter how many patients of each kind are profiled so far. The bars show how much one more patient of each kind would reduce the uncertainty of the score. This is the selection rule itself, calculated live. It assumes a similar spread in every group.</p>
+    <div class="calc">
+      <div>
+        <div class="kinds" id="kinds"></div>
+        <div class="row" style="margin-top:12px">
+          <button class="btn" id="addOne" type="button">Add the recommended patient</button>
+          <button class="btn" id="addTen" type="button">Add 10</button>
+          <button class="btn" id="resetCounts" type="button">Reset</button>
+        </div>
+      </div>
+      <div>
+        <div class="gain" id="gain"></div>
+        <div class="verdict" id="verdict"></div>
+        <div class="row" style="margin-top:12px;font-size:13.5px;color:var(--soft)">
+          <label for="ahead">Plan the next</label>
+          <input type="number" id="ahead" min="1" max="500" step="1" value="50" style="width:84px">
+          <span>patients</span>
+        </div>
+        <p class="note" id="aheadOut" style="margin-top:8px"></p>
+      </div>
+    </div>
+  </div>
+  <div class="card">
+    <h3>Run it on your own tables</h3>
+    <p class="note">The same file has three commands that need no trial data. The first forecasts the saving from your archive&rsquo;s counts. The second reads your cohort counts and names the kind of patient to profile next. The third keeps a decision log for your own ranking tables and prints the alerts at each new review.</p>
+    <pre>python living_shortlist.py saving examples/archive_counts.csv
+python living_shortlist.py next examples/cohort_counts.csv
+python living_shortlist.py recheck examples/review_1.csv --log my_decisions.json
+python living_shortlist.py recheck examples/review_2.csv --log my_decisions.json</pre>
+  </div>
+</div></section>
+
+<style>
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px}
+.step{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:14px 16px}
+.step b{display:block;font:600 16px/1.3 var(--display);margin:6px 0 4px}
+.step p{margin:0;font-size:13.5px;color:var(--soft)}
+pre{background:var(--ground);border:1px solid var(--line);border-radius:8px;padding:10px 12px;white-space:pre-wrap;overflow-wrap:anywhere;font:400 12.5px/1.5 var(--mono);color:var(--soft);margin:10px 0 0}
+ul.plain{margin:0;padding-left:18px;color:var(--soft);font-size:14px;max-width:86ch} ul.plain li{margin:5px 0}
+.check{display:flex;gap:10px;align-items:baseline;font-size:13.5px;margin:6px 0}
+footer{border-top:1px solid var(--line);margin-top:34px;padding:22px 0 46px;color:var(--muted);font-size:13px}
+footer p{max-width:92ch;margin:0 0 8px}
+</style>
+<section class="part" id="how"><div class="page">
+  <div class="eyebrow">How it works / both parts</div>
+  <h2>Five small pieces</h2>
+  <div class="steps" style="margin-top:14px">
+    <div class="step"><span class="eyebrow">1</span><b>A score that does not depend on who was chosen</b>
+      <p>Each gene's score is the difference between non-responders and responders inside a subtype, averaged with the subtype shares of the whole archive. Choosing patients changes how sure the score is, not what it measures.</p></div>
+    <div class="step"><span class="eyebrow">2</span><b>A rule for the next patient</b>
+      <p>One more patient of a kind with n patients removes this much uncertainty. Profile the kind with the largest value.</p>
+      <pre>gain = subtype_share² / (n × (n + 1))</pre></div>
+    <div class="step"><span class="eyebrow">3</span><b>Decisions stored with their rule</b>
+      <p>A decision is a record, not a slide in a deck. The rule can be run again on any later build.</p>
+      <pre id="ruleRecord"></pre></div>
+    <div class="step"><span class="eyebrow">4</span><b>A re-check at every build</b>
+      <p>When the cohort grows, every stored rule runs again. A disagreement raises an alert. Two reviews in a row flip the decision, and the log keeps both.</p></div>
+    <div class="step"><span class="eyebrow">5</span><b>A forecast before you spend</b>
+      <p>Choosing patients helps by balancing the two outcomes inside each subtype. With p the share of one outcome in a subtype, a very large archive gives the saving below. The page and the code also count the kinds that run out.</p>
+      <pre>saving = 1 − 4 / Σ ( subtype_share / (p × (1 − p)) )</pre></div>
+  </div>
+</div></section>
+
+<section class="part" id="limits"><div class="page">
+  <div class="eyebrow">Checks and limits</div>
+  <h2>What this replay can and cannot say</h2>
+  <div class="card" style="margin-top:14px">
+    <div id="checks"></div>
+    <ul class="plain" style="margin-top:12px">
+      <li>"Final" means the ranking from all 986 patients. It is the best estimate this archive gives, not the truth.</li>
+      <li>Two cohorts are bulk expression arrays. The third is spatial, but it is a 36-protein panel, not a transcriptome, and its outcome is survival under mixed treatments, not response to one drug. No open spatial cohort with treatment response was large enough to replay.</li>
+      <li>The cost per patient is a spatial list price applied to cohorts that were not priced that way, at one slide per patient.</li>
+      <li>The forecast from counts assumes a similar spread in every group. On the spatial cohort it was up to 9 points too high.</li>
+      <li>Ten drug arms are pooled, so the response signal is weak. A cohort treated with one drug may settle faster.</li>
+      <li>The full saving needs the response before profiling: bank the sample and wait for the outcome. Without it the saving is a ladder: a few per cent with the subtype alone, more with each thing known beforehand that leans towards response. Those predictors are simulated.</li>
+      <li>The targets that reach the top late are not shown to be real. As measured, the part of the ranking that repeats in the second trial is mostly ER level and proliferation. With those removed, the main trial's top 25 does not repeat in the second trial. The demo measures how a shortlist behaves, not which targets are right.</li>
+      <li>"Decided once, never revisited" is the worst case. Teams that re-analyse from time to time sit between that and the re-checked rows.</li>
+      <li>A real go or no-go uses more than a rank cut-off. The rule here is the simplest one that can be stored and re-run.</li>
+      <li>Three cohorts, all breast cancer, and one kind of score. In the spatial cohort the 10-year outcome was looked at first and the 5-year outcome second; both are shown.</li>
+    </ul>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="page">
+  <p><b>Data.</b> I-SPY2 trial, gene-level expression and clinical fields of 988 samples, NCBI GEO series GSE194040 (Wolf et al., Cancer Cell 2022). One patient with two samples is left out, which leaves 986. Second trial: NCBI GEO series GSE25066 (Hatzis et al., JAMA 2011), 482 patients with ER status and outcome. Spatial cohort: METABRIC imaging mass cytometry, single-cell table of Zenodo record 5850952 (Danenberg et al., doi:10.5281/zenodo.5850952, CC BY 4.0), with receptor status and survival from cBioPortal study brca_metabric (Curtis et al., Nature 2012; Pereira et al., Nature Communications 2016; Rueda et al., Nature 2019; Open Database License). Named drug targets: Open Targets Platform, drugs and clinical candidates for breast cancer (MONDO_0007254) with their targets, released under CC0; a stage is the highest that platform lists for breast cancer, in any country. Surface proteins: genes listed by at least 3 of 5 databases (UniProt, GO, SURFY, CSPA, HPA) in the table of Zenodo record 24853723 (CC0); only its five database columns are used.</p>
+  <p><b>Related methods.</b> Choosing in waves from banked samples is two-phase sampling (Chen and Lumley, Statistics in Medicine 2020, doi:10.1002/sim.8760). Several patients on one slide: Kao et al., Frontiers in Medicine 2026, doi:10.3389/fmed.2026.1749401.</p>
+  <p><b>Price.</b> The default slide price is the external rate for one 10x Xenium V1 slide at the UCLA Technology Center for Genomics and Bioinformatics, effective 1 July 2026. Change it above to use your own.</p>
+  <p><b>Code and method.</b> One Python file runs the whole replay and writes every number on this page. This is the second demo of a series; the first is <a href="https://alinejad-a.github.io/target-dossier-demo/">a target dossier that rebuilds itself</a>. NCBI's disclaimer and copyright notice: ncbi.nlm.nih.gov/home/about/policies.</p>
+</div></footer>
+
+<script src="data.js"></script>
+<script>
+(function(){
+"use strict";
+const D = window.LIVING_SHORTLIST;
+const LD = document.getElementById("loading");
+if(!D){ LD.classList.add("failed"); LD.querySelector("b").textContent = "The data did not load"; LD.querySelector("span").textContent = "Check your connection and reload the page."; return; }
+document.body.classList.remove("loading");        // before the first drawing: the charts measure their width
+const M = D.meta, K = M.shortlist, REV = M.reviews;
+const $ = id => document.getElementById(id);
+const css = name => getComputedStyle(document.documentElement).getPropertyValue(name).trim();
+const fmt = (x, d=0) => Number(x).toLocaleString("en-US", {maximumFractionDigits:d, minimumFractionDigits:d});
+const usd = x => x >= 1e6 ? "$" + fmt(x/1e6, 2) + "M" : x >= 20000 ? "$" + fmt(Math.round(x/1000)*1000) : "$" + fmt(Math.round(x/10)*10);
+const pct = x => (x > 0 && x < 0.5 ? "<1" : fmt(x)) + "%";
+const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const WAYS = {random:"As they come", guided:"Chosen by subtype and response"};
+let slidePrice = M.price_usd, perSlide = 1, price = slidePrice;   // price = cost of one more patient
+
+/* ---------- part 1: the curve ---------- */
+const COLOR = {guided:"--good", subtype:"--data", random:"--method"};
+const CG = D.curve.guided;
+function interp(x, xs, ys){            // xs ascending
+  if(x <= xs[0]) return ys[0];
+  for(let i = 1; i < xs.length; i++) if(x <= xs[i]){ const t = (x - xs[i-1]) / ((xs[i] - xs[i-1]) || 1); return ys[i-1] + t * (ys[i] - ys[i-1]); }
+  return ys[ys.length-1];
+}
+const rising = a => a.reduce((o, v) => (o.push(Math.max(v, o.length ? o[o.length-1] : v)), o), []);
+function sameAsRandom(n, way, S){     // random patients needed for the chosen cohort's shortlist
+  S = S || D; const C = S.curve[way || "guided"], R = S.curve.random;
+  const v = C.final_top_on_shortlist[C.patients.indexOf(n)];
+  return {value:v, random:interp(v, rising(R.final_top_on_shortlist), R.patients)};
+}
+function setupCanvas(c, h){
+  const w = c.parentElement.clientWidth - (parseFloat(getComputedStyle(c.parentElement).paddingLeft) + parseFloat(getComputedStyle(c.parentElement).paddingRight));
+  const r = window.devicePixelRatio || 1;
+  c.style.height = h + "px"; c.width = Math.round(w * r); c.height = Math.round(h * r);
+  const g = c.getContext("2d"); g.setTransform(r, 0, 0, r, 0, 0); g.clearRect(0, 0, w, h);
+  return {g, w, h};
+}
+const hover = {};
+function drawCurveOn(id, S, sel){
+  const c = $(id); if(c.offsetParent === null) return;      // its tab is not showing
+  const {g, w, h} = setupCanvas(c, 340), top = S.meta.shortlist;
+  const m = {l:46, r:16, t:14, b:54}, x0 = 60, x1 = S.meta.patients;
+  const X = n => m.l + (n - x0) / (x1 - x0) * (w - m.l - m.r), Y = v => h - m.b - v / top * (h - m.t - m.b);
+  g.font = "12px " + css("--mono"); g.textBaseline = "middle";
+  for(let v = 0; v <= top; v += 5){ g.strokeStyle = css("--line"); g.lineWidth = 1; g.beginPath(); g.moveTo(m.l, Y(v)); g.lineTo(w - m.r, Y(v)); g.stroke();
+    g.fillStyle = css("--muted"); g.textAlign = "right"; g.fillText(v, m.l - 8, Y(v)); }
+  g.textAlign = "center";
+  const every = (x1 > 600 ? 100 : 50) * (w < 560 ? 2 : 1), ticks = [];
+  for(let n = 100; n < x1 - 20; n += every) ticks.push(n);
+  for(const n of ticks){ g.fillStyle = css("--muted"); g.fillText(n, X(n), h - m.b + 14); g.fillStyle = css("--soft"); g.fillText(w < 560 ? "$" + fmt(n * price / 1e6, 1) + "M" : usd(n * price), X(n), h - m.b + 30); }
+  g.fillStyle = css("--muted"); g.fillText("patients profiled, and what they cost", m.l + (w - m.l - m.r) / 2, h - 8);
+  g.save(); g.translate(12, m.t + (h - m.t - m.b) / 2); g.rotate(-Math.PI / 2); g.fillText("of the final top " + top + ", on the shortlist", 0, 0); g.restore();
+  function band(C, col){ g.beginPath(); C.patients.forEach((n, i) => i ? g.lineTo(X(n), Y(C.p90[i])) : g.moveTo(X(n), Y(C.p90[i])));
+    for(let i = C.patients.length - 1; i >= 0; i--) g.lineTo(X(C.patients[i]), Y(C.p10[i])); g.closePath(); g.globalAlpha = .13; g.fillStyle = col; g.fill(); g.globalAlpha = 1; }
+  function line(C, col, width){ g.beginPath(); C.patients.forEach((n, i) => i ? g.lineTo(X(n), Y(C.final_top_on_shortlist[i])) : g.moveTo(X(n), Y(C.final_top_on_shortlist[i])));
+    g.strokeStyle = col; g.lineWidth = width; g.lineJoin = "round"; g.stroke(); }
+  band(S.curve.random, css("--method")); band(S.curve.guided, css("--good"));
+  line(S.curve.random, css("--method"), 2.2); if(S.curve.subtype) line(S.curve.subtype, css("--data"), 1.8); line(S.curve.guided, css("--good"), 2.2);
+  if(sel){                             // the selected chosen cohort and the random cohort that matches it
+    const s = sameAsRandom(sel, "guided", S);
+    g.setLineDash([4, 4]); g.strokeStyle = css("--text"); g.lineWidth = 1.2;
+    g.beginPath(); g.moveTo(X(sel), Y(0)); g.lineTo(X(sel), Y(s.value)); g.lineTo(X(s.random), Y(s.value)); g.lineTo(X(s.random), Y(0)); g.stroke(); g.setLineDash([]);
+    for(const [px, col] of [[sel, css("--good")], [s.random, css("--method")]]){ g.beginPath(); g.arc(X(px), Y(s.value), 5, 0, 7); g.fillStyle = col; g.fill(); g.strokeStyle = css("--ground"); g.lineWidth = 2; g.stroke(); }
+    g.fillStyle = css("--text"); g.font = "600 12px " + css("--mono"); g.textAlign = "center";
+    g.fillText(fmt(s.random - sel) + " fewer", Math.min(Math.max((X(sel) + X(s.random)) / 2, m.l + 40), w - m.r - 40), Y(s.value) - 12);
+  }
+  const hn = hover[id], P = S.curve.guided.patients;
+  if(hn != null && P.includes(hn)){
+    const i = P.indexOf(hn), rows = [[hn + " patients", "--text"]];
+    for(const way of ["guided", "subtype", "random"]) if(S.curve[way]){ const k = S.curve[way].patients.indexOf(hn); if(k >= 0) rows.push([{guided:"subtype + response ", subtype:"subtype only ", random:"as they come "}[way] + fmt(S.curve[way].final_top_on_shortlist[k], 1), COLOR[way]]); }
+    g.strokeStyle = css("--muted"); g.lineWidth = 1; g.beginPath(); g.moveTo(X(hn), m.t); g.lineTo(X(hn), h - m.b); g.stroke();
+    g.font = "12px " + css("--mono"); const bw = 196, bh = 10 + 17 * rows.length, bx = Math.min(X(hn) + 10, w - m.r - bw), by = m.t + 6;
+    g.fillStyle = css("--ground"); g.strokeStyle = css("--line"); g.beginPath(); g.rect(bx, by, bw, bh); g.fill(); g.stroke();
+    g.textAlign = "left"; rows.forEach(([txt, col], k) => { g.fillStyle = css(col); g.fillText(txt, bx + 9, by + 13 + 17 * k); });
+  }
+  c._x = px => Math.round((x0 + (px - m.l) / (w - m.l - m.r) * (x1 - x0)) / 10) * 10;
+}
+function watch(id, redraw){ const c = $(id);
+  c.addEventListener("mousemove", e => { hover[id] = c._x ? c._x(e.offsetX) : null; redraw(); });
+  c.addEventListener("mouseleave", () => { hover[id] = null; redraw(); }); }
+function drawCurve(){ drawCurveOn("curve", D, +$("nsel").value); }
+function saySelection(){
+  const n = +$("nsel").value, s = sameAsRandom(n), fewer = s.random - n, t = sameAsRandom(n, "subtype"), f2 = t.random - n;
+  $("nselOut").textContent = n;
+  $("say").innerHTML = `A cohort of <span class="num">${n}</span> chosen by subtype and response holds ${fmt(s.value, 1)} of the final top ${K}. A cohort that grows by chance needs about <span class="num">${fmt(s.random)}</span>.` +
+    `<br><b>${fmt(fewer)} fewer patients (${fmt(100 * fewer / s.random)}%), about ${usd(fewer * price)}.</b>` +
+    `<small>Chosen by subtype only: ${fmt(Math.max(f2, 0))} fewer (${fmt(Math.max(100 * f2 / t.random, 0))}%), about ${usd(Math.max(f2, 0) * price)}. Each patient saved is also a consent, a tissue block, a slide run, quality checks, segmentation and annotation that nobody has to do.</small>`;
+}
+function equalTable(){
+  let h = `<tr><th>Chosen cohort</th><th>Its cost</th><th class="r">Final top ${K} on its shortlist</th><th>Random cohort with the same</th><th class="r">Fewer patients</th><th class="r">Saved</th><th class="r">Subtype only: fewer patients</th><th class="r">Saved</th></tr>`;
+  for(const n of REV.slice(0, -1)){ const s = sameAsRandom(n), f = s.random - n, t = sameAsRandom(n, "subtype"), f2 = Math.max(t.random - n, 0);
+    h += `<tr><td class="num">${n} patients</td><td class="num">${usd(n * price)}</td><td class="r num">${fmt(s.value, 1)}</td><td class="num">${fmt(s.random)} patients</td><td class="r num">${fmt(f)} (${fmt(100 * f / s.random)}%)</td><td class="r num">${usd(f * price)}</td>` +
+      `<td class="r num">${fmt(f2)} (${fmt(100 * f2 / t.random)}%)</td><td class="r num">${usd(f2 * price)}</td></tr>`; }
+  $("equalTable").innerHTML = h;
+}
+
+/* ---------- the forecast from counts ---------- */
+const COHORTS = [["I-SPY2, expression", D], ["Second trial, expression", D.second]].concat(Object.entries(D.spatial || {}).map(([k, v]) => ["Spatial cohort, outcome at " + k, v])).filter(c => c[1]);
+function expectedSaving(avail, weights, sizes){        // the same steps as expected_saving in the Python file
+  const N = avail.reduce((a, b) => a + b, 0), w2 = avail.map((_, k) => Math.pow(weights[k >> 1], 2));
+  const C = avail.reduce((a, n, k) => a + w2[k] * N / n, 0);
+  const c = avail.map(n => Math.min(M.start_per_kind, n)), out = {}, top = Math.min(Math.max(...sizes), N);
+  for(let n = c.reduce((a, b) => a + b, 0); n <= top; n++){
+    if(sizes.includes(n)){ const err = c.reduce((a, x, k) => a + w2[k] * (1 / x - 1 / avail[k]), 0); out[n] = 100 * (1 - n * (err / C + 1 / N)); }
+    let best = -1, bg = -1;
+    c.forEach((x, k) => { if(x < avail[k]){ const g = w2[k] / (x * (x + 1)); if(g > bg){ bg = g; best = k; } } });
+    if(best < 0) break; c[best]++;
+  }
+  return out;
+}
+const savingLimit = (avail, weights) => { const N = avail.reduce((a, b) => a + b, 0); return 100 * (1 - 4 / avail.reduce((a, n, k) => a + Math.pow(weights[k >> 1], 2) * N / n, 0)); };
+const mean = a => a.reduce((x, y) => x + y, 0) / a.length;
+function forecastGroups(){            // one entry per replayed cohort: measured and forecast saving up to 300 chosen patients
+  const P = D.predicted || [], out = [];
+  for(const r of P){ let g = out.find(o => o.dataset === r.dataset); if(!g) out.push(g = {dataset:r.dataset, rows:[]}); g.rows.push(r); }
+  out.forEach(g => { const e = g.rows.filter(r => r.chosen_patients <= 300); g.seen = e.map(r => r.observed_fewer_pct); g.fore = e.map(r => r.predicted_fewer_pct); g.first = g.rows[0]; });
+  return out;
+}
+function forecastTable(){
+  const G = forecastGroups(); if(!G.length){ $("forecastNote").textContent = "The forecast was not part of this run."; return; }
+  $("forecastNote").textContent = "Choosing patients helps by balancing the two outcomes inside each subtype. If the archive is already balanced there is little to gain. If one outcome is rare the gain is large. A short formula forecasts the saving from the archive's counts alone, with no expression data. Each row sets that forecast next to what the replay measured, for chosen cohorts of 100 to 300 patients.";
+  const top = Math.max(...G.flatMap(g => [mean(g.seen), mean(g.fore)]));
+  let h = `<tr><th>Cohort</th><th class="r">Patients in the archive</th><th class="r">Share with the less common outcome</th><th>Fewer patients, measured in the replay</th><th>Forecast from counts alone</th><th class="r">With a very large archive</th></tr>`;
+  for(const g of G){ const a = mean(g.seen), b = mean(g.fore);
+    h += `<tr><td>${esc(g.dataset)}</td><td class="r num">${fmt(g.first.archive_patients)}</td><td class="r num">${fmt(g.first.less_common_outcome_pct)}%</td>` +
+      `<td class="num"><span class="bar gui" style="width:${Math.max(150 * a / top, 2)}px"></span>${fmt(a)}% <span style="color:var(--muted)">(${fmt(Math.min(...g.seen))} to ${fmt(Math.max(...g.seen))})</span></td>` +
+      `<td class="num"><span class="bar rnd" style="width:${Math.max(150 * b / top, 2)}px"></span>${fmt(b)}%</td><td class="r num">${fmt(g.first.large_archive_fewer_pct)}%</td></tr>`; }
+  $("forecastTable").innerHTML = h;
+  const P = D.predicted, gap = mean(P.map(r => Math.abs(r.observed_fewer_pct - r.predicted_fewer_pct)));
+  $("forecastSay").innerHTML = `Over all ${P.length} review sizes in these replays the forecast is off by ${fmt(gap, 1)} points on average. It was too high on the spatial cohort. Beyond 300 patients the saving shrinks in every cohort, because the rare kinds run out. To forecast your own cohort, open <a href="#yours">part 4</a>.`;
+}
+
+/* ---------- part 4: forecast for the reader's own archive ---------- */
+const PRESETS = COHORTS.map(([name, S]) => ({name:name.replace(", expression", "").replace("Spatial cohort, outcome at", "Spatial,"), S}));
+let fcRows = [], fcPreset = 0;
+const archOf = S => S.meta.subtypes.map((n, i) => ({name:n, a:S.meta.available[2 * i], b:S.meta.available[2 * i + 1]}));
+function fcBuild(){
+  let h = `<span class="h">Subtype</span><span class="h">Outcome A</span><span class="h">Outcome B</span>`;
+  fcRows.forEach((r, i) => { h += `<input type="text" id="fcN${i}" value="${esc(r.name)}" aria-label="Name of subtype ${i + 1}" maxlength="40">` +
+    `<input type="number" id="fcA${i}" min="1" step="1" value="${r.a}" aria-label="Patients with outcome A in subtype ${i + 1}"><input type="number" id="fcB${i}" min="1" step="1" value="${r.b}" aria-label="Patients with outcome B in subtype ${i + 1}">`; });
+  $("fcRows").innerHTML = h;
+  fcRows.forEach((r, i) => { $("fcN" + i).addEventListener("input", e => { r.name = e.target.value; });
+    for(const k of ["a", "b"]) $("fc" + k.toUpperCase() + i).addEventListener("input", e => { r[k] = Math.max(1, Math.min(100000, Math.round(+e.target.value || 1))); fcOwn(); fcDraw(); }); });
+}
+function fcOwn(){ if(fcPreset >= 0){ fcPreset = -1; $("fcPreset").querySelectorAll("button").forEach(b => b.setAttribute("aria-pressed", b.dataset.k === "-1")); } }
+function fcDraw(){
+  const avail = fcRows.flatMap(r => [r.a, r.b]), N = avail.reduce((a, b) => a + b, 0), weights = fcRows.map(r => (r.a + r.b) / N);
+  const sizes = [100, 150, 200, 300, 400].filter(n => n <= N - 20 && n >= 2 * M.start_per_kind * fcRows.length);
+  const S = fcPreset >= 0 ? PRESETS[fcPreset].S : null, seen = {};
+  if(S) (S.equal.guided || []).forEach(e => { seen[e.chosen_patients] = e.fewer_pct; });
+  const less = 100 * Math.min(fcRows.reduce((a, r) => a + r.a, 0), fcRows.reduce((a, r) => a + r.b, 0)) / N;
+  $("fcMix").textContent = `${fmt(N)} patients in the archive, ${fcRows.length} subtype${fcRows.length > 1 ? "s" : ""}. The less common outcome makes up ${fmt(less)}% of them. Outcome A and B are the two groups your ranking compares, for example non-responders and responders.`;
+  if(!sizes.length){ $("fcTable").innerHTML = ""; $("fcVerdict").innerHTML = `This archive is too small to forecast.<small>The forecast starts at 100 chosen patients and needs at least 20 more in the archive.</small>`; return; }
+  const out = expectedSaving(avail, weights, sizes);
+  let h = `<tr><th>Chosen patients</th><th>As good as, taken as they come</th><th class="r">Fewer patients, forecast</th><th class="r">Saved</th>${S ? '<th class="r">Measured in the replay</th>' : ""}</tr>`;
+  for(const n of sizes){ const p = Math.max(out[n], 0), same = n / (1 - p / 100);
+    h += `<tr><td class="num">${n}</td><td class="num">${fmt(same)} patients</td><td class="r num" style="color:var(--good)">${fmt(same - n)} (${fmt(p)}%)</td><td class="r num">${usd((same - n) * price)}</td>${S ? `<td class="r num">${seen[n] == null ? "–" : fmt(seen[n]) + "%"}</td>` : ""}</tr>`; }
+  $("fcTable").innerHTML = h;
+  const at = sizes.includes(200) ? 200 : sizes[0], p = Math.max(out[at], 0), lim = Math.max(savingLimit(avail, weights), 0);
+  $("fcVerdict").innerHTML = (p < 8 ? `Forecast: about ${fmt(p)}% fewer patients at ${at} chosen. This archive is close to balanced, so choosing patients would save little.` :
+    `Forecast: about <span style="color:var(--good)">${fmt(p)}% fewer patients</span> at ${at} chosen, about ${usd(at / (1 - p / 100) * price - at * price)}.`) +
+    `<small>With a very large archive of the same mix the saving would be ${fmt(lim)}%. It shrinks as the cohort grows, because the rare kinds run out. Re-checking rejected targets applies whatever this number is. The forecast assumes a similar spread in every group.</small>`;
+}
+function fcSet(i){ fcPreset = i; fcRows = i >= 0 ? archOf(PRESETS[i].S) : [{name:"Subtype 1", a:120, b:30}, {name:"Subtype 2", a:60, b:90}]; fcBuild(); fcDraw(); }
+
+/* ---------- named targets ---------- */
+const ALIAS = {SLC39A6:"LIV-1", ERBB3:"HER3", ERBB4:"HER4", ERBB2:"HER2", TACSTD2:"TROP2", IGF1R:"IGF-1R"};
+const STAGE = {APPROVAL:"approved", PHASE_3:"phase 3", PHASE_2_3:"phase 2/3", PHASE_2:"phase 2", PHASE_1_2:"phase 1/2", PHASE_1:"phase 1", EARLY_PHASE_1:"early phase 1"};
+function knownTable(){
+  const Kn = D.known; if(!Kn){ $("knownNote").textContent = "The named targets were not part of this run."; return; }
+  const S = Kn.summary, a = S.any_drug, n1 = Kn.reviews[0], has = Kn.rows.some(r => r.rank_score_adjusted != null);
+  $("knownNote").textContent = `To put names on the result, the replay looked up an outside list: every target of a drug that reached the clinic for breast cancer, from the Open Targets Platform. ${a.listed} of them are among the ${fmt(S.genes_ranked)} surface proteins, and ${a.in_final_top} end in the main trial's final top ${S.shortlist}. Three of those are also near the top in the second trial, which looked like a story: real drug targets that a ${n1}-patient review usually rejects.`;
+  const rows = Kn.rows.filter(r => r.final_rank <= S.shortlist), v = x => x == null ? "–" : fmt(x);
+  let h = `<tr><th>Target</th><th>Drug on the outside list</th><th class="r">Final rank, main trial</th>${has ? '<th class="r">with known biology removed</th>' : ""}<th class="r">Second trial</th>${has ? '<th class="r">with known biology removed</th>' : ""}<th class="r">Rejected at a ${n1}-patient review</th></tr>`;
+  for(const r of rows){
+    h += `<tr><td class="mono">${esc(r.gene)}${ALIAS[r.gene] ? ` <span style="color:var(--soft);font-family:var(--body)">${ALIAS[r.gene]}</span>` : ""}</td>` +
+      `<td>${esc(r.example_drug)} <span style="color:var(--muted)">${esc(r.drug_type.toLowerCase())}, ${STAGE[r.highest_stage] || ""}</span></td>` +
+      `<td class="r num">${r.final_rank}</td>${has ? `<td class="r num" style="color:${r.rank_score_adjusted > 100 ? "var(--bad)" : "var(--text)"}">${v(r.rank_score_adjusted)}</td>` : ""}` +
+      `<td class="r num">${v(r.second_trial_rank)}</td>${has ? `<td class="r num" style="color:${r.second_trial_rank_score_adjusted > 100 ? "var(--bad)" : "var(--text)"}">${v(r.second_trial_rank_score_adjusted)}</td>` : ""}` +
+      `<td class="r num">${fmt(r["rejected_at_" + n1 + "_pct"])}%</td></tr>`; }
+  $("knownTable").innerHTML = h;
+  const stay = rows.filter(r => r.rank_score_adjusted != null && r.rank_score_adjusted <= S.shortlist), both = stay.filter(r => r.second_trial_rank_score_adjusted != null && r.second_trial_rank_score_adjusted <= 100);
+  $("knownSay").textContent = (has ? `The story does not hold. With ER level and proliferation removed, ${stay.length} of the ${rows.length} stay in the main trial's top ${S.shortlist}, and ${both.length} of them ${both.length === 1 ? "is" : "are"} in the second trial's top 100. LIV-1, HER3 and HER4 follow ER level: in this ranking they are markers of the tumour's subtype, not targets found by the replay. ` : "") +
+    `Even as measured, chance alone would put ${fmt(a.expected_by_chance, 1)} listed targets in the top ${S.shortlist}, and the odds of ${a.in_final_top} or more are about ${fmt(100 * a.chance_of_as_many)}%.` +
+    (S.landmarks.ERBB2 ? ` HER2 ranks ${fmt(S.landmarks.ERBB2)} and TROP2 ${fmt(S.landmarks.TACSTD2)}: the score measures what is higher in patients who did not respond inside a subtype, not what makes a good target.` : "");
+}
+function adjustedTable(){
+  const A = D.adjusted; if(!A){ $("adjNote").textContent = "This check was not part of this run."; return; }
+  $("adjNote").textContent = "A ranking of genes linked to response can be led by biology everyone knows. In breast cancer that is ER level and how fast the tumour grows. This check removes both from every gene inside each subtype, with a straight-line fit on ESR1 and an 11-gene proliferation score, and runs the replay again.";
+  const v = (x, d) => x == null ? "–" : fmt(x, d || 0);
+  let h = `<tr><th>Trial</th><th>Score</th><th class="r">Targets above the best shuffled score</th><th class="r">Fewer patients for the same shortlist</th><th class="r">Number one rejected at 100</th><th class="r">Final top rejected at 100</th><th class="r">Main trial's top found in the second trial's top</th><th class="r">Agreement of scores between trials</th></tr>`;
+  A.forEach(r => { const adj = r.score !== "as measured";
+    h += `<tr><td>${esc(r.trial)}</td><td${adj ? ' style="color:var(--data)"' : ""}>${esc(r.score)}</td><td class="r num">${v(r.targets_above_best_shuffled)}</td>` +
+      `<td class="r num" style="color:var(--good)">${v(r.fewer_pct_mean)}% <span style="color:var(--muted)">(${v(r.fewer_pct_min)} to ${v(r.fewer_pct_max)})</span></td>` +
+      `<td class="r num">${v(r.number_one_rejected_at_100_pct)}%</td><td class="r num">${v(r.final_top_rejected_at_100, 1)}</td>` +
+      `<td class="r num">${r.top_measured_in_second == null ? "–" : r.of_those_in_second_top + " of " + r.top_measured_in_second}</td><td class="r num">${r.score_correlation_with_second == null ? "–" : fmt(r.score_correlation_with_second, 2)}</td></tr>`; });
+  $("adjTable").innerHTML = h;
+  const m = A.filter(r => r.trial === A[0].trial), raw = m[0], adj = m[1];
+  $("adjSay").textContent = `Two things follow. The saving does not move: ${v(raw.fewer_pct_mean)}% as measured and ${v(adj.fewer_pct_mean)}% with known biology removed, because it comes from how patients are chosen and not from what the ranking finds. The ranking itself does move: only ${v(adj.targets_above_best_shuffled)} targets still beat the best shuffled score, against ${v(raw.targets_above_best_shuffled)}, and ` +
+    (adj.top_measured_in_second != null ? `${adj.of_those_in_second_top} of the main trial's top 25 ${adj.of_those_in_second_top === 1 ? "is" : "are"} found in the second trial's top 25, against ${raw.of_those_in_second_top} as measured. ` : "") +
+    `So this demo measures how a shortlist behaves as a cohort grows. It does not show that the targets arriving late are real ones. The fit uses the whole archive, which is a simplification.`;
+}
+
+/* ---------- part 2 and 3: every cohort ---------- */
+function acrossTable(){
+  let h = `<tr><th>Cohort</th><th class="r">Targets ranked</th><th class="r">Shortlist</th><th class="r">Final-top targets rejected at 100</th><th class="r">Number one rejected at 100, as they come</th><th class="r">chosen</th><th class="r">At 300: never revisited</th><th class="r">re-checked</th><th class="r">decision log</th></tr>`;
+  for(const [name, S] of COHORTS){ const m = S.meta, R = S.decisions.random, G = S.decisions.guided, j = m.reviews.indexOf(300);
+    h += `<tr><td>${esc(name)}</td><td class="r num">${fmt(m.genes)}</td><td class="r num">top ${m.shortlist}</td><td class="r num">${fmt(R.decided_once_final_top_rejected[0], 1)} of ${m.shortlist}</td>` +
+      `<td class="r num" style="color:var(--data)">${pct(R.decided_once_number_one_rejected_pct[0])}</td><td class="r num">${pct(G.decided_once_number_one_rejected_pct[0])}</td>` +
+      `<td class="r num">${j < 0 ? "–" : fmt(R.frozen_at_first_review_in_hand[j], 1)}</td><td class="r num" style="color:var(--good)">${j < 0 ? "–" : fmt(R.rechecked_in_hand[j], 1)}</td><td class="r num">${j < 0 ? "–" : fmt(R.living_log_in_hand[j], 1)}</td></tr>`; }
+  $("acrossTable").innerHTML = h;
+}
+function cohortTable(S, id){          // a chosen cohort against a random one, review by review
+  const m = S.meta, sizes = m.reviews.slice(0, -1), fewer = [];
+  let h = `<tr><th>Chosen cohort</th><th class="r">Final top ${m.shortlist} on its shortlist</th><th>Random cohort with the same</th><th class="r">Fewer patients</th><th class="r">Subtype only: fewer</th><th class="r">Number one rejected, as they come</th><th class="r">chosen</th></tr>`;
+  sizes.forEach((n, j) => { const a = sameAsRandom(n, "guided", S), f = a.random - n, b = sameAsRandom(n, "subtype", S), f2 = Math.max(b.random - n, 0);
+    const capped = a.random >= m.patients - 1; if(!capped && n <= 300) fewer.push(100 * f / a.random);
+    h += `<tr><td class="num">${n} patients</td><td class="r num">${fmt(a.value, 1)}</td><td class="num">${capped ? "more than the cohort holds" : fmt(a.random) + " patients"}</td><td class="r num">${capped ? "–" : fmt(f) + " (" + fmt(100 * f / a.random) + "%)"}</td>` +
+      `<td class="r num">${fmt(f2)} (${fmt(100 * f2 / b.random)}%)</td><td class="r num">${pct(S.decisions.random.decided_once_number_one_rejected_pct[j])}</td><td class="r num">${pct(S.decisions.guided.decided_once_number_one_rejected_pct[j])}</td></tr>`; });
+  $(id).innerHTML = h; return fewer;
+}
+const SPK = Object.keys(D.spatial || {});
+let spWhich = SPK[0];
+function seg(el, options, value, onPick){
+  el.innerHTML = options.map(([k, v]) => `<button type="button" data-k="${esc(k)}" aria-pressed="${k === value}">${esc(v)}</button>`).join("");
+  el.querySelectorAll("button").forEach(b => b.addEventListener("click", () => { el.querySelectorAll("button").forEach(x => x.setAttribute("aria-pressed", x === b)); onPick(b.dataset.k); }));
+}
+const drawSpatial = () => { if(SPK.length) drawCurveOn("curve3", D.spatial[spWhich], null); };
+function spatialCard(){
+  if(!SPK.length){ $("spNote").textContent = "The spatial cohort was not part of this run."; return; }
+  const S = D.spatial[spWhich], m = S.meta, R = S.decisions.random;
+  const poor = m.available.filter((_, k) => k % 2 === 0).reduce((a, b) => a + b, 0);
+  $("spNote").textContent = `Archived breast tumours of the METABRIC study, imaged by mass cytometry: 36 proteins in about 1.1 million single cells. Each protein is averaged over a patient's cells in four places: tumour cells, stroma cells, and each of those at the tumour-stroma border. That gives ${m.genes} measurements per patient. The outcome is survival: died of breast cancer within ${spWhich}, or followed for longer. ${m.patients} patients have enough cells and a clear outcome, and ${fmt(100 * poor / m.patients)}% of them died of the disease. Three subtypes (${m.subtypes.join(", ")}), shortlist of the top ${m.shortlist}, ${m.histories} replays per way. The code is the same as for the trials.`;
+  const fewer = cohortTable(S, "spTable");
+  $("spSay").textContent = (fewer.length ? `With this outcome the saving up to 300 chosen patients runs from ${fmt(Math.min(...fewer))}% to ${fmt(Math.max(...fewer))}%. ` : "") +
+    `The loss of targets does not depend on the outcome window: at the ${m.reviews[0]}-patient review ${fmt(R.decided_once_final_top_rejected[0], 1)} of the final top ${m.shortlist} are rejected, and the eventual number one in ${pct(R.decided_once_number_one_rejected_pct[0])} of replays.`;
+  $("spTop").textContent = "Top of the final ranking: " + S.final.slice(0, 6).map(f => f.name.replace(" | ", " in ")).join("; ") + ". These are known markers of cell death, proliferation and immune cells, as expected from a 36-protein panel.";
+  const V = D.spatial_robustness;
+  if(V && spWhich === SPK[0]){
+    let h = `<tr><th>The ${esc(SPK[0].replace(" years", "-year"))} replay under other choices</th><th class="r">Measurements</th><th class="r">Shortlist</th><th class="r">Fewer patients for the same shortlist</th><th class="r">Final-top targets rejected at 100</th><th class="r">Number one rejected at 100</th></tr>`;
+    V.forEach((r, i) => { h += `<tr${i ? "" : ' style="color:var(--good)"'}><td>${esc(r.variant)}</td><td class="r num">${r.measurements}</td><td class="r num">top ${r.shortlist}</td><td class="r num">${fmt(r.fewer_pct_mean)}% <span style="color:var(--muted)">(${fmt(r.fewer_pct_min)} to ${fmt(r.fewer_pct_max)})</span></td><td class="r num">${fmt(r.final_top_rejected_at_100_pct)}%</td><td class="r num">${fmt(r.number_one_rejected_at_100_pct)}%</td></tr>`; });
+    $("spRobust").innerHTML = h;
+  } else $("spRobust").innerHTML = "";
+  drawSpatial();
+}
+
+/* ---------- part 1: when the response is only predicted ---------- */
+function drawPred(){}
+function sayPred(){
+  const P = D.predictor; if(!P){ $("predNote").textContent = "This test was not part of this run."; return; }
+  $("predNote").textContent = `When slides are run before outcomes arrive, the rule cannot balance responders against non-responders. It can still use whatever is known beforehand that leans towards response. Each row is a level of that knowledge, measured on cohorts of 100 to 400 patients with the weighted analysis, which is valid for any predictor. "Simulated" predictors are scores drawn higher for responders; an AUC of 0.5 is chance and 1.0 is the known response.`;
+  const pick = (rows, test) => rows.find(test);
+  const rungs = [
+    ["Subtype only", r => r.auc === 0.5],
+    ["Subtype and a routine pre-treatment field", r => r.rule === "weighted" && !r.simulated],
+    ["Subtype and a predictor, AUC 0.70", r => r.rule === "weighted" && r.simulated && Math.abs(r.auc - 0.7) < 1e-6],
+    ["Subtype and a predictor, AUC 0.80", r => r.rule === "weighted" && r.simulated && Math.abs(r.auc - 0.8) < 1e-6],
+    ["Subtype and a predictor, AUC 0.90", r => r.rule === "weighted" && r.simulated && Math.abs(r.auc - 0.9) < 1e-6],
+    ["Outcome known: bank first", r => r.auc === 1]];
+  const trials = [["ispy2", "Main trial"], ["gse25066", "Second trial"]].filter(([k]) => P[k]);
+  const top = Math.max(...trials.flatMap(([k]) => P[k].filter(r => r.rule !== "chase").map(r => r.weighted_fewer_pct_mean)));
+  let h = `<tr><th>What is known before profiling</th>${trials.map(([, n]) => `<th>${n}: fewer patients for the same shortlist</th>`).join("")}</tr>`;
+  rungs.forEach(([name, test], i) => { h += `<tr><td>${i === rungs.length - 1 ? "<b>" + name + "</b>" : name}</td>` + trials.map(([k]) => { const r = pick(P[k], test); if(!r) return "<td>–</td>";
+    const v = r.weighted_fewer_pct_mean, field = (!r.simulated && r.rule === "weighted") ? ` <span style="color:var(--muted)">${esc(r.predictor.split(",")[0])}, AUC ${fmt(r.auc, 2)}</span>` : "";
+    return `<td class="num"><span class="bar ${i === rungs.length - 1 ? "gui" : "rnd"}" style="width:${Math.max(180 * v / top, 2)}px;${v < 0 ? "background:var(--bad)" : ""}"></span>${fmt(v)}% <span style="color:var(--muted)">(${fmt(r.weighted_fewer_pct_min)} to ${fmt(r.weighted_fewer_pct_max)})</span>${field}</td>`; }).join("") + `</tr>`; });
+  $("predTable").innerHTML = h;
+  const first = trials.map(([k, n]) => { const r = pick(P[k], x => x.rule === "chase" && x.simulated && Math.abs(x.auc - 0.8) < 1e-6); return r ? `${fmt(r.weighted_fewer_pct_mean)}% in the ${n.toLowerCase()}` : ""; }).filter(Boolean).join(" and ");
+  $("predSay").textContent = `The rule behind these rows takes the next patient from the group that most sharpens the weighted estimate, so no group is starved. A first attempt simply chased likely responders. Under the same analysis it did worse than taking patients as they come (${first} at an AUC of 0.8), because a few patients ended up standing for very many. The predictors are simulated, and a weak one can cost a little. No published predictor was run on these trials.`;
+}
+
+/* ---------- part 1: the calculator ---------- */
+const W2 = M.kinds.map((_, k) => Math.pow(M.weights[k >> 1], 2));
+const startCounts = () => D.examples.random[0].counts[0].slice();
+let counts = startCounts();
+const gainOf = c => c.map((n, k) => n >= M.available[k] ? -1 : W2[k] / (n * (n + 1)));
+const variance = c => c.reduce((a, n, k) => a + W2[k] / n, 0);
+function guidedAhead(c, steps){ c = c.slice(); for(let i = 0; i < steps; i++){ const g = gainOf(c), k = g.indexOf(Math.max(...g)); if(g[k] < 0) break; c[k]++; } return c; }
+function randomAhead(c, steps){ const left = c.map((n, k) => Math.max(M.available[k] - n, 0)), tot = left.reduce((a, b) => a + b, 0); return c.map((n, k) => n + (tot ? steps * left[k] / tot : 0)); }
+function drawCalc(){
+  const g = gainOf(counts), top = Math.max(...g), best = g.indexOf(top);
+  let h = "";
+  M.kinds.forEach((name, k) => { const none = g[k] < 0;
+    h += `<span class="${k === best ? "best" : none ? "none" : ""}">${esc(name)}</span><span class="t"><i style="width:${none ? 0 : 100 * g[k] / top}%"></i></span><span class="num r" style="text-align:right;color:var(--muted)">${none ? "none left" : fmt(100 * g[k] / top) + "%"}</span>`; });
+  $("gain").innerHTML = h;
+  const total = counts.reduce((a, b) => a + b, 0);
+  $("verdict").innerHTML = top < 0 ? "Every kind is used up." :
+    `Profile next: <span style="color:var(--good)">${esc(M.kinds[best])}</span><small>You have ${counts[best]} of this kind among ${total} patients. Bars are relative to the best choice.</small>`;
+  const steps = Math.max(1, Math.min(500, Math.round(+$("ahead").value || 0))), left = M.available.reduce((a, b) => a + b, 0) - total;
+  if(steps > left){ $("aheadOut").textContent = `The archive holds only ${Math.max(left, 0)} more patients.`; return; }
+  const vg = variance(guidedAhead(counts, steps));
+  let lo = steps, hi = left, reach = variance(randomAhead(counts, hi)) <= vg;
+  if(reach){ for(let i = 0; i < 40; i++){ const mid = (lo + hi) / 2; if(variance(randomAhead(counts, mid)) <= vg) hi = mid; else lo = mid; } }
+  $("aheadOut").innerHTML = reach ?
+    `By the rule, the next <b class="num">${steps}</b> chosen patients sharpen the score as much as about <b class="num">${fmt(hi)}</b> patients who arrive by chance: <b style="color:var(--good)">${fmt(hi - steps)} fewer, about ${usd((hi - steps) * price)}</b>. This is the rule&rsquo;s own estimate. It can differ from the saving measured in the replay above.` :
+    `By the rule, the next <b class="num">${steps}</b> chosen patients sharpen the score more than all ${left} remaining patients would if they arrived by chance.`;
+}
+function buildKinds(){
+  let h = `<span class="h">Subtype</span><span class="h">Non-resp.</span><span class="h">Responders</span>`;
+  M.subtypes.forEach((s, i) => { h += `<span>${esc(s)} <span style="color:var(--muted)">(${fmt(100 * M.weights[i])}% of archive)</span></span>`;
+    for(const r of [0, 1]){ const k = 2 * i + r; h += `<input type="number" id="cnt${k}" min="1" max="${M.available[k]}" step="1" value="${counts[k]}" aria-label="${esc(M.kinds[k])}">`; } });
+  $("kinds").innerHTML = h;
+  M.kinds.forEach((_, k) => $("cnt" + k).addEventListener("input", e => { counts[k] = Math.max(1, Math.min(M.available[k], Math.round(+e.target.value || 1))); drawCalc(); }));
+}
+function setCounts(c){ counts = c; counts.forEach((n, k) => $("cnt" + k).value = n); drawCalc(); }
+
+/* ---------- part 2: tables ---------- */
+function onceTable(){
+  const R = D.decisions.random, G = D.decisions.guided, mx = Math.max(...R.decided_once_final_top_rejected);
+  let h = `<tr><th>Review held at</th><th>Spent so far</th><th>Final top ${K} rejected, patients as they come</th><th>The same, patients chosen by subtype and response</th><th class="r">Number one rejected, as they come</th><th class="r">Chosen</th></tr>`;
+  REV.slice(0, -1).forEach((n, j) => {
+    h += `<tr><td class="num">${n} patients</td><td class="num">${usd(n * price)}</td>` +
+      `<td class="num"><span class="bar rnd" style="width:${110 * R.decided_once_final_top_rejected[j] / mx}px"></span>${fmt(R.decided_once_final_top_rejected[j], 1)}</td>` +
+      `<td class="num"><span class="bar gui" style="width:${110 * G.decided_once_final_top_rejected[j] / mx}px"></span>${fmt(G.decided_once_final_top_rejected[j], 1)}</td>` +
+      `<td class="r num">${pct(R.decided_once_number_one_rejected_pct[j])}</td><td class="r num">${pct(G.decided_once_number_one_rejected_pct[j])}</td></tr>`; });
+  $("onceTable").innerHTML = h;
+}
+let alertWay = "random";
+const show = (v, d, unit) => v == null ? "–" : fmt(v, d) + (unit || "");
+function keepTable(){
+  const Dn = D.decisions[alertWay];
+  let h = `<tr><th>Review at</th><th>Spent so far</th><th class="r">Never revisited</th><th class="r">Re-analysed at every second review</th><th class="r">Re-checked at every review</th><th class="r">Held as go in the decision log</th></tr>`;
+  REV.slice(0, -1).forEach((n, j) => { h += `<tr><td class="num">${n} patients</td><td class="num">${usd(n * price)}</td><td class="r num">${fmt(Dn.frozen_at_first_review_in_hand[j], 1)}</td>` +
+    `<td class="r num">${fmt(Dn.reanalysed_every_second_review_in_hand[j], 1)}</td><td class="r num" style="color:var(--good)">${fmt(Dn.rechecked_in_hand[j], 1)}</td><td class="r num">${fmt(Dn.living_log_in_hand[j], 1)}</td></tr>`; });
+  $("keepTable").innerHTML = h;
+}
+function alertTable(){
+  const A = D.alerts[alertWay];
+  let h = `<tr><th>Review at</th><th class="r">Places on the shortlist that change hands</th><th class="r">First-time alerts</th><th class="r">of those, in the final top ${K}</th><th class="r">in the final top ${2 * K}</th><th class="r">Still on at the next review</th><th class="r">of those, in the final top ${K}</th><th class="r">in the final top ${2 * K}</th><th class="r">Three reviews in a row: in the final top ${K}</th></tr>`;
+  A.reviews.forEach((n, j) => { h += `<tr><td class="num">${n} patients</td><td class="r num">${fmt(A.places_changing_hands[j], 1)}</td><td class="r num">${fmt(A.first_time_alerts[j], 1)}</td>` +
+    `<td class="r num">${fmt(A.alerts_ending_in_final_top_pct[j])}%</td><td class="r num">${fmt(A.alerts_ending_in_twice_the_top_pct[j])}%</td>` +
+    `<td class="r num">${show(A.confirmed2[j], 1)}</td><td class="r num">${show(A.confirmed2_in_final_top_pct[j], 0, "%")}</td><td class="r num">${show(A.confirmed2_in_twice_the_top_pct[j], 0, "%")}</td><td class="r num">${show(A.confirmed3_in_final_top_pct[j], 0, "%")}</td></tr>`; });
+  $("alertTable").innerHTML = h;
+  const c = Math.max(0, +$("alertCost").value || 0);
+  let t = `<tr><th>Review at</th><th class="r">Alerts raised</th><th class="r">Cost per target that ends in the final top ${K}, following every alert</th><th class="r">waiting for a second review</th><th class="r">waiting for a third</th></tr>`;
+  const per = p => p ? usd(c / (p / 100)) : "–";
+  A.reviews.forEach((n, j) => { t += `<tr><td class="num">${n} patients</td><td class="r num">${fmt(A.first_time_alerts[j], 1)}</td><td class="r num">${per(A.alerts_ending_in_final_top_pct[j])}</td><td class="r num">${per(A.confirmed2_in_final_top_pct[j])}</td><td class="r num">${per(A.confirmed3_in_final_top_pct[j])}</td></tr>`; });
+  $("costTable").innerHTML = t;
+}
+
+/* ---------- part 3: other choices and a second trial ---------- */
+function robustTables(){
+  const R = D.robustness;
+  if(R){
+    const lo = Math.min(...R.map(r => r.fewer_pct_mean_100_to_400)), hi = Math.max(...R.map(r => r.fewer_pct_mean_100_to_400));
+    $("robustNote").textContent = `Each row re-runs the comparison with one choice changed. The saving is the average over cohorts of 100 to 400 chosen patients. Across the rows it runs from ${fmt(lo)}% to ${fmt(hi)}%.`;
+    let h = `<tr><th>Variant</th><th class="r">Genes ranked</th><th class="r">Replays per way</th><th class="r">Fewer patients for the same shortlist</th><th class="r">Random cohort equal to 300 chosen</th><th class="r">Final top targets rejected at 100</th><th class="r">Number one rejected at 100, as they come</th><th class="r">chosen</th></tr>`;
+    R.forEach((r, i) => { h += `<tr${i ? "" : ' style="color:var(--good)"'}><td>${esc(r.variant)}</td><td class="r num">${fmt(r.genes)}</td><td class="r num">${r.histories}</td><td class="r num">${fmt(r.fewer_pct_mean_100_to_400)}% <span style="color:var(--muted)">(${fmt(r.fewer_pct_min)} to ${fmt(r.fewer_pct_max)})</span></td>` +
+      `<td class="r num">${fmt(r.random_patients_equal_to_300_chosen)}</td><td class="r num">${fmt(r.final_top_rejected_at_100_pct)}%</td><td class="r num">${fmt(r.number_one_rejected_at_100_pct)}%</td><td class="r num">${fmt(r.number_one_rejected_at_100_chosen_pct)}%</td></tr>`; });
+    $("robustTable").innerHTML = h;
+  }
+  const S = D.second; if(!S){ $("secondNote").textContent = "The second trial was not part of this run."; return; }
+  const m = S.meta;
+  $("secondTitle").textContent = "A second trial: " + m.dataset;
+  $("secondNote").textContent = `${m.patients} patients of an earlier, separate study, treated with chemotherapy before surgery and measured on another array platform. Two subtypes (${m.subtypes.join(", ")}) by response, ${fmt(m.genes)} surface proteins, ${m.histories} replays per way. Only ${m.available[m.kinds.indexOf("ER+, responder")]} patients are ER-positive responders, so a chosen cohort runs out of the kind it wants most.`;
+  const fewer = cohortTable(S, "secondTable");
+  $("secondSay").textContent = fewer.length ? `In this trial the saving up to 300 chosen patients runs from ${fmt(Math.min(...fewer))}% to ${fmt(Math.max(...fewer))}%. With ${m.reviews[0]} patients, ${fmt(S.decisions.random.decided_once_final_top_rejected[0], 1)} of the final top ${m.shortlist} are rejected.` : "";
+}
+
+function segment(el, value, onPick){
+  el.innerHTML = Object.entries(WAYS).map(([k, v]) => `<button type="button" data-k="${k}" aria-pressed="${k === value}">${v}</button>`).join("");
+  el.querySelectorAll("button").forEach(b => b.addEventListener("click", () => { el.querySelectorAll("button").forEach(x => x.setAttribute("aria-pressed", x === b)); onPick(b.dataset.k); }));
+}
+
+/* ---------- part 2: the decision log replay ---------- */
+let exWay = "random", exIdx = 0, exRev = 0, exGene = M.number_one;
+const lost = D.examples.random.findIndex(e => e.ranks[e.genes.indexOf(M.number_one)][0] > K);
+function runLog(ex){                  // the same logic as DecisionLog in the Python file
+  return ex.genes.map((gene, gi) => { let decision = null, pending = 0; return ex.ranks[gi].map(rank => {
+    const outcome = rank <= K; let event = "";
+    if(decision === null){ decision = outcome; event = "first"; }
+    else if(outcome === decision){ pending = 0; }
+    else { pending++; if(pending >= M.confirm){ decision = outcome; pending = 0; event = outcome ? "reopened" : "dropped"; } else event = outcome ? "enter" : "leave"; }
+    return {rank, outcome, decision, event}; }); });
+}
+const EVENT = {enter:["alert", "alert: would enter"], leave:["alert", "alert: would leave"], reopened:["flip", "reopened"], dropped:["bad", "dropped"]};
+function drawReplay(){
+  const ex = D.examples[exWay][exIdx], log = runLog(ex), j = exRev, n = REV[j];
+  if(!ex.genes.includes(exGene)) exGene = ex.genes[0];
+  $("stepper").innerHTML = REV.map((r, i) => `<button type="button" data-i="${i}" aria-pressed="${i === j}">${r}</button>`).join("");
+  $("stepper").querySelectorAll("button").forEach(b => b.addEventListener("click", () => { exRev = +b.dataset.i; drawReplay(); }));
+  $("build").innerHTML = `<dt>Build</dt><dd class="mono">${ex.builds[j]}</dd><dt>Cohort</dt><dd class="num">${n} patients, ${usd(n * price)}</dd><dt>Rule re-run</dt><dd class="mono">${esc(M.rule)}</dd>`;
+  const mx = Math.max(...ex.counts[j]);
+  $("mix").innerHTML = M.subtypes.map((s, i) => `<div><div class="pair"><i style="height:${100 * ex.counts[j][2 * i] / mx}%" title="non-responders"></i><i style="height:${100 * ex.counts[j][2 * i + 1] / mx}%" title="responders"></i></div>${esc(s)}<br><span class="num">${ex.counts[j][2 * i]} / ${ex.counts[j][2 * i + 1]}</span></div>`).join("");
+  const by = {enter:[], leave:[], reopened:[], dropped:[]};
+  log.forEach((rows, gi) => { const e = rows[j].event; if(by[e]) by[e].push(gi); });
+  const names = list => list.map(gi => `<button type="button" data-g="${esc(ex.genes[gi])}">${esc(ex.genes[gi])}</button>`).join(", ");
+  let ev = "";
+  if(j === 0) ev = `<div class="event"><span class="chip go">first decisions</span><span>The top ${K} are go. Every other target is rejected, with the rule stored.</span></div>`;
+  else for(const k of ["reopened", "enter", "leave", "dropped"]) if(by[k].length) ev += `<div class="event"><span class="chip ${EVENT[k][0]}">${EVENT[k][1]}</span><span class="genes">${names(by[k])}</span></div>`;
+  if(j && !ev) ev = `<div class="event"><span class="chip no">no change</span><span>Every stored decision still holds.</span></div>`;
+  $("events").innerHTML = ev + `<div class="event" style="color:var(--muted);font-size:12.5px">Bars above: non-responders / responders profiled in each subtype.</div>`;
+  const hs = $("hindsight").checked;
+  const order = ex.genes.map((_, gi) => gi).filter(gi => log[gi][j].decision || log[gi][j].outcome || log[gi][j].event).sort((a, b) => ex.ranks[a][j] - ex.ranks[b][j]);
+  let h = `<tr><th class="r">Rank now</th><th>Target</th><th>Decision</th><th>This review</th><th class="r">Since last review</th>${hs ? '<th class="r">Final rank</th>' : ""}</tr>`;
+  for(const gi of order){ const r = log[gi][j], prev = j ? ex.ranks[gi][j - 1] : null, d = prev === null ? 0 : prev - r.rank;
+    h += `<tr data-g="${esc(ex.genes[gi])}" aria-current="${ex.genes[gi] === exGene}"><td class="r num mono">${r.rank}</td><td class="mono">${esc(ex.genes[gi])}</td>` +
+      `<td><span class="chip ${r.decision ? "go" : "no"}">${r.decision ? "go" : "rejected"}</span></td>` +
+      `<td>${EVENT[r.event] ? `<span class="chip ${EVENT[r.event][0]}">${EVENT[r.event][1]}</span>` : ""}</td>` +
+      `<td class="r num mono ${d > 0 ? "up" : d < 0 ? "down" : "flat"}">${prev === null ? "" : d > 0 ? "+" + d : d}</td>${hs ? `<td class="r num mono">${ex.final[gi]}</td>` : ""}</tr>`; }
+  $("shortTable").innerHTML = h;
+  document.querySelectorAll("#shortTable tr[data-g], #events button[data-g]").forEach(el => el.addEventListener("click", () => { exGene = el.dataset.g; drawReplay(); }));
+  // the selected target
+  const gi = ex.genes.indexOf(exGene), rows = log[gi];
+  $("geneName").textContent = exGene;
+  const firstOn = rows.findIndex(r => r.outcome);
+  $("geneNote").textContent = `Final rank ${ex.final[gi]} of ${fmt(M.genes)} surface proteins. ` + (rows[0].outcome ? `On the shortlist from the first review.` :
+    firstOn < 0 ? `Never on the shortlist in this history.` : `Rejected at ${REV[0]} patients, first back on the shortlist at ${REV[firstOn]}.`);
+  $("geneLog").innerHTML = `<tr><th>Review</th>${REV.map(r => `<th class="r">${r}</th>`).join("")}</tr><tr><td>Rank</td>${rows.map(r => `<td class="r num mono">${r.rank}</td>`).join("")}</tr>` +
+    `<tr><td>Decision</td>${rows.map(r => `<td class="r"><span class="chip ${r.decision ? "go" : "no"}">${r.decision ? "go" : "no"}</span></td>`).join("")}</tr>`;
+  drawPath(rows, j);
+}
+function drawPath(rows, j){
+  if($("decisions").hidden) return;
+  const {g, w, h} = setupCanvas($("path"), 300), m = {l:60, r:14, t:16, b:34};
+  const X = i => m.l + i / (REV.length - 1) * (w - m.l - m.r), lmax = Math.log10(M.genes), Y = r => m.t + Math.log10(r) / lmax * (h - m.t - m.b);
+  g.fillStyle = "rgba(76,195,138,.10)"; g.fillRect(m.l, m.t, w - m.l - m.r, Y(K) - m.t);
+  g.font = "12px " + css("--mono"); g.textBaseline = "middle";
+  for(const r of [1, 5, 25, 100, 500, M.genes]){ g.strokeStyle = r === K ? css("--good") : css("--line"); g.lineWidth = 1; g.setLineDash(r === K ? [5, 4] : []);
+    g.beginPath(); g.moveTo(m.l, Y(r)); g.lineTo(w - m.r, Y(r)); g.stroke(); g.setLineDash([]); g.fillStyle = r === K ? css("--good") : css("--muted"); g.textAlign = "right"; g.fillText(r, m.l - 8, Y(r)); }
+  g.textAlign = "center"; REV.forEach((r, i) => { g.fillStyle = i === j ? css("--text") : css("--muted"); g.fillText(r, X(i), h - m.b + 16); });
+  g.fillStyle = css("--good"); g.textAlign = "left"; g.fillText("shortlist", m.l + 6, m.t + 10);
+  g.beginPath(); rows.forEach((r, i) => i ? g.lineTo(X(i), Y(r.rank)) : g.moveTo(X(i), Y(r.rank))); g.strokeStyle = css("--soft"); g.lineWidth = 2; g.lineJoin = "round"; g.stroke();
+  rows.forEach((r, i) => { g.beginPath(); g.arc(X(i), Y(r.rank), i === j ? 6.5 : 4.5, 0, 7); g.fillStyle = r.outcome ? css("--good") : css("--muted"); g.fill();
+    if(EVENT[r.event]){ g.strokeStyle = r.event === "reopened" ? css("--method") : r.event === "dropped" ? css("--bad") : css("--data"); g.lineWidth = 2.5; g.beginPath(); g.arc(X(i), Y(r.rank), 9.5, 0, 7); g.stroke(); } });
+  g.save(); g.translate(10, m.t + (h - m.t - m.b) / 2); g.rotate(-Math.PI / 2); g.textAlign = "center"; g.fillStyle = css("--muted"); g.fillText("rank at each review", 0, 0); g.restore();
+}
+
+/* ---------- words that come from the data ---------- */
+function headline(){
+  const s = sameAsRandom(300), f = s.random - 300, R = D.decisions.random, G = D.decisions.guided, j300 = REV.indexOf(300);
+  const early = REV.filter(n => n <= 400).map(n => { const e = sameAsRandom(n); return 100 * (e.random - n) / e.random; });
+  const avg = early.reduce((a, b) => a + b, 0) / early.length;
+  const all = (D.robustness || []).map(r => r.fewer_pct_mean_100_to_400);
+  const robust = all.length ? `Under other choices: ${fmt(Math.min(...all))}% to ${fmt(Math.max(...all))}%.` : "";
+  const subs = REV.filter(n => n <= 400).map(n => { const e = sameAsRandom(n, "subtype"); return Math.max(100 * (e.random - n) / e.random, 0); });
+  const sub = subs.reduce((a, b) => a + b, 0) / subs.length;
+  const FG = forecastGroups().map(g => g.seen.reduce((a, b) => a + b, 0) / g.seen.length);
+  const one = COHORTS.map(c => c[1].decisions.random.decided_once_number_one_rejected_pct[0]);
+  const range = a => fmt(Math.min(...a)) === fmt(Math.max(...a)) ? fmt(a[0]) + "%" : fmt(Math.min(...a)) + "–" + fmt(Math.max(...a)) + "%";
+  const AM = (D.adjusted || []).filter(r => r.trial === M.dataset), adjRow = AM.find(r => r.score !== "as measured"), rawRow = AM.find(r => r.score === "as measured");
+  $("tiles").innerHTML =
+    `<div class="tile one"><b class="num">${FG.length > 1 ? range(FG) : fmt(avg) + "%"} fewer patients</b><span>for the same shortlist when subtype and outcome are known before profiling: ${fmt(avg)}% on the main trial. The size follows how rare the less common outcome is, and can be forecast from counts alone</span></div>` +
+    `<div class="tile one"><b class="num">${usd(f * price)}</b><span>is what the ${fmt(f)} patients saved at 300 cost on the main trial, before any lab or analyst time</span></div>` +
+    (adjRow ? `<div class="tile one"><b class="num">${fmt(adjRow.fewer_pct_mean)}%</b><span>is the saving on the main trial after ER level and proliferation are removed from every gene. It was ${fmt(rawRow.fewer_pct_mean)}% before: the saving comes from how patients are chosen, not from what the ranking finds</span></div>` : "") +
+    `<div class="tile two"><b class="num">${fmt(R.frozen_at_first_review_in_hand[0], 1)} of ${K}</b><span>of the whole archive&rsquo;s top ${K} are on a ${REV[0]}-patient shortlist, on average. Small shortlists are unstable in every cohort replayed, the spatial one included</span></div>`;
+  $("priceNote").textContent = `Cost of one more patient: ${usd(price)}. The default is one slide per patient at a US core-facility list price. With a tissue array several patients share a slide, each as a small core. Every dollar figure on this page follows these two numbers; the patient counts do not change.`;
+  $("curveNote").textContent = `${M.histories} replays for each way of choosing. A replay adds the main trial's ${M.patients} patients in a new order and rebuilds the ranking of ${fmt(M.genes)} surface proteins every 10 patients. "Final" is the ranking from all ${M.patients}.`;
+  $("decLead").textContent = `A review keeps the top ${K} surface proteins and rejects the rest. With ${REV[0]} patients, on average ${fmt(R.decided_once_final_top_rejected[0], 1)} of the ${K} that the whole archive puts at the top are not on the shortlist yet, and a shortlist that is decided once never finds out. This part measures that, and shows a log that keeps every decision under watch. It does not claim that the late arrivals are real targets: part 3 tests that.`;
+  $("replayNote").textContent = `The first 12 replays of each kind, unselected. Step through the reviews: at each one a new build re-runs every stored rule. Click a target to follow it.`;
+  $("ruleRecord").textContent = `{ "target": "${M.number_one}",\n  "decision": "rejected",\n  "rule": "${M.rule}",\n  "build": "${D.examples.random[Math.max(lost, 0)].builds[0]}",\n  "recheck": "every build",\n  "confirm": "${M.confirm} reviews in a row" }`;
+  $("checks").innerHTML = D.checks.map(c => `<div class="check"><span class="chip ${c.ok ? "go" : "bad"}">${c.ok ? "pass" : "fail"}</span><span><b>${esc(c.name)}.</b> ${esc(c.text)}</span></div>`).join("");
+}
+
+/* ---------- start ---------- */
+function redrawMoney(){ headline(); drawCurve(); saySelection(); equalTable(); drawCalc(); fcDraw(); onceTable(); keepTable(); alertTable(); drawReplay(); drawSecond(); drawSpatial(); drawPred(); }
+$("price").value = slidePrice;
+function setCost(){ const v = +$("price").value, n = Math.round(+$("perSlide").value); if(v >= 0 && isFinite(v)) slidePrice = v; if(n >= 1 && n <= 40) perSlide = n; price = slidePrice / perSlide; redrawMoney(); }
+$("price").addEventListener("input", setCost); $("perSlide").addEventListener("input", setCost);
+$("nsel").addEventListener("input", () => { drawCurve(); saySelection(); });
+const drawSecond = () => { if(D.second) drawCurveOn("curve2", D.second, null); };
+watch("curve", drawCurve); watch("curve2", drawSecond); watch("curve3", drawSpatial);
+if(SPK.length > 1) seg($("spWhich"), SPK.map(k => [k, "Outcome at " + k]), spWhich, k => { spWhich = k; spatialCard(); });
+seg($("fcPreset"), PRESETS.map((p, i) => [String(i), p.name]).concat([["-1", "Your own"]]), "0", k => fcSet(+k));
+fcRows = archOf(PRESETS[0].S); fcBuild();
+$("fcAdd").addEventListener("click", () => { if(fcRows.length < 8){ fcOwn(); fcRows.push({name:"Subtype " + (fcRows.length + 1), a:50, b:50}); fcBuild(); fcDraw(); } });
+$("fcDel").addEventListener("click", () => { if(fcRows.length > 1){ fcOwn(); fcRows.pop(); fcBuild(); fcDraw(); } });
+$("alertCost").addEventListener("input", alertTable);
+buildKinds();
+$("addOne").addEventListener("click", () => setCounts(guidedAhead(counts, 1)));
+$("addTen").addEventListener("click", () => setCounts(guidedAhead(counts, 10)));
+$("resetCounts").addEventListener("click", () => setCounts(startCounts()));
+$("ahead").addEventListener("input", drawCalc);
+segment($("alertWay"), alertWay, k => { alertWay = k; keepTable(); alertTable(); });
+segment($("exWay"), exWay, k => { exWay = k; drawReplay(); });
+$("exHist").innerHTML = D.examples.random.map((e, i) => `<option value="${i}">${e.history}</option>`).join("");
+$("exHist").addEventListener("change", e => { exIdx = +e.target.value; drawReplay(); });
+$("hindsight").addEventListener("change", drawReplay);
+// open on a history in which the eventual number one is rejected at the first review, if the first 12 hold one
+if(lost >= 0){ exIdx = lost; $("exHist").value = lost; }
+exRev = 3;
+const TABS = ["patients", "decisions", "robustness", "yours"];
+function showTab(name, setHash){
+  if(!TABS.includes(name)) return;
+  for(const k of TABS){ $(k).hidden = k !== name; $("tab-" + k).setAttribute("aria-selected", k === name); }
+  if(setHash){ try { history.replaceState(null, "", "#" + name); } catch(e){ try { location.hash = name; } catch(e2){} } }
+  if(name === "patients"){ drawCurve(); drawPred(); } else if(name === "decisions") drawReplay(); else if(name === "robustness"){ drawSecond(); drawSpatial(); }
+}
+for(const k of TABS) $("tab-" + k).addEventListener("click", () => { showTab(k, true); const bar = document.querySelector(".tabbar"); if(bar.getBoundingClientRect().top <= 0) $(k).scrollIntoView(); });
+window.addEventListener("hashchange", () => showTab(location.hash.slice(1), false));
+robustTables(); sayPred(); forecastTable(); acrossTable(); spatialCard(); knownTable(); adjustedTable();
+alertTable(); redrawMoney();
+showTab(location.hash.slice(1), false);
+let rz; window.addEventListener("resize", () => { clearTimeout(rz); rz = setTimeout(() => { drawCurve(); drawReplay(); drawSecond(); drawSpatial(); drawPred(); }, 120); });
+if(document.fonts && document.fonts.ready) document.fonts.ready.then(() => { drawCurve(); drawReplay(); drawSecond(); drawSpatial(); drawPred(); });
+})();
+</script>
+</body>
+</html>

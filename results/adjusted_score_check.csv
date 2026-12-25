@@ -1,0 +1,5 @@
+trial,score,targets_above_best_shuffled,fewer_pct_mean,fewer_pct_min,fewer_pct_max,number_one_rejected_at_100_pct,final_top_rejected_at_100,top_measured_in_second,of_those_in_second_top,score_correlation_with_second
+I-SPY2 (GEO GSE194040),as measured,66,27.21,24.71,28.66,54.8,18.72,20.0,5.0,0.27
+I-SPY2 (GEO GSE194040),ER level and proliferation removed,5,26.46,24.89,27.6,71.8,21.81,21.0,0.0,0.04
+Hatzis et al. 2011 (GEO GSE25066),as measured,2,40.07,27.91,46.51,53.6,19.57,,,
+Hatzis et al. 2011 (GEO GSE25066),ER level and proliferation removed,0,40.12,27.61,47.1,77.0,21.64,,,

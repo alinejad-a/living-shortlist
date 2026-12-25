@@ -1,0 +1,1677 @@
+build,patients,gene,rank,rule_says,decision,event
+B-84408605,100,ABCA1,897,rejected,rejected,first decision
+B-84408605,100,ABCA7,373,rejected,rejected,first decision
+B-84408605,100,ABCA8,517,rejected,rejected,first decision
+B-84408605,100,ABCB1,955,rejected,rejected,first decision
+B-84408605,100,ABCB4,557,rejected,rejected,first decision
+B-84408605,100,ABCB5,340,rejected,rejected,first decision
+B-84408605,100,ABCB6,259,rejected,rejected,first decision
+B-84408605,100,ABCC1,138,rejected,rejected,first decision
+B-84408605,100,ABCC10,683,rejected,rejected,first decision
+B-84408605,100,ABCC11,1230,rejected,rejected,first decision
+B-84408605,100,ABCC2,381,rejected,rejected,first decision
+B-84408605,100,ABCC3,116,rejected,rejected,first decision
+B-84408605,100,ABCC4,312,rejected,rejected,first decision
+B-84408605,100,ABCC5,599,rejected,rejected,first decision
+B-84408605,100,ABCC6,1283,rejected,rejected,first decision
+B-84408605,100,ABCC9,499,rejected,rejected,first decision
+B-84408605,100,ABCG2,704,rejected,rejected,first decision
+B-84408605,100,ABCG5,1020,rejected,rejected,first decision
+B-84408605,100,ACE,511,rejected,rejected,first decision
+B-84408605,100,ACE2,1057,rejected,rejected,first decision
+B-84408605,100,ACHE,790,rejected,rejected,first decision
+B-84408605,100,ACKR2,856,rejected,rejected,first decision
+B-84408605,100,ACKR4,272,rejected,rejected,first decision
+B-84408605,100,ACVR1,559,rejected,rejected,first decision
+B-84408605,100,ACVR1B,924,rejected,rejected,first decision
+B-84408605,100,ACVR1C,967,rejected,rejected,first decision
+B-84408605,100,ACVR2A,1012,rejected,rejected,first decision
+B-84408605,100,ACVR2B,224,rejected,rejected,first decision
+B-84408605,100,ACVRL1,617,rejected,rejected,first decision
+B-84408605,100,ADAM10,393,rejected,rejected,first decision
+B-84408605,100,ADAM12,385,rejected,rejected,first decision
+B-84408605,100,ADAM15,1152,rejected,rejected,first decision
+B-84408605,100,ADAM17,691,rejected,rejected,first decision
+B-84408605,100,ADAM19,1294,rejected,rejected,first decision
+B-84408605,100,ADAM20,589,rejected,rejected,first decision
+B-84408605,100,ADAM21,809,rejected,rejected,first decision
+B-84408605,100,ADAM22,391,rejected,rejected,first decision
+B-84408605,100,ADAM23,201,rejected,rejected,first decision
+B-84408605,100,ADAM28,1151,rejected,rejected,first decision
+B-84408605,100,ADAM29,877,rejected,rejected,first decision
+B-84408605,100,ADAM30,770,rejected,rejected,first decision
+B-84408605,100,ADAM33,1245,rejected,rejected,first decision
+B-84408605,100,ADAM8,531,rejected,rejected,first decision
+B-84408605,100,ADAM9,286,rejected,rejected,first decision
+B-84408605,100,ADCY3,507,rejected,rejected,first decision
+B-84408605,100,ADCY5,512,rejected,rejected,first decision
+B-84408605,100,ADCY8,640,rejected,rejected,first decision
+B-84408605,100,ADCY9,2,go,go,first decision
+B-84408605,100,ADORA1,6,go,go,first decision
+B-84408605,100,ADORA2A,936,rejected,rejected,first decision
+B-84408605,100,ADORA2B,1249,rejected,rejected,first decision
+B-84408605,100,ADRA1B,779,rejected,rejected,first decision
+B-84408605,100,ADRA2A,28,rejected,rejected,first decision
+B-84408605,100,ADRA2B,386,rejected,rejected,first decision
+B-84408605,100,ADRA2C,1104,rejected,rejected,first decision
+B-84408605,100,ADRB2,1082,rejected,rejected,first decision
+B-84408605,100,AGER,958,rejected,rejected,first decision
+B-84408605,100,AGRN,76,rejected,rejected,first decision
+B-84408605,100,AGTR1,144,rejected,rejected,first decision
+B-84408605,100,AGTR2,778,rejected,rejected,first decision
+B-84408605,100,AJAP1,267,rejected,rejected,first decision
+B-84408605,100,ALCAM,736,rejected,rejected,first decision
+B-84408605,100,ALK,421,rejected,rejected,first decision
+B-84408605,100,ALPI,959,rejected,rejected,first decision
+B-84408605,100,ALPL,376,rejected,rejected,first decision
+B-84408605,100,ALPP,1157,rejected,rejected,first decision
+B-84408605,100,AMBP,1106,rejected,rejected,first decision
+B-84408605,100,AMIGO1,168,rejected,rejected,first decision
+B-84408605,100,AMIGO2,439,rejected,rejected,first decision
+B-84408605,100,AMN,1218,rejected,rejected,first decision
+B-84408605,100,ANK2,893,rejected,rejected,first decision
+B-84408605,100,ANO1,39,rejected,rejected,first decision
+B-84408605,100,ANO2,1290,rejected,rejected,first decision
+B-84408605,100,ANO5,129,rejected,rejected,first decision
+B-84408605,100,ANO6,264,rejected,rejected,first decision
+B-84408605,100,ANO9,122,rejected,rejected,first decision
+B-84408605,100,ANPEP,596,rejected,rejected,first decision
+B-84408605,100,ANTXR1,83,rejected,rejected,first decision
+B-84408605,100,ANTXR2,535,rejected,rejected,first decision
+B-84408605,100,ANXA13,1027,rejected,rejected,first decision
+B-84408605,100,AOC3,210,rejected,rejected,first decision
+B-84408605,100,APCDD1,768,rejected,rejected,first decision
+B-84408605,100,APLNR,343,rejected,rejected,first decision
+B-84408605,100,APLP1,888,rejected,rejected,first decision
+B-84408605,100,APLP2,303,rejected,rejected,first decision
+B-84408605,100,APMAP,1099,rejected,rejected,first decision
+B-84408605,100,APP,354,rejected,rejected,first decision
+B-84408605,100,AQP1,280,rejected,rejected,first decision
+B-84408605,100,AQP10,1165,rejected,rejected,first decision
+B-84408605,100,AQP11,805,rejected,rejected,first decision
+B-84408605,100,AQP2,942,rejected,rejected,first decision
+B-84408605,100,AQP3,971,rejected,rejected,first decision
+B-84408605,100,AQP4,167,rejected,rejected,first decision
+B-84408605,100,AQP5,846,rejected,rejected,first decision
+B-84408605,100,AQP8,1044,rejected,rejected,first decision
+B-84408605,100,AQP9,594,rejected,rejected,first decision
+B-84408605,100,AREG,579,rejected,rejected,first decision
+B-84408605,100,ASGR1,973,rejected,rejected,first decision
+B-84408605,100,ASGR2,1279,rejected,rejected,first decision
+B-84408605,100,ASIC1,289,rejected,rejected,first decision
+B-84408605,100,ATP12A,1011,rejected,rejected,first decision
+B-84408605,100,ATP1A1,1222,rejected,rejected,first decision
+B-84408605,100,ATP1A2,441,rejected,rejected,first decision
+B-84408605,100,ATP1A3,1111,rejected,rejected,first decision
+B-84408605,100,ATP1A4,1311,rejected,rejected,first decision
+B-84408605,100,ATP1B1,756,rejected,rejected,first decision
+B-84408605,100,ATP1B2,377,rejected,rejected,first decision
+B-84408605,100,ATP2B1,710,rejected,rejected,first decision
+B-84408605,100,ATP2B2,242,rejected,rejected,first decision
+B-84408605,100,ATP2B3,896,rejected,rejected,first decision
+B-84408605,100,ATP2B4,291,rejected,rejected,first decision
+B-84408605,100,ATP4B,491,rejected,rejected,first decision
+B-84408605,100,ATP6V0A2,873,rejected,rejected,first decision
+B-84408605,100,ATP8B1,530,rejected,rejected,first decision
+B-84408605,100,ATRAID,444,rejected,rejected,first decision
+B-84408605,100,ATRN,498,rejected,rejected,first decision
+B-84408605,100,AXL,598,rejected,rejected,first decision
+B-84408605,100,BACE1,173,rejected,rejected,first decision
+B-84408605,100,BCAM,1003,rejected,rejected,first decision
+B-84408605,100,BDKRB2,394,rejected,rejected,first decision
+B-84408605,100,BEST2,1120,rejected,rejected,first decision
+B-84408605,100,BMPR1A,963,rejected,rejected,first decision
+B-84408605,100,BMPR2,92,rejected,rejected,first decision
+B-84408605,100,BOC,960,rejected,rejected,first decision
+B-84408605,100,BSG,67,rejected,rejected,first decision
+B-84408605,100,BST1,822,rejected,rejected,first decision
+B-84408605,100,BST2,1183,rejected,rejected,first decision
+B-84408605,100,BTLA,1360,rejected,rejected,first decision
+B-84408605,100,BTN1A1,812,rejected,rejected,first decision
+B-84408605,100,BTN2A1,1387,rejected,rejected,first decision
+B-84408605,100,BTN2A2,1406,rejected,rejected,first decision
+B-84408605,100,BTN3A1,1021,rejected,rejected,first decision
+B-84408605,100,BTN3A2,1208,rejected,rejected,first decision
+B-84408605,100,BTN3A3,1233,rejected,rejected,first decision
+B-84408605,100,BTNL3,588,rejected,rejected,first decision
+B-84408605,100,BTNL9,721,rejected,rejected,first decision
+B-84408605,100,C2CD2L,191,rejected,rejected,first decision
+B-84408605,100,C5AR1,238,rejected,rejected,first decision
+B-84408605,100,C5AR2,634,rejected,rejected,first decision
+B-84408605,100,C8A,872,rejected,rejected,first decision
+B-84408605,100,CA12,32,rejected,rejected,first decision
+B-84408605,100,CA14,761,rejected,rejected,first decision
+B-84408605,100,CA4,1019,rejected,rejected,first decision
+B-84408605,100,CACHD1,727,rejected,rejected,first decision
+B-84408605,100,CACNA1C,133,rejected,rejected,first decision
+B-84408605,100,CACNA1E,1096,rejected,rejected,first decision
+B-84408605,100,CACNA1G,624,rejected,rejected,first decision
+B-84408605,100,CACNA1I,310,rejected,rejected,first decision
+B-84408605,100,CACNA2D1,639,rejected,rejected,first decision
+B-84408605,100,CACNA2D2,11,go,go,first decision
+B-84408605,100,CACNG1,974,rejected,rejected,first decision
+B-84408605,100,CACNG4,672,rejected,rejected,first decision
+B-84408605,100,CACNG5,995,rejected,rejected,first decision
+B-84408605,100,CACNG7,907,rejected,rejected,first decision
+B-84408605,100,CACNG8,807,rejected,rejected,first decision
+B-84408605,100,CADM1,5,go,go,first decision
+B-84408605,100,CADM2,374,rejected,rejected,first decision
+B-84408605,100,CADM3,1196,rejected,rejected,first decision
+B-84408605,100,CADM4,890,rejected,rejected,first decision
+B-84408605,100,CALCR,537,rejected,rejected,first decision
+B-84408605,100,CALCRL,460,rejected,rejected,first decision
+B-84408605,100,CALR,265,rejected,rejected,first decision
+B-84408605,100,CATSPERD,488,rejected,rejected,first decision
+B-84408605,100,CATSPERG,283,rejected,rejected,first decision
+B-84408605,100,CCKAR,786,rejected,rejected,first decision
+B-84408605,100,CCKBR,1040,rejected,rejected,first decision
+B-84408605,100,CCR1,1184,rejected,rejected,first decision
+B-84408605,100,CCR10,347,rejected,rejected,first decision
+B-84408605,100,CCR2,1348,rejected,rejected,first decision
+B-84408605,100,CCR5,1335,rejected,rejected,first decision
+B-84408605,100,CCR6,1246,rejected,rejected,first decision
+B-84408605,100,CCR8,988,rejected,rejected,first decision
+B-84408605,100,CCR9,565,rejected,rejected,first decision
+B-84408605,100,CCRL2,1163,rejected,rejected,first decision
+B-84408605,100,CD101,402,rejected,rejected,first decision
+B-84408605,100,CD109,983,rejected,rejected,first decision
+B-84408605,100,CD14,1114,rejected,rejected,first decision
+B-84408605,100,CD160,1144,rejected,rejected,first decision
+B-84408605,100,CD163L1,1327,rejected,rejected,first decision
+B-84408605,100,CD164,1119,rejected,rejected,first decision
+B-84408605,100,CD177,200,rejected,rejected,first decision
+B-84408605,100,CD180,932,rejected,rejected,first decision
+B-84408605,100,CD19,1392,rejected,rejected,first decision
+B-84408605,100,CD1B,1219,rejected,rejected,first decision
+B-84408605,100,CD1C,1214,rejected,rejected,first decision
+B-84408605,100,CD1D,900,rejected,rejected,first decision
+B-84408605,100,CD2,1367,rejected,rejected,first decision
+B-84408605,100,CD200,1155,rejected,rejected,first decision
+B-84408605,100,CD200R1,863,rejected,rejected,first decision
+B-84408605,100,CD22,937,rejected,rejected,first decision
+B-84408605,100,CD226,1312,rejected,rejected,first decision
+B-84408605,100,CD244,1302,rejected,rejected,first decision
+B-84408605,100,CD248,504,rejected,rejected,first decision
+B-84408605,100,CD27,1404,rejected,rejected,first decision
+B-84408605,100,CD274,1395,rejected,rejected,first decision
+B-84408605,100,CD276,80,rejected,rejected,first decision
+B-84408605,100,CD28,1241,rejected,rejected,first decision
+B-84408605,100,CD300A,1314,rejected,rejected,first decision
+B-84408605,100,CD302,1177,rejected,rejected,first decision
+B-84408605,100,CD33,664,rejected,rejected,first decision
+B-84408605,100,CD34,676,rejected,rejected,first decision
+B-84408605,100,CD36,1188,rejected,rejected,first decision
+B-84408605,100,CD37,1095,rejected,rejected,first decision
+B-84408605,100,CD38,1416,rejected,rejected,first decision
+B-84408605,100,CD3D,1414,rejected,rejected,first decision
+B-84408605,100,CD3E,1190,rejected,rejected,first decision
+B-84408605,100,CD3G,1397,rejected,rejected,first decision
+B-84408605,100,CD4,1215,rejected,rejected,first decision
+B-84408605,100,CD40,1269,rejected,rejected,first decision
+B-84408605,100,CD40LG,1049,rejected,rejected,first decision
+B-84408605,100,CD46,288,rejected,rejected,first decision
+B-84408605,100,CD47,1073,rejected,rejected,first decision
+B-84408605,100,CD48,1408,rejected,rejected,first decision
+B-84408605,100,CD5,1332,rejected,rejected,first decision
+B-84408605,100,CD53,1396,rejected,rejected,first decision
+B-84408605,100,CD55,172,rejected,rejected,first decision
+B-84408605,100,CD58,1364,rejected,rejected,first decision
+B-84408605,100,CD59,269,rejected,rejected,first decision
+B-84408605,100,CD6,1390,rejected,rejected,first decision
+B-84408605,100,CD63,333,rejected,rejected,first decision
+B-84408605,100,CD68,1223,rejected,rejected,first decision
+B-84408605,100,CD7,1242,rejected,rejected,first decision
+B-84408605,100,CD74,1059,rejected,rejected,first decision
+B-84408605,100,CD79A,1393,rejected,rejected,first decision
+B-84408605,100,CD79B,1405,rejected,rejected,first decision
+B-84408605,100,CD80,869,rejected,rejected,first decision
+B-84408605,100,CD83,1398,rejected,rejected,first decision
+B-84408605,100,CD84,1005,rejected,rejected,first decision
+B-84408605,100,CD86,681,rejected,rejected,first decision
+B-84408605,100,CD8A,1372,rejected,rejected,first decision
+B-84408605,100,CD8B,1296,rejected,rejected,first decision
+B-84408605,100,CD9,418,rejected,rejected,first decision
+B-84408605,100,CD93,716,rejected,rejected,first decision
+B-84408605,100,CD96,1346,rejected,rejected,first decision
+B-84408605,100,CDCP1,475,rejected,rejected,first decision
+B-84408605,100,CDH1,293,rejected,rejected,first decision
+B-84408605,100,CDH10,290,rejected,rejected,first decision
+B-84408605,100,CDH11,79,rejected,rejected,first decision
+B-84408605,100,CDH12,524,rejected,rejected,first decision
+B-84408605,100,CDH13,582,rejected,rejected,first decision
+B-84408605,100,CDH15,156,rejected,rejected,first decision
+B-84408605,100,CDH17,282,rejected,rejected,first decision
+B-84408605,100,CDH18,839,rejected,rejected,first decision
+B-84408605,100,CDH19,96,rejected,rejected,first decision
+B-84408605,100,CDH2,1162,rejected,rejected,first decision
+B-84408605,100,CDH20,341,rejected,rejected,first decision
+B-84408605,100,CDH22,1305,rejected,rejected,first decision
+B-84408605,100,CDH23,319,rejected,rejected,first decision
+B-84408605,100,CDH24,1309,rejected,rejected,first decision
+B-84408605,100,CDH26,749,rejected,rejected,first decision
+B-84408605,100,CDH3,1318,rejected,rejected,first decision
+B-84408605,100,CDH4,415,rejected,rejected,first decision
+B-84408605,100,CDH5,591,rejected,rejected,first decision
+B-84408605,100,CDH6,65,rejected,rejected,first decision
+B-84408605,100,CDH7,941,rejected,rejected,first decision
+B-84408605,100,CDH8,882,rejected,rejected,first decision
+B-84408605,100,CDHR2,636,rejected,rejected,first decision
+B-84408605,100,CDHR3,153,rejected,rejected,first decision
+B-84408605,100,CDHR5,513,rejected,rejected,first decision
+B-84408605,100,CDON,7,go,go,first decision
+B-84408605,100,CEACAM1,978,rejected,rejected,first decision
+B-84408605,100,CEACAM20,1261,rejected,rejected,first decision
+B-84408605,100,CEACAM21,1074,rejected,rejected,first decision
+B-84408605,100,CEACAM3,230,rejected,rejected,first decision
+B-84408605,100,CEACAM4,1098,rejected,rejected,first decision
+B-84408605,100,CEACAM5,928,rejected,rejected,first decision
+B-84408605,100,CEACAM6,107,rejected,rejected,first decision
+B-84408605,100,CEACAM7,180,rejected,rejected,first decision
+B-84408605,100,CEACAM8,684,rejected,rejected,first decision
+B-84408605,100,CELSR1,324,rejected,rejected,first decision
+B-84408605,100,CELSR2,181,rejected,rejected,first decision
+B-84408605,100,CELSR3,449,rejected,rejected,first decision
+B-84408605,100,CFC1,528,rejected,rejected,first decision
+B-84408605,100,CHL1,300,rejected,rejected,first decision
+B-84408605,100,CHRM3,406,rejected,rejected,first decision
+B-84408605,100,CHRM4,1022,rejected,rejected,first decision
+B-84408605,100,CHRNA1,814,rejected,rejected,first decision
+B-84408605,100,CHRNA10,837,rejected,rejected,first decision
+B-84408605,100,CHRNA2,435,rejected,rejected,first decision
+B-84408605,100,CHRNA3,387,rejected,rejected,first decision
+B-84408605,100,CHRNA4,969,rejected,rejected,first decision
+B-84408605,100,CHRNA5,1310,rejected,rejected,first decision
+B-84408605,100,CHRNA6,219,rejected,rejected,first decision
+B-84408605,100,CHRNB1,614,rejected,rejected,first decision
+B-84408605,100,CHRNB2,694,rejected,rejected,first decision
+B-84408605,100,CHRNB3,1303,rejected,rejected,first decision
+B-84408605,100,CHRNB4,652,rejected,rejected,first decision
+B-84408605,100,CHRND,1238,rejected,rejected,first decision
+B-84408605,100,CHRNE,1080,rejected,rejected,first decision
+B-84408605,100,CHRNG,908,rejected,rejected,first decision
+B-84408605,100,CIB1,369,rejected,rejected,first decision
+B-84408605,100,CLCA2,1334,rejected,rejected,first decision
+B-84408605,100,CLCA4,567,rejected,rejected,first decision
+B-84408605,100,CLCNKB,358,rejected,rejected,first decision
+B-84408605,100,CLDN1,1076,rejected,rejected,first decision
+B-84408605,100,CLDN11,1253,rejected,rejected,first decision
+B-84408605,100,CLDN12,813,rejected,rejected,first decision
+B-84408605,100,CLDN18,273,rejected,rejected,first decision
+B-84408605,100,CLDN19,609,rejected,rejected,first decision
+B-84408605,100,CLDN2,1048,rejected,rejected,first decision
+B-84408605,100,CLDN3,42,rejected,rejected,first decision
+B-84408605,100,CLDN4,880,rejected,rejected,first decision
+B-84408605,100,CLDN9,1001,rejected,rejected,first decision
+B-84408605,100,CLDND1,1324,rejected,rejected,first decision
+B-84408605,100,CLEC12A,1084,rejected,rejected,first decision
+B-84408605,100,CLEC12B,785,rejected,rejected,first decision
+B-84408605,100,CLEC14A,244,rejected,rejected,first decision
+B-84408605,100,CLEC1A,486,rejected,rejected,first decision
+B-84408605,100,CLEC2D,1274,rejected,rejected,first decision
+B-84408605,100,CLEC4F,744,rejected,rejected,first decision
+B-84408605,100,CLEC4G,1000,rejected,rejected,first decision
+B-84408605,100,CLEC4M,905,rejected,rejected,first decision
+B-84408605,100,CLEC5A,487,rejected,rejected,first decision
+B-84408605,100,CLEC7A,1046,rejected,rejected,first decision
+B-84408605,100,CLIC4,1268,rejected,rejected,first decision
+B-84408605,100,CLMP,345,rejected,rejected,first decision
+B-84408605,100,CLSTN1,30,rejected,rejected,first decision
+B-84408605,100,CLSTN2,661,rejected,rejected,first decision
+B-84408605,100,CLSTN3,342,rejected,rejected,first decision
+B-84408605,100,CMKLR1,1301,rejected,rejected,first decision
+B-84408605,100,CNGB1,1131,rejected,rejected,first decision
+B-84408605,100,CNNM2,401,rejected,rejected,first decision
+B-84408605,100,CNNM3,61,rejected,rejected,first decision
+B-84408605,100,CNNM4,34,rejected,rejected,first decision
+B-84408605,100,CNR1,456,rejected,rejected,first decision
+B-84408605,100,CNR2,1181,rejected,rejected,first decision
+B-84408605,100,CNTFR,1173,rejected,rejected,first decision
+B-84408605,100,CNTN1,631,rejected,rejected,first decision
+B-84408605,100,CNTN2,410,rejected,rejected,first decision
+B-84408605,100,CNTN3,348,rejected,rejected,first decision
+B-84408605,100,CNTNAP1,561,rejected,rejected,first decision
+B-84408605,100,CNTNAP2,674,rejected,rejected,first decision
+B-84408605,100,CNTNAP4,411,rejected,rejected,first decision
+B-84408605,100,CORIN,43,rejected,rejected,first decision
+B-84408605,100,CPD,925,rejected,rejected,first decision
+B-84408605,100,CPM,1235,rejected,rejected,first decision
+B-84408605,100,CR1,523,rejected,rejected,first decision
+B-84408605,100,CR2,1366,rejected,rejected,first decision
+B-84408605,100,CRB1,215,rejected,rejected,first decision
+B-84408605,100,CRB2,453,rejected,rejected,first decision
+B-84408605,100,CRB3,1127,rejected,rejected,first decision
+B-84408605,100,CRHR2,1236,rejected,rejected,first decision
+B-84408605,100,CRIM1,125,rejected,rejected,first decision
+B-84408605,100,CRLF2,906,rejected,rejected,first decision
+B-84408605,100,CRTAM,1255,rejected,rejected,first decision
+B-84408605,100,CSF1,771,rejected,rejected,first decision
+B-84408605,100,CSF2RA,1339,rejected,rejected,first decision
+B-84408605,100,CSF2RB,730,rejected,rejected,first decision
+B-84408605,100,CSF3R,118,rejected,rejected,first decision
+B-84408605,100,CSPG5,645,rejected,rejected,first decision
+B-84408605,100,CTLA4,1355,rejected,rejected,first decision
+B-84408605,100,CX3CL1,919,rejected,rejected,first decision
+B-84408605,100,CX3CR1,569,rejected,rejected,first decision
+B-84408605,100,CXADR,993,rejected,rejected,first decision
+B-84408605,100,CXCL16,939,rejected,rejected,first decision
+B-84408605,100,CXCR1,564,rejected,rejected,first decision
+B-84408605,100,CXCR2,124,rejected,rejected,first decision
+B-84408605,100,CXCR3,1322,rejected,rejected,first decision
+B-84408605,100,CXCR5,1331,rejected,rejected,first decision
+B-84408605,100,CXCR6,1380,rejected,rejected,first decision
+B-84408605,100,CYBB,1357,rejected,rejected,first decision
+B-84408605,100,CYBRD1,221,rejected,rejected,first decision
+B-84408605,100,CYSLTR1,1345,rejected,rejected,first decision
+B-84408605,100,DAG1,712,rejected,rejected,first decision
+B-84408605,100,DAGLA,429,rejected,rejected,first decision
+B-84408605,100,DAGLB,703,rejected,rejected,first decision
+B-84408605,100,DCBLD1,398,rejected,rejected,first decision
+B-84408605,100,DCBLD2,214,rejected,rejected,first decision
+B-84408605,100,DCC,478,rejected,rejected,first decision
+B-84408605,100,DCHS1,149,rejected,rejected,first decision
+B-84408605,100,DCHS2,772,rejected,rejected,first decision
+B-84408605,100,DCSTAMP,518,rejected,rejected,first decision
+B-84408605,100,DCT,489,rejected,rejected,first decision
+B-84408605,100,DDR1,494,rejected,rejected,first decision
+B-84408605,100,DDR2,632,rejected,rejected,first decision
+B-84408605,100,DGCR2,155,rejected,rejected,first decision
+B-84408605,100,DISP1,8,go,go,first decision
+B-84408605,100,DLG1,1256,rejected,rejected,first decision
+B-84408605,100,DLL1,72,rejected,rejected,first decision
+B-84408605,100,DLL3,1225,rejected,rejected,first decision
+B-84408605,100,DPEP1,994,rejected,rejected,first decision
+B-84408605,100,DPP10,400,rejected,rejected,first decision
+B-84408605,100,DPP4,412,rejected,rejected,first decision
+B-84408605,100,DPP6,1081,rejected,rejected,first decision
+B-84408605,100,DRD1,682,rejected,rejected,first decision
+B-84408605,100,DRD2,851,rejected,rejected,first decision
+B-84408605,100,DRD4,297,rejected,rejected,first decision
+B-84408605,100,DRD5,718,rejected,rejected,first decision
+B-84408605,100,DSC1,1109,rejected,rejected,first decision
+B-84408605,100,DSC2,1313,rejected,rejected,first decision
+B-84408605,100,DSC3,697,rejected,rejected,first decision
+B-84408605,100,DSCAML1,84,rejected,rejected,first decision
+B-84408605,100,DSG1,819,rejected,rejected,first decision
+B-84408605,100,DSG2,847,rejected,rejected,first decision
+B-84408605,100,DSG3,1055,rejected,rejected,first decision
+B-84408605,100,DSG4,745,rejected,rejected,first decision
+B-84408605,100,DUOX1,670,rejected,rejected,first decision
+B-84408605,100,DUOX2,826,rejected,rejected,first decision
+B-84408605,100,DYSF,996,rejected,rejected,first decision
+B-84408605,100,ECE1,336,rejected,rejected,first decision
+B-84408605,100,ECSCR,1166,rejected,rejected,first decision
+B-84408605,100,EDA2R,306,rejected,rejected,first decision
+B-84408605,100,EDNRA,432,rejected,rejected,first decision
+B-84408605,100,EDNRB,427,rejected,rejected,first decision
+B-84408605,100,EFNA1,315,rejected,rejected,first decision
+B-84408605,100,EFNA4,1321,rejected,rejected,first decision
+B-84408605,100,EFNA5,635,rejected,rejected,first decision
+B-84408605,100,EFNB2,696,rejected,rejected,first decision
+B-84408605,100,EFNB3,1212,rejected,rejected,first decision
+B-84408605,100,EGFR,436,rejected,rejected,first decision
+B-84408605,100,ELFN1,1376,rejected,rejected,first decision
+B-84408605,100,ELFN2,328,rejected,rejected,first decision
+B-84408605,100,EMB,1358,rejected,rejected,first decision
+B-84408605,100,EMP2,356,rejected,rejected,first decision
+B-84408605,100,ENG,235,rejected,rejected,first decision
+B-84408605,100,ENO1,1359,rejected,rejected,first decision
+B-84408605,100,ENPEP,211,rejected,rejected,first decision
+B-84408605,100,ENPP1,234,rejected,rejected,first decision
+B-84408605,100,ENPP3,765,rejected,rejected,first decision
+B-84408605,100,ENPP4,243,rejected,rejected,first decision
+B-84408605,100,ENTPD1,883,rejected,rejected,first decision
+B-84408605,100,EPCAM,199,rejected,rejected,first decision
+B-84408605,100,EPHA1,981,rejected,rejected,first decision
+B-84408605,100,EPHA2,41,rejected,rejected,first decision
+B-84408605,100,EPHA3,298,rejected,rejected,first decision
+B-84408605,100,EPHA4,472,rejected,rejected,first decision
+B-84408605,100,EPHA5,440,rejected,rejected,first decision
+B-84408605,100,EPHB1,601,rejected,rejected,first decision
+B-84408605,100,EPHB2,729,rejected,rejected,first decision
+B-84408605,100,EPHB3,612,rejected,rejected,first decision
+B-84408605,100,EPHB4,109,rejected,rejected,first decision
+B-84408605,100,EPOR,151,rejected,rejected,first decision
+B-84408605,100,ERBB2,685,rejected,rejected,first decision
+B-84408605,100,ERBB3,184,rejected,rejected,first decision
+B-84408605,100,ERBB4,305,rejected,rejected,first decision
+B-84408605,100,ERMAP,82,rejected,rejected,first decision
+B-84408605,100,ESAM,788,rejected,rejected,first decision
+B-84408605,100,ESYT2,825,rejected,rejected,first decision
+B-84408605,100,ESYT3,399,rejected,rejected,first decision
+B-84408605,100,EVC2,422,rejected,rejected,first decision
+B-84408605,100,EVI2A,1262,rejected,rejected,first decision
+B-84408605,100,EVI2B,1379,rejected,rejected,first decision
+B-84408605,100,EZR,998,rejected,rejected,first decision
+B-84408605,100,F11R,392,rejected,rejected,first decision
+B-84408605,100,F2R,205,rejected,rejected,first decision
+B-84408605,100,F2RL1,60,rejected,rejected,first decision
+B-84408605,100,F2RL3,660,rejected,rejected,first decision
+B-84408605,100,F3,1066,rejected,rejected,first decision
+B-84408605,100,FAM171A1,545,rejected,rejected,first decision
+B-84408605,100,FAM174A,47,rejected,rejected,first decision
+B-84408605,100,FAM174B,46,rejected,rejected,first decision
+B-84408605,100,FAP,607,rejected,rejected,first decision
+B-84408605,100,FAS,1340,rejected,rejected,first decision
+B-84408605,100,FAT1,544,rejected,rejected,first decision
+B-84408605,100,FAT3,663,rejected,rejected,first decision
+B-84408605,100,FAT4,626,rejected,rejected,first decision
+B-84408605,100,FCAR,734,rejected,rejected,first decision
+B-84408605,100,FCER1A,720,rejected,rejected,first decision
+B-84408605,100,FCER2,835,rejected,rejected,first decision
+B-84408605,100,FCGR2A,1213,rejected,rejected,first decision
+B-84408605,100,FCGR2B,1263,rejected,rejected,first decision
+B-84408605,100,FCGR3B,1288,rejected,rejected,first decision
+B-84408605,100,FCGRT,103,rejected,rejected,first decision
+B-84408605,100,FCRL1,901,rejected,rejected,first decision
+B-84408605,100,FCRL2,1271,rejected,rejected,first decision
+B-84408605,100,FCRL3,1061,rejected,rejected,first decision
+B-84408605,100,FCRL4,1092,rejected,rejected,first decision
+B-84408605,100,FCRL5,1284,rejected,rejected,first decision
+B-84408605,100,FFAR1,1015,rejected,rejected,first decision
+B-84408605,100,FFAR4,334,rejected,rejected,first decision
+B-84408605,100,FGFR1,101,rejected,rejected,first decision
+B-84408605,100,FGFR2,115,rejected,rejected,first decision
+B-84408605,100,FGFR3,248,rejected,rejected,first decision
+B-84408605,100,FGFR4,1038,rejected,rejected,first decision
+B-84408605,100,FGFRL1,68,rejected,rejected,first decision
+B-84408605,100,FKRP,605,rejected,rejected,first decision
+B-84408605,100,FLRT1,510,rejected,rejected,first decision
+B-84408605,100,FLRT2,375,rejected,rejected,first decision
+B-84408605,100,FLRT3,383,rejected,rejected,first decision
+B-84408605,100,FLT3,1043,rejected,rejected,first decision
+B-84408605,100,FLT3LG,1226,rejected,rejected,first decision
+B-84408605,100,FLT4,630,rejected,rejected,first decision
+B-84408605,100,FLVCR1,162,rejected,rejected,first decision
+B-84408605,100,FNDC5,715,rejected,rejected,first decision
+B-84408605,100,FOLH1,1192,rejected,rejected,first decision
+B-84408605,100,FOLR1,1075,rejected,rejected,first decision
+B-84408605,100,FOLR2,1101,rejected,rejected,first decision
+B-84408605,100,FRAS1,250,rejected,rejected,first decision
+B-84408605,100,FURIN,147,rejected,rejected,first decision
+B-84408605,100,FZD1,36,rejected,rejected,first decision
+B-84408605,100,FZD10,633,rejected,rejected,first decision
+B-84408605,100,FZD2,536,rejected,rejected,first decision
+B-84408605,100,FZD4,135,rejected,rejected,first decision
+B-84408605,100,FZD5,178,rejected,rejected,first decision
+B-84408605,100,FZD6,1329,rejected,rejected,first decision
+B-84408605,100,FZD9,1088,rejected,rejected,first decision
+B-84408605,100,GABBR1,1216,rejected,rejected,first decision
+B-84408605,100,GABBR2,1180,rejected,rejected,first decision
+B-84408605,100,GABRA1,755,rejected,rejected,first decision
+B-84408605,100,GABRA2,434,rejected,rejected,first decision
+B-84408605,100,GABRA3,1278,rejected,rejected,first decision
+B-84408605,100,GABRA4,587,rejected,rejected,first decision
+B-84408605,100,GABRA5,158,rejected,rejected,first decision
+B-84408605,100,GABRA6,313,rejected,rejected,first decision
+B-84408605,100,GABRB2,157,rejected,rejected,first decision
+B-84408605,100,GABRB3,566,rejected,rejected,first decision
+B-84408605,100,GABRE,904,rejected,rejected,first decision
+B-84408605,100,GABRG1,459,rejected,rejected,first decision
+B-84408605,100,GABRG2,751,rejected,rejected,first decision
+B-84408605,100,GABRG3,403,rejected,rejected,first decision
+B-84408605,100,GALR1,823,rejected,rejected,first decision
+B-84408605,100,GDPD5,448,rejected,rejected,first decision
+B-84408605,100,GFRA1,240,rejected,rejected,first decision
+B-84408605,100,GFRA2,916,rejected,rejected,first decision
+B-84408605,100,GFRA3,1319,rejected,rejected,first decision
+B-84408605,100,GFRA4,1299,rejected,rejected,first decision
+B-84408605,100,GFRAL,322,rejected,rejected,first decision
+B-84408605,100,GHR,335,rejected,rejected,first decision
+B-84408605,100,GHRHR,690,rejected,rejected,first decision
+B-84408605,100,GHSR,1130,rejected,rejected,first decision
+B-84408605,100,GINM1,1123,rejected,rejected,first decision
+B-84408605,100,GJA1,575,rejected,rejected,first decision
+B-84408605,100,GJA3,889,rejected,rejected,first decision
+B-84408605,100,GJA4,166,rejected,rejected,first decision
+B-84408605,100,GJB1,339,rejected,rejected,first decision
+B-84408605,100,GJB2,935,rejected,rejected,first decision
+B-84408605,100,GJB3,675,rejected,rejected,first decision
+B-84408605,100,GJB4,397,rejected,rejected,first decision
+B-84408605,100,GJB5,943,rejected,rejected,first decision
+B-84408605,100,GJB6,1051,rejected,rejected,first decision
+B-84408605,100,GJB7,495,rejected,rejected,first decision
+B-84408605,100,GJC1,142,rejected,rejected,first decision
+B-84408605,100,GJC2,233,rejected,rejected,first decision
+B-84408605,100,GJC3,1033,rejected,rejected,first decision
+B-84408605,100,GJD2,580,rejected,rejected,first decision
+B-84408605,100,GLDN,117,rejected,rejected,first decision
+B-84408605,100,GLP1R,482,rejected,rejected,first decision
+B-84408605,100,GLP2R,816,rejected,rejected,first decision
+B-84408605,100,GLRA1,595,rejected,rejected,first decision
+B-84408605,100,GLRA2,258,rejected,rejected,first decision
+B-84408605,100,GLRA3,1023,rejected,rejected,first decision
+B-84408605,100,GLRB,714,rejected,rejected,first decision
+B-84408605,100,GP1BA,913,rejected,rejected,first decision
+B-84408605,100,GP2,203,rejected,rejected,first decision
+B-84408605,100,GP5,361,rejected,rejected,first decision
+B-84408605,100,GPC1,38,rejected,rejected,first decision
+B-84408605,100,GPC2,891,rejected,rejected,first decision
+B-84408605,100,GPC3,980,rejected,rejected,first decision
+B-84408605,100,GPC4,311,rejected,rejected,first decision
+B-84408605,100,GPC5,433,rejected,rejected,first decision
+B-84408605,100,GPC6,261,rejected,rejected,first decision
+B-84408605,100,GPER1,139,rejected,rejected,first decision
+B-84408605,100,GPIHBP1,331,rejected,rejected,first decision
+B-84408605,100,GPM6B,423,rejected,rejected,first decision
+B-84408605,100,GPNMB,1017,rejected,rejected,first decision
+B-84408605,100,GPR107,154,rejected,rejected,first decision
+B-84408605,100,GPR132,1200,rejected,rejected,first decision
+B-84408605,100,GPR143,592,rejected,rejected,first decision
+B-84408605,100,GPR156,1108,rejected,rejected,first decision
+B-84408605,100,GPR157,680,rejected,rejected,first decision
+B-84408605,100,GPR158,245,rejected,rejected,first decision
+B-84408605,100,GPR160,957,rejected,rejected,first decision
+B-84408605,100,GPR161,838,rejected,rejected,first decision
+B-84408605,100,GPR171,1409,rejected,rejected,first decision
+B-84408605,100,GPR173,793,rejected,rejected,first decision
+B-84408605,100,GPR174,1045,rejected,rejected,first decision
+B-84408605,100,GPR176,1141,rejected,rejected,first decision
+B-84408605,100,GPR183,1420,rejected,rejected,first decision
+B-84408605,100,GPR20,226,rejected,rejected,first decision
+B-84408605,100,GPR27,227,rejected,rejected,first decision
+B-84408605,100,GPR37,737,rejected,rejected,first decision
+B-84408605,100,GPR37L1,1160,rejected,rejected,first decision
+B-84408605,100,GPR39,1094,rejected,rejected,first decision
+B-84408605,100,GPR45,764,rejected,rejected,first decision
+B-84408605,100,GPR50,989,rejected,rejected,first decision
+B-84408605,100,GPR65,1273,rejected,rejected,first decision
+B-84408605,100,GPR75,713,rejected,rejected,first decision
+B-84408605,100,GPR88,686,rejected,rejected,first decision
+B-84408605,100,GPRC5A,56,rejected,rejected,first decision
+B-84408605,100,GPRC5B,1037,rejected,rejected,first decision
+B-84408605,100,GPRC5C,954,rejected,rejected,first decision
+B-84408605,100,GRAMD1B,514,rejected,rejected,first decision
+B-84408605,100,GRIA1,223,rejected,rejected,first decision
+B-84408605,100,GRIA2,97,rejected,rejected,first decision
+B-84408605,100,GRIA3,868,rejected,rejected,first decision
+B-84408605,100,GRIA4,1110,rejected,rejected,first decision
+B-84408605,100,GRID1,268,rejected,rejected,first decision
+B-84408605,100,GRID2,615,rejected,rejected,first decision
+B-84408605,100,GRIK1,458,rejected,rejected,first decision
+B-84408605,100,GRIK2,302,rejected,rejected,first decision
+B-84408605,100,GRIK3,19,go,go,first decision
+B-84408605,100,GRIK4,554,rejected,rejected,first decision
+B-84408605,100,GRIK5,1281,rejected,rejected,first decision
+B-84408605,100,GRIN1,1189,rejected,rejected,first decision
+B-84408605,100,GRIN2A,570,rejected,rejected,first decision
+B-84408605,100,GRIN2B,371,rejected,rejected,first decision
+B-84408605,100,GRIN2C,285,rejected,rejected,first decision
+B-84408605,100,GRIN3A,1125,rejected,rejected,first decision
+B-84408605,100,GRIN3B,318,rejected,rejected,first decision
+B-84408605,100,GRM1,525,rejected,rejected,first decision
+B-84408605,100,GRM5,689,rejected,rejected,first decision
+B-84408605,100,GRM7,600,rejected,rejected,first decision
+B-84408605,100,GRPR,366,rejected,rejected,first decision
+B-84408605,100,GSG1L,395,rejected,rejected,first decision
+B-84408605,100,GYPA,590,rejected,rejected,first decision
+B-84408605,100,GYPC,1287,rejected,rejected,first decision
+B-84408605,100,HAVCR1,899,rejected,rejected,first decision
+B-84408605,100,HAVCR2,866,rejected,rejected,first decision
+B-84408605,100,HBEGF,796,rejected,rejected,first decision
+B-84408605,100,HCAR2,834,rejected,rejected,first decision
+B-84408605,100,HCAR3,1353,rejected,rejected,first decision
+B-84408605,100,HCRTR2,542,rejected,rejected,first decision
+B-84408605,100,HCST,1362,rejected,rejected,first decision
+B-84408605,100,HEG1,75,rejected,rejected,first decision
+B-84408605,100,HEPACAM,738,rejected,rejected,first decision
+B-84408605,100,HEPH,1297,rejected,rejected,first decision
+B-84408605,100,HFE,748,rejected,rejected,first decision
+B-84408605,100,HHIP,555,rejected,rejected,first decision
+B-84408605,100,HHLA2,733,rejected,rejected,first decision
+B-84408605,100,HLA-A,1412,rejected,rejected,first decision
+B-84408605,100,HLA-B,1389,rejected,rejected,first decision
+B-84408605,100,HLA-C,1383,rejected,rejected,first decision
+B-84408605,100,HLA-DOA,1266,rejected,rejected,first decision
+B-84408605,100,HLA-DPA1,1351,rejected,rejected,first decision
+B-84408605,100,HLA-DPB1,1306,rejected,rejected,first decision
+B-84408605,100,HLA-DQA1,1260,rejected,rejected,first decision
+B-84408605,100,HLA-DQA2,1403,rejected,rejected,first decision
+B-84408605,100,HLA-DQB1,1265,rejected,rejected,first decision
+B-84408605,100,HLA-DQB2,1286,rejected,rejected,first decision
+B-84408605,100,HLA-DRA,1374,rejected,rejected,first decision
+B-84408605,100,HLA-DRB3,1323,rejected,rejected,first decision
+B-84408605,100,HLA-DRB4,1337,rejected,rejected,first decision
+B-84408605,100,HLA-E,1377,rejected,rejected,first decision
+B-84408605,100,HLA-G,1280,rejected,rejected,first decision
+B-84408605,100,HM13,519,rejected,rejected,first decision
+B-84408605,100,HRH1,698,rejected,rejected,first decision
+B-84408605,100,HTR1B,467,rejected,rejected,first decision
+B-84408605,100,HTR1D,956,rejected,rejected,first decision
+B-84408605,100,HTR3A,1146,rejected,rejected,first decision
+B-84408605,100,HTR3B,642,rejected,rejected,first decision
+B-84408605,100,HTR7,29,rejected,rejected,first decision
+B-84408605,100,HYAL2,735,rejected,rejected,first decision
+B-84408605,100,ICAM1,1307,rejected,rejected,first decision
+B-84408605,100,ICAM2,1368,rejected,rejected,first decision
+B-84408605,100,ICAM5,991,rejected,rejected,first decision
+B-84408605,100,ICOS,1419,rejected,rejected,first decision
+B-84408605,100,ICOSLG,1135,rejected,rejected,first decision
+B-84408605,100,IFNAR1,766,rejected,rejected,first decision
+B-84408605,100,IFNAR2,1126,rejected,rejected,first decision
+B-84408605,100,IFNGR1,1231,rejected,rejected,first decision
+B-84408605,100,IFNLR1,982,rejected,rejected,first decision
+B-84408605,100,IGDCC4,992,rejected,rejected,first decision
+B-84408605,100,IGF1R,23,go,go,first decision
+B-84408605,100,IGF2R,842,rejected,rejected,first decision
+B-84408605,100,IGFLR1,1342,rejected,rejected,first decision
+B-84408605,100,IGSF1,455,rejected,rejected,first decision
+B-84408605,100,IGSF11,445,rejected,rejected,first decision
+B-84408605,100,IGSF3,1138,rejected,rejected,first decision
+B-84408605,100,IGSF8,294,rejected,rejected,first decision
+B-84408605,100,IL10RA,1330,rejected,rejected,first decision
+B-84408605,100,IL11RA,881,rejected,rejected,first decision
+B-84408605,100,IL12RB1,1298,rejected,rejected,first decision
+B-84408605,100,IL12RB2,1341,rejected,rejected,first decision
+B-84408605,100,IL13RA1,602,rejected,rejected,first decision
+B-84408605,100,IL13RA2,58,rejected,rejected,first decision
+B-84408605,100,IL15RA,1175,rejected,rejected,first decision
+B-84408605,100,IL17RA,763,rejected,rejected,first decision
+B-84408605,100,IL17RB,51,rejected,rejected,first decision
+B-84408605,100,IL17RD,1006,rejected,rejected,first decision
+B-84408605,100,IL18R1,879,rejected,rejected,first decision
+B-84408605,100,IL18RAP,1347,rejected,rejected,first decision
+B-84408605,100,IL1R1,848,rejected,rejected,first decision
+B-84408605,100,IL1R2,1333,rejected,rejected,first decision
+B-84408605,100,IL1RAP,1142,rejected,rejected,first decision
+B-84408605,100,IL1RAPL2,966,rejected,rejected,first decision
+B-84408605,100,IL1RL1,379,rejected,rejected,first decision
+B-84408605,100,IL1RL2,650,rejected,rejected,first decision
+B-84408605,100,IL21R,1401,rejected,rejected,first decision
+B-84408605,100,IL27RA,1385,rejected,rejected,first decision
+B-84408605,100,IL2RA,1369,rejected,rejected,first decision
+B-84408605,100,IL2RB,1343,rejected,rejected,first decision
+B-84408605,100,IL2RG,1365,rejected,rejected,first decision
+B-84408605,100,IL31RA,701,rejected,rejected,first decision
+B-84408605,100,IL3RA,1308,rejected,rejected,first decision
+B-84408605,100,IL5RA,758,rejected,rejected,first decision
+B-84408605,100,IL6R,1069,rejected,rejected,first decision
+B-84408605,100,IL6ST,136,rejected,rejected,first decision
+B-84408605,100,IL7R,1413,rejected,rejected,first decision
+B-84408605,100,IL9R,1378,rejected,rejected,first decision
+B-84408605,100,INSR,99,rejected,rejected,first decision
+B-84408605,100,INSRR,431,rejected,rejected,first decision
+B-84408605,100,IQGAP1,187,rejected,rejected,first decision
+B-84408605,100,ISLR2,965,rejected,rejected,first decision
+B-84408605,100,ITGA1,1085,rejected,rejected,first decision
+B-84408605,100,ITGA10,840,rejected,rejected,first decision
+B-84408605,100,ITGA2,295,rejected,rejected,first decision
+B-84408605,100,ITGA2B,923,rejected,rejected,first decision
+B-84408605,100,ITGA3,52,rejected,rejected,first decision
+B-84408605,100,ITGA4,1275,rejected,rejected,first decision
+B-84408605,100,ITGA5,961,rejected,rejected,first decision
+B-84408605,100,ITGA6,1137,rejected,rejected,first decision
+B-84408605,100,ITGA7,762,rejected,rejected,first decision
+B-84408605,100,ITGA8,515,rejected,rejected,first decision
+B-84408605,100,ITGA9,1187,rejected,rejected,first decision
+B-84408605,100,ITGAD,902,rejected,rejected,first decision
+B-84408605,100,ITGAE,1267,rejected,rejected,first decision
+B-84408605,100,ITGAL,1229,rejected,rejected,first decision
+B-84408605,100,ITGAM,108,rejected,rejected,first decision
+B-84408605,100,ITGAV,844,rejected,rejected,first decision
+B-84408605,100,ITGAX,549,rejected,rejected,first decision
+B-84408605,100,ITGB1,1028,rejected,rejected,first decision
+B-84408605,100,ITGB2,1056,rejected,rejected,first decision
+B-84408605,100,ITGB3,131,rejected,rejected,first decision
+B-84408605,100,ITGB4,190,rejected,rejected,first decision
+B-84408605,100,ITGB6,1067,rejected,rejected,first decision
+B-84408605,100,ITGB8,1009,rejected,rejected,first decision
+B-84408605,100,ITLN1,1191,rejected,rejected,first decision
+B-84408605,100,ITM2B,1207,rejected,rejected,first decision
+B-84408605,100,JAG1,659,rejected,rejected,first decision
+B-84408605,100,JAG2,249,rejected,rejected,first decision
+B-84408605,100,JAM2,368,rejected,rejected,first decision
+B-84408605,100,JAM3,94,rejected,rejected,first decision
+B-84408605,100,KCNA3,952,rejected,rejected,first decision
+B-84408605,100,KCNA6,384,rejected,rejected,first decision
+B-84408605,100,KCNB2,1063,rejected,rejected,first decision
+B-84408605,100,KCNE3,1018,rejected,rejected,first decision
+B-84408605,100,KCNG4,562,rejected,rejected,first decision
+B-84408605,100,KCNJ12,232,rejected,rejected,first decision
+B-84408605,100,KCNJ3,193,rejected,rejected,first decision
+B-84408605,100,KCNJ4,552,rejected,rejected,first decision
+B-84408605,100,KCNMB1,1400,rejected,rejected,first decision
+B-84408605,100,KCNMB2,465,rejected,rejected,first decision
+B-84408605,100,KCNMB3,656,rejected,rejected,first decision
+B-84408605,100,KCNMB4,247,rejected,rejected,first decision
+B-84408605,100,KCNN4,568,rejected,rejected,first decision
+B-84408605,100,KCNQ1,130,rejected,rejected,first decision
+B-84408605,100,KCNS1,134,rejected,rejected,first decision
+B-84408605,100,KCNS3,740,rejected,rejected,first decision
+B-84408605,100,KCNV1,799,rejected,rejected,first decision
+B-84408605,100,KCNV2,186,rejected,rejected,first decision
+B-84408605,100,KEL,546,rejected,rejected,first decision
+B-84408605,100,KIR2DL5A,929,rejected,rejected,first decision
+B-84408605,100,KIR2DS1,972,rejected,rejected,first decision
+B-84408605,100,KIR2DS4,1008,rejected,rejected,first decision
+B-84408605,100,KIR3DL1,1154,rejected,rejected,first decision
+B-84408605,100,KISS1R,1113,rejected,rejected,first decision
+B-84408605,100,KIT,263,rejected,rejected,first decision
+B-84408605,100,KITLG,353,rejected,rejected,first decision
+B-84408605,100,KLRB1,1350,rejected,rejected,first decision
+B-84408605,100,KLRC1,1361,rejected,rejected,first decision
+B-84408605,100,KLRC2,1388,rejected,rejected,first decision
+B-84408605,100,KLRC3,1227,rejected,rejected,first decision
+B-84408605,100,KLRF1,1234,rejected,rejected,first decision
+B-84408605,100,KLRG1,1112,rejected,rejected,first decision
+B-84408605,100,KLRK1,1264,rejected,rejected,first decision
+B-84408605,100,L1CAM,350,rejected,rejected,first decision
+B-84408605,100,LAG3,1352,rejected,rejected,first decision
+B-84408605,100,LAIR1,1291,rejected,rejected,first decision
+B-84408605,100,LAMP2,655,rejected,rejected,first decision
+B-84408605,100,LAMP3,1417,rejected,rejected,first decision
+B-84408605,100,LAMP5,284,rejected,rejected,first decision
+B-84408605,100,LAT,1338,rejected,rejected,first decision
+B-84408605,100,LDLR,1116,rejected,rejected,first decision
+B-84408605,100,LDLRAD3,86,rejected,rejected,first decision
+B-84408605,100,LEPR,500,rejected,rejected,first decision
+B-84408605,100,LGR6,1248,rejected,rejected,first decision
+B-84408605,100,LHCGR,389,rejected,rejected,first decision
+B-84408605,100,LHFPL4,829,rejected,rejected,first decision
+B-84408605,100,LILRA1,849,rejected,rejected,first decision
+B-84408605,100,LILRA4,1179,rejected,rejected,first decision
+B-84408605,100,LILRA5,717,rejected,rejected,first decision
+B-84408605,100,LILRA6,850,rejected,rejected,first decision
+B-84408605,100,LILRB1,1117,rejected,rejected,first decision
+B-84408605,100,LILRB3,1042,rejected,rejected,first decision
+B-84408605,100,LINGO1,170,rejected,rejected,first decision
+B-84408605,100,LMAN2,909,rejected,rejected,first decision
+B-84408605,100,LNPEP,229,rejected,rejected,first decision
+B-84408605,100,LPAR1,757,rejected,rejected,first decision
+B-84408605,100,LPAR2,1158,rejected,rejected,first decision
+B-84408605,100,LPAR3,1198,rejected,rejected,first decision
+B-84408605,100,LPAR5,522,rejected,rejected,first decision
+B-84408605,100,LPAR6,1118,rejected,rejected,first decision
+B-84408605,100,LRFN1,853,rejected,rejected,first decision
+B-84408605,100,LRFN2,1062,rejected,rejected,first decision
+B-84408605,100,LRFN3,388,rejected,rejected,first decision
+B-84408605,100,LRFN4,119,rejected,rejected,first decision
+B-84408605,100,LRP10,165,rejected,rejected,first decision
+B-84408605,100,LRP11,237,rejected,rejected,first decision
+B-84408605,100,LRP12,1194,rejected,rejected,first decision
+B-84408605,100,LRP1B,702,rejected,rejected,first decision
+B-84408605,100,LRP2,22,go,go,first decision
+B-84408605,100,LRP4,548,rejected,rejected,first decision
+B-84408605,100,LRP5,37,rejected,rejected,first decision
+B-84408605,100,LRP6,88,rejected,rejected,first decision
+B-84408605,100,LRP8,1128,rejected,rejected,first decision
+B-84408605,100,LRRC15,95,rejected,rejected,first decision
+B-84408605,100,LRRC25,841,rejected,rejected,first decision
+B-84408605,100,LRRC38,649,rejected,rejected,first decision
+B-84408605,100,LRRC4,12,go,go,first decision
+B-84408605,100,LRRC4B,795,rejected,rejected,first decision
+B-84408605,100,LRRC4C,81,rejected,rejected,first decision
+B-84408605,100,LRRN1,1197,rejected,rejected,first decision
+B-84408605,100,LRRTM2,479,rejected,rejected,first decision
+B-84408605,100,LSAMP,364,rejected,rejected,first decision
+B-84408605,100,LTB4R,1089,rejected,rejected,first decision
+B-84408605,100,LTB4R2,1356,rejected,rejected,first decision
+B-84408605,100,LTBR,352,rejected,rejected,first decision
+B-84408605,100,LY6D,1159,rejected,rejected,first decision
+B-84408605,100,LY6G6C,818,rejected,rejected,first decision
+B-84408605,100,LY6K,1370,rejected,rejected,first decision
+B-84408605,100,LY75,1373,rejected,rejected,first decision
+B-84408605,100,LY9,1237,rejected,rejected,first decision
+B-84408605,100,LYPD1,623,rejected,rejected,first decision
+B-84408605,100,LYPD3,1093,rejected,rejected,first decision
+B-84408605,100,LYPD4,789,rejected,rejected,first decision
+B-84408605,100,MARVELD2,534,rejected,rejected,first decision
+B-84408605,100,MAS1L,627,rejected,rejected,first decision
+B-84408605,100,MC4R,1016,rejected,rejected,first decision
+B-84408605,100,MC5R,1178,rejected,rejected,first decision
+B-84408605,100,MCAM,148,rejected,rejected,first decision
+B-84408605,100,MCHR2,540,rejected,rejected,first decision
+B-84408605,100,MCOLN1,709,rejected,rejected,first decision
+B-84408605,100,MDGA1,44,rejected,rejected,first decision
+B-84408605,100,MEGF10,547,rejected,rejected,first decision
+B-84408605,100,MEGF8,74,rejected,rejected,first decision
+B-84408605,100,MERTK,671,rejected,rejected,first decision
+B-84408605,100,MET,1239,rejected,rejected,first decision
+B-84408605,100,MFAP3,502,rejected,rejected,first decision
+B-84408605,100,MFAP3L,558,rejected,rejected,first decision
+B-84408605,100,MFSD2A,824,rejected,rejected,first decision
+B-84408605,100,MICA,1134,rejected,rejected,first decision
+B-84408605,100,MICB,1091,rejected,rejected,first decision
+B-84408605,100,MIP,317,rejected,rejected,first decision
+B-84408605,100,MLNR,469,rejected,rejected,first decision
+B-84408605,100,MME,1258,rejected,rejected,first decision
+B-84408605,100,MMP25,1136,rejected,rejected,first decision
+B-84408605,100,MOG,1217,rejected,rejected,first decision
+B-84408605,100,MPL,688,rejected,rejected,first decision
+B-84408605,100,MPZ,438,rejected,rejected,first decision
+B-84408605,100,MPZL1,396,rejected,rejected,first decision
+B-84408605,100,MPZL2,1068,rejected,rejected,first decision
+B-84408605,100,MR1,1156,rejected,rejected,first decision
+B-84408605,100,MRC1,1050,rejected,rejected,first decision
+B-84408605,100,MRC2,262,rejected,rejected,first decision
+B-84408605,100,MRGPRF,1186,rejected,rejected,first decision
+B-84408605,100,MRGPRX1,780,rejected,rejected,first decision
+B-84408605,100,MS4A1,1336,rejected,rejected,first decision
+B-84408605,100,MSLN,1171,rejected,rejected,first decision
+B-84408605,100,MSN,1295,rejected,rejected,first decision
+B-84408605,100,MST1R,141,rejected,rejected,first decision
+B-84408605,100,MUC1,492,rejected,rejected,first decision
+B-84408605,100,MUC16,483,rejected,rejected,first decision
+B-84408605,100,MUC17,673,rejected,rejected,first decision
+B-84408605,100,MUC20,327,rejected,rejected,first decision
+B-84408605,100,MUC4,1206,rejected,rejected,first decision
+B-84408605,100,MUSK,725,rejected,rejected,first decision
+B-84408605,100,MXRA8,159,rejected,rejected,first decision
+B-84408605,100,MYOF,102,rejected,rejected,first decision
+B-84408605,100,NAALADL1,1002,rejected,rejected,first decision
+B-84408605,100,NALCN,4,go,go,first decision
+B-84408605,100,NCAM1,677,rejected,rejected,first decision
+B-84408605,100,NCAM2,1140,rejected,rejected,first decision
+B-84408605,100,NCR2,1013,rejected,rejected,first decision
+B-84408605,100,NCR3,1371,rejected,rejected,first decision
+B-84408605,100,NCSTN,33,rejected,rejected,first decision
+B-84408605,100,NEGR1,878,rejected,rejected,first decision
+B-84408605,100,NEO1,202,rejected,rejected,first decision
+B-84408605,100,NETO1,325,rejected,rejected,first decision
+B-84408605,100,NETO2,1399,rejected,rejected,first decision
+B-84408605,100,NEU1,976,rejected,rejected,first decision
+B-84408605,100,NFAM1,541,rejected,rejected,first decision
+B-84408605,100,NFASC,176,rejected,rejected,first decision
+B-84408605,100,NGFR,1272,rejected,rejected,first decision
+B-84408605,100,NLGN1,705,rejected,rejected,first decision
+B-84408605,100,NLGN2,185,rejected,rejected,first decision
+B-84408605,100,NLGN3,597,rejected,rejected,first decision
+B-84408605,100,NLGN4X,137,rejected,rejected,first decision
+B-84408605,100,NLGN4Y,132,rejected,rejected,first decision
+B-84408605,100,NMBR,949,rejected,rejected,first decision
+B-84408605,100,NMUR1,855,rejected,rejected,first decision
+B-84408605,100,NMUR2,832,rejected,rejected,first decision
+B-84408605,100,NOTCH1,481,rejected,rejected,first decision
+B-84408605,100,NOTCH2,1170,rejected,rejected,first decision
+B-84408605,100,NOTCH3,59,rejected,rejected,first decision
+B-84408605,100,NOTCH4,143,rejected,rejected,first decision
+B-84408605,100,NOX4,254,rejected,rejected,first decision
+B-84408605,100,NPR1,977,rejected,rejected,first decision
+B-84408605,100,NPR2,894,rejected,rejected,first decision
+B-84408605,100,NPR3,781,rejected,rejected,first decision
+B-84408605,100,NPTN,419,rejected,rejected,first decision
+B-84408605,100,NPY1R,621,rejected,rejected,first decision
+B-84408605,100,NRCAM,98,rejected,rejected,first decision
+B-84408605,100,NRG1,152,rejected,rejected,first decision
+B-84408605,100,NRP1,586,rejected,rejected,first decision
+B-84408605,100,NRP2,532,rejected,rejected,first decision
+B-84408605,100,NRXN1,360,rejected,rejected,first decision
+B-84408605,100,NRXN2,256,rejected,rejected,first decision
+B-84408605,100,NRXN3,346,rejected,rejected,first decision
+B-84408605,100,NT5E,797,rejected,rejected,first decision
+B-84408605,100,NTM,78,rejected,rejected,first decision
+B-84408605,100,NTNG1,217,rejected,rejected,first decision
+B-84408605,100,NTNG2,979,rejected,rejected,first decision
+B-84408605,100,NTRK1,934,rejected,rejected,first decision
+B-84408605,100,NTRK2,123,rejected,rejected,first decision
+B-84408605,100,NTRK3,921,rejected,rejected,first decision
+B-84408605,100,NTSR1,246,rejected,rejected,first decision
+B-84408605,100,OCLN,112,rejected,rejected,first decision
+B-84408605,100,OLR1,338,rejected,rejected,first decision
+B-84408605,100,OPCML,236,rejected,rejected,first decision
+B-84408605,100,OPN1MW,774,rejected,rejected,first decision
+B-84408605,100,OPN1SW,997,rejected,rejected,first decision
+B-84408605,100,OPN3,719,rejected,rejected,first decision
+B-84408605,100,OPRK1,987,rejected,rejected,first decision
+B-84408605,100,OR10P1,470,rejected,rejected,first decision
+B-84408605,100,OR2C3,625,rejected,rejected,first decision
+B-84408605,100,OSCAR,948,rejected,rejected,first decision
+B-84408605,100,OSMR,777,rejected,rejected,first decision
+B-84408605,100,OTOA,326,rejected,rejected,first decision
+B-84408605,100,OTOP2,585,rejected,rejected,first decision
+B-84408605,100,OXGR1,1349,rejected,rejected,first decision
+B-84408605,100,P2RX2,553,rejected,rejected,first decision
+B-84408605,100,P2RX7,610,rejected,rejected,first decision
+B-84408605,100,P2RY1,830,rejected,rejected,first decision
+B-84408605,100,P2RY10,1326,rejected,rejected,first decision
+B-84408605,100,P2RY12,828,rejected,rejected,first decision
+B-84408605,100,P2RY8,1344,rejected,rejected,first decision
+B-84408605,100,PALM,255,rejected,rejected,first decision
+B-84408605,100,PANX1,145,rejected,rejected,first decision
+B-84408605,100,PANX2,425,rejected,rejected,first decision
+B-84408605,100,PARM1,700,rejected,rejected,first decision
+B-84408605,100,PCDH1,450,rejected,rejected,first decision
+B-84408605,100,PCDH11X,539,rejected,rejected,first decision
+B-84408605,100,PCDH11Y,724,rejected,rejected,first decision
+B-84408605,100,PCDH15,417,rejected,rejected,first decision
+B-84408605,100,PCDH17,420,rejected,rejected,first decision
+B-84408605,100,PCDH18,1251,rejected,rejected,first decision
+B-84408605,100,PCDH19,171,rejected,rejected,first decision
+B-84408605,100,PCDH20,225,rejected,rejected,first decision
+B-84408605,100,PCDH7,296,rejected,rejected,first decision
+B-84408605,100,PCDH9,404,rejected,rejected,first decision
+B-84408605,100,PCDHA1,1201,rejected,rejected,first decision
+B-84408605,100,PCDHA11,516,rejected,rejected,first decision
+B-84408605,100,PCDHA5,914,rejected,rejected,first decision
+B-84408605,100,PCDHA8,667,rejected,rejected,first decision
+B-84408605,100,PCDHB1,653,rejected,rejected,first decision
+B-84408605,100,PCDHB11,1100,rejected,rejected,first decision
+B-84408605,100,PCDHB12,476,rejected,rejected,first decision
+B-84408605,100,PCDHB16,308,rejected,rejected,first decision
+B-84408605,100,PCDHB4,409,rejected,rejected,first decision
+B-84408605,100,PCDHB5,831,rejected,rejected,first decision
+B-84408605,100,PCDHGA12,452,rejected,rejected,first decision
+B-84408605,100,PCDHGA2,651,rejected,rejected,first decision
+B-84408605,100,PCDHGA3,321,rejected,rejected,first decision
+B-84408605,100,PCDHGA5,754,rejected,rejected,first decision
+B-84408605,100,PCDHGA7,1053,rejected,rejected,first decision
+B-84408605,100,PCDHGA8,140,rejected,rejected,first decision
+B-84408605,100,PCDHGA9,622,rejected,rejected,first decision
+B-84408605,100,PCDHGB1,578,rejected,rejected,first decision
+B-84408605,100,PCDHGB2,970,rejected,rejected,first decision
+B-84408605,100,PCDHGB3,606,rejected,rejected,first decision
+B-84408605,100,PCDHGB4,177,rejected,rejected,first decision
+B-84408605,100,PCDHGB7,527,rejected,rejected,first decision
+B-84408605,100,PCDHGC3,276,rejected,rejected,first decision
+B-84408605,100,PDCD1,1402,rejected,rejected,first decision
+B-84408605,100,PDCD1LG2,1139,rejected,rejected,first decision
+B-84408605,100,PDE4D,668,rejected,rejected,first decision
+B-84408605,100,PDGFC,87,rejected,rejected,first decision
+B-84408605,100,PDGFRA,783,rejected,rejected,first decision
+B-84408605,100,PDGFRB,231,rejected,rejected,first decision
+B-84408605,100,PDPN,1247,rejected,rejected,first decision
+B-84408605,100,PEAR1,915,rejected,rejected,first decision
+B-84408605,100,PECAM1,1149,rejected,rejected,first decision
+B-84408605,100,PHEX,1129,rejected,rejected,first decision
+B-84408605,100,PIEZO1,741,rejected,rejected,first decision
+B-84408605,100,PIEZO2,146,rejected,rejected,first decision
+B-84408605,100,PKD1,865,rejected,rejected,first decision
+B-84408605,100,PKD1L1,407,rejected,rejected,first decision
+B-84408605,100,PKD1L3,608,rejected,rejected,first decision
+B-84408605,100,PKD2,9,go,go,first decision
+B-84408605,100,PKD2L1,946,rejected,rejected,first decision
+B-84408605,100,PKHD1,501,rejected,rejected,first decision
+B-84408605,100,PKHD1L1,886,rejected,rejected,first decision
+B-84408605,100,PLA2R1,320,rejected,rejected,first decision
+B-84408605,100,PLAUR,1115,rejected,rejected,first decision
+B-84408605,100,PLB1,852,rejected,rejected,first decision
+B-84408605,100,PLVAP,307,rejected,rejected,first decision
+B-84408605,100,PLXDC1,477,rejected,rejected,first decision
+B-84408605,100,PLXNA1,27,rejected,rejected,first decision
+B-84408605,100,PLXNA2,603,rejected,rejected,first decision
+B-84408605,100,PLXNA3,69,rejected,rejected,first decision
+B-84408605,100,PLXNA4,931,rejected,rejected,first decision
+B-84408605,100,PLXNB1,362,rejected,rejected,first decision
+B-84408605,100,PLXNB2,416,rejected,rejected,first decision
+B-84408605,100,PLXNB3,447,rejected,rejected,first decision
+B-84408605,100,PLXNC1,752,rejected,rejected,first decision
+B-84408605,100,PLXND1,77,rejected,rejected,first decision
+B-84408605,100,PODXL2,870,rejected,rejected,first decision
+B-84408605,100,PRF1,1250,rejected,rejected,first decision
+B-84408605,100,PRIMA1,1054,rejected,rejected,first decision
+B-84408605,100,PRLR,195,rejected,rejected,first decision
+B-84408605,100,PRND,367,rejected,rejected,first decision
+B-84408605,100,PRNP,1293,rejected,rejected,first decision
+B-84408605,100,PROCR,1164,rejected,rejected,first decision
+B-84408605,100,PROM1,854,rejected,rejected,first decision
+B-84408605,100,PROM2,106,rejected,rejected,first decision
+B-84408605,100,PRRT2,207,rejected,rejected,first decision
+B-84408605,100,PRRT3,330,rejected,rejected,first decision
+B-84408605,100,PRTG,257,rejected,rejected,first decision
+B-84408605,100,PSCA,576,rejected,rejected,first decision
+B-84408605,100,PSD2,251,rejected,rejected,first decision
+B-84408605,100,PSEN1,910,rejected,rejected,first decision
+B-84408605,100,PTAFR,1328,rejected,rejected,first decision
+B-84408605,100,PTCH1,281,rejected,rejected,first decision
+B-84408605,100,PTCH2,1252,rejected,rejected,first decision
+B-84408605,100,PTGDR,1257,rejected,rejected,first decision
+B-84408605,100,PTGDR2,692,rejected,rejected,first decision
+B-84408605,100,PTGER2,990,rejected,rejected,first decision
+B-84408605,100,PTGER3,179,rejected,rejected,first decision
+B-84408605,100,PTGFRN,933,rejected,rejected,first decision
+B-84408605,100,PTGIR,1026,rejected,rejected,first decision
+B-84408605,100,PTH1R,287,rejected,rejected,first decision
+B-84408605,100,PTK7,1259,rejected,rejected,first decision
+B-84408605,100,PTPRA,13,go,go,first decision
+B-84408605,100,PTPRB,164,rejected,rejected,first decision
+B-84408605,100,PTPRC,1363,rejected,rejected,first decision
+B-84408605,100,PTPRD,49,rejected,rejected,first decision
+B-84408605,100,PTPRF,292,rejected,rejected,first decision
+B-84408605,100,PTPRG,174,rejected,rejected,first decision
+B-84408605,100,PTPRJ,665,rejected,rejected,first decision
+B-84408605,100,PTPRM,31,rejected,rejected,first decision
+B-84408605,100,PTPRO,803,rejected,rejected,first decision
+B-84408605,100,PTPRR,443,rejected,rejected,first decision
+B-84408605,100,PTPRS,940,rejected,rejected,first decision
+B-84408605,100,PTPRT,270,rejected,rejected,first decision
+B-84408605,100,PTPRZ1,1029,rejected,rejected,first decision
+B-84408605,100,PTTG1IP,953,rejected,rejected,first decision
+B-84408605,100,PVR,638,rejected,rejected,first decision
+B-84408605,100,PXDN,648,rejected,rejected,first decision
+B-84408605,100,QSOX2,462,rejected,rejected,first decision
+B-84408605,100,RAET1E,804,rejected,rejected,first decision
+B-84408605,100,RAMP2,278,rejected,rejected,first decision
+B-84408605,100,RAMP3,1221,rejected,rejected,first decision
+B-84408605,100,RECK,349,rejected,rejected,first decision
+B-84408605,100,RET,121,rejected,rejected,first decision
+B-84408605,100,RGR,654,rejected,rejected,first decision
+B-84408605,100,RHBDF2,1124,rejected,rejected,first decision
+B-84408605,100,RHCG,279,rejected,rejected,first decision
+B-84408605,100,RHO,1244,rejected,rejected,first decision
+B-84408605,100,RNF130,1150,rejected,rejected,first decision
+B-84408605,100,RNF149,647,rejected,rejected,first decision
+B-84408605,100,ROBO2,503,rejected,rejected,first decision
+B-84408605,100,ROBO3,911,rejected,rejected,first decision
+B-84408605,100,ROR1,274,rejected,rejected,first decision
+B-84408605,100,ROR2,160,rejected,rejected,first decision
+B-84408605,100,RTN4RL1,16,go,go,first decision
+B-84408605,100,RTN4RL2,1204,rejected,rejected,first decision
+B-84408605,100,S1PR1,887,rejected,rejected,first decision
+B-84408605,100,S1PR2,794,rejected,rejected,first decision
+B-84408605,100,S1PR3,53,rejected,rejected,first decision
+B-84408605,100,S1PR5,984,rejected,rejected,first decision
+B-84408605,100,SCARA5,1240,rejected,rejected,first decision
+B-84408605,100,SCARB1,100,rejected,rejected,first decision
+B-84408605,100,SCARF2,930,rejected,rejected,first decision
+B-84408605,100,SCN10A,408,rejected,rejected,first decision
+B-84408605,100,SCN11A,359,rejected,rejected,first decision
+B-84408605,100,SCN1A,775,rejected,rejected,first decision
+B-84408605,100,SCN1B,344,rejected,rejected,first decision
+B-84408605,100,SCN2A,620,rejected,rejected,first decision
+B-84408605,100,SCN2B,213,rejected,rejected,first decision
+B-84408605,100,SCN3A,1145,rejected,rejected,first decision
+B-84408605,100,SCN3B,750,rejected,rejected,first decision
+B-84408605,100,SCN4A,451,rejected,rejected,first decision
+B-84408605,100,SCN4B,18,go,go,first decision
+B-84408605,100,SCN5A,695,rejected,rejected,first decision
+B-84408605,100,SCN7A,323,rejected,rejected,first decision
+B-84408605,100,SCN8A,253,rejected,rejected,first decision
+B-84408605,100,SCN9A,405,rejected,rejected,first decision
+B-84408605,100,SCNN1B,859,rejected,rejected,first decision
+B-84408605,100,SCNN1D,304,rejected,rejected,first decision
+B-84408605,100,SCNN1G,742,rejected,rejected,first decision
+B-84408605,100,SCUBE3,1103,rejected,rejected,first decision
+B-84408605,100,SDC1,858,rejected,rejected,first decision
+B-84408605,100,SDC2,898,rejected,rejected,first decision
+B-84408605,100,SDC4,163,rejected,rejected,first decision
+B-84408605,100,SDK1,520,rejected,rejected,first decision
+B-84408605,100,SDK2,985,rejected,rejected,first decision
+B-84408605,100,SELE,1320,rejected,rejected,first decision
+B-84408605,100,SELL,1317,rejected,rejected,first decision
+B-84408605,100,SELP,962,rejected,rejected,first decision
+B-84408605,100,SELPLG,1282,rejected,rejected,first decision
+B-84408605,100,SEMA4A,1193,rejected,rejected,first decision
+B-84408605,100,SEMA4B,189,rejected,rejected,first decision
+B-84408605,100,SEMA4C,183,rejected,rejected,first decision
+B-84408605,100,SEMA4D,669,rejected,rejected,first decision
+B-84408605,100,SEMA4F,66,rejected,rejected,first decision
+B-84408605,100,SEMA4G,784,rejected,rejected,first decision
+B-84408605,100,SEMA5A,70,rejected,rejected,first decision
+B-84408605,100,SEMA6B,986,rejected,rejected,first decision
+B-84408605,100,SEMA6C,1254,rejected,rejected,first decision
+B-84408605,100,SEMA6D,424,rejected,rejected,first decision
+B-84408605,100,SEMA7A,314,rejected,rejected,first decision
+B-84408605,100,SERINC2,104,rejected,rejected,first decision
+B-84408605,100,SERINC5,1168,rejected,rejected,first decision
+B-84408605,100,SEZ6L2,111,rejected,rejected,first decision
+B-84408605,100,SGCA,351,rejected,rejected,first decision
+B-84408605,100,SGCB,662,rejected,rejected,first decision
+B-84408605,100,SGCD,110,rejected,rejected,first decision
+B-84408605,100,SGCE,845,rejected,rejected,first decision
+B-84408605,100,SGCZ,573,rejected,rejected,first decision
+B-84408605,100,SHANK2,93,rejected,rejected,first decision
+B-84408605,100,SHISA6,40,rejected,rejected,first decision
+B-84408605,100,SHISA7,1024,rejected,rejected,first decision
+B-84408605,100,SHISA9,1010,rejected,rejected,first decision
+B-84408605,100,SHROOM2,731,rejected,rejected,first decision
+B-84408605,100,SIDT2,192,rejected,rejected,first decision
+B-84408605,100,SIGIRR,14,go,go,first decision
+B-84408605,100,SIGLEC1,827,rejected,rejected,first decision
+B-84408605,100,SIGLEC10,657,rejected,rejected,first decision
+B-84408605,100,SIGLEC12,1004,rejected,rejected,first decision
+B-84408605,100,SIGLEC5,571,rejected,rejected,first decision
+B-84408605,100,SIGLEC6,746,rejected,rejected,first decision
+B-84408605,100,SIGLEC7,726,rejected,rejected,first decision
+B-84408605,100,SIGLEC9,820,rejected,rejected,first decision
+B-84408605,100,SIRPA,35,rejected,rejected,first decision
+B-84408605,100,SIRPB1,1087,rejected,rejected,first decision
+B-84408605,100,SIRPG,1381,rejected,rejected,first decision
+B-84408605,100,SLAMF1,1391,rejected,rejected,first decision
+B-84408605,100,SLAMF6,1047,rejected,rejected,first decision
+B-84408605,100,SLAMF7,1411,rejected,rejected,first decision
+B-84408605,100,SLAMF8,1410,rejected,rejected,first decision
+B-84408605,100,SLC10A1,228,rejected,rejected,first decision
+B-84408605,100,SLC10A2,337,rejected,rejected,first decision
+B-84408605,100,SLC11A2,1077,rejected,rejected,first decision
+B-84408605,100,SLC12A1,1147,rejected,rejected,first decision
+B-84408605,100,SLC12A3,723,rejected,rejected,first decision
+B-84408605,100,SLC12A4,644,rejected,rejected,first decision
+B-84408605,100,SLC12A5,212,rejected,rejected,first decision
+B-84408605,100,SLC12A6,277,rejected,rejected,first decision
+B-84408605,100,SLC12A7,198,rejected,rejected,first decision
+B-84408605,100,SLC12A9,128,rejected,rejected,first decision
+B-84408605,100,SLC13A2,480,rejected,rejected,first decision
+B-84408605,100,SLC13A3,357,rejected,rejected,first decision
+B-84408605,100,SLC14A1,484,rejected,rejected,first decision
+B-84408605,100,SLC14A2,862,rejected,rejected,first decision
+B-84408605,100,SLC15A1,497,rejected,rejected,first decision
+B-84408605,100,SLC15A2,864,rejected,rejected,first decision
+B-84408605,100,SLC16A1,1083,rejected,rejected,first decision
+B-84408605,100,SLC16A10,874,rejected,rejected,first decision
+B-84408605,100,SLC16A12,810,rejected,rejected,first decision
+B-84408605,100,SLC16A2,798,rejected,rejected,first decision
+B-84408605,100,SLC16A5,1,go,go,first decision
+B-84408605,100,SLC16A6,372,rejected,rejected,first decision
+B-84408605,100,SLC16A7,1182,rejected,rejected,first decision
+B-84408605,100,SLC16A8,711,rejected,rejected,first decision
+B-84408605,100,SLC17A1,604,rejected,rejected,first decision
+B-84408605,100,SLC17A5,188,rejected,rejected,first decision
+B-84408605,100,SLC19A1,1209,rejected,rejected,first decision
+B-84408605,100,SLC19A3,815,rejected,rejected,first decision
+B-84408605,100,SLC1A1,169,rejected,rejected,first decision
+B-84408605,100,SLC1A2,299,rejected,rejected,first decision
+B-84408605,100,SLC1A3,1064,rejected,rejected,first decision
+B-84408605,100,SLC1A4,120,rejected,rejected,first decision
+B-84408605,100,SLC1A5,1292,rejected,rejected,first decision
+B-84408605,100,SLC1A6,208,rejected,rejected,first decision
+B-84408605,100,SLC20A2,45,rejected,rejected,first decision
+B-84408605,100,SLC22A1,787,rejected,rejected,first decision
+B-84408605,100,SLC22A11,619,rejected,rejected,first decision
+B-84408605,100,SLC22A12,861,rejected,rejected,first decision
+B-84408605,100,SLC22A13,802,rejected,rejected,first decision
+B-84408605,100,SLC22A16,572,rejected,rejected,first decision
+B-84408605,100,SLC22A2,666,rejected,rejected,first decision
+B-84408605,100,SLC22A3,728,rejected,rejected,first decision
+B-84408605,100,SLC22A4,26,rejected,rejected,first decision
+B-84408605,100,SLC22A5,15,go,go,first decision
+B-84408605,100,SLC22A6,836,rejected,rejected,first decision
+B-84408605,100,SLC22A7,1014,rejected,rejected,first decision
+B-84408605,100,SLC22A9,550,rejected,rejected,first decision
+B-84408605,100,SLC23A1,521,rejected,rejected,first decision
+B-84408605,100,SLC23A2,55,rejected,rejected,first decision
+B-84408605,100,SLC24A2,355,rejected,rejected,first decision
+B-84408605,100,SLC24A4,912,rejected,rejected,first decision
+B-84408605,100,SLC26A1,1041,rejected,rejected,first decision
+B-84408605,100,SLC26A4,1232,rejected,rejected,first decision
+B-84408605,100,SLC26A6,365,rejected,rejected,first decision
+B-84408605,100,SLC26A9,903,rejected,rejected,first decision
+B-84408605,100,SLC27A1,64,rejected,rejected,first decision
+B-84408605,100,SLC28A1,920,rejected,rejected,first decision
+B-84408605,100,SLC28A2,629,rejected,rejected,first decision
+B-84408605,100,SLC28A3,73,rejected,rejected,first decision
+B-84408605,100,SLC29A1,708,rejected,rejected,first decision
+B-84408605,100,SLC29A2,739,rejected,rejected,first decision
+B-84408605,100,SLC29A4,722,rejected,rejected,first decision
+B-84408605,100,SLC2A1,1161,rejected,rejected,first decision
+B-84408605,100,SLC2A12,871,rejected,rejected,first decision
+B-84408605,100,SLC2A13,944,rejected,rejected,first decision
+B-84408605,100,SLC2A2,505,rejected,rejected,first decision
+B-84408605,100,SLC2A3,1035,rejected,rejected,first decision
+B-84408605,100,SLC2A4,461,rejected,rejected,first decision
+B-84408605,100,SLC2A5,1277,rejected,rejected,first decision
+B-84408605,100,SLC30A1,114,rejected,rejected,first decision
+B-84408605,100,SLC31A1,1107,rejected,rejected,first decision
+B-84408605,100,SLC34A1,1132,rejected,rejected,first decision
+B-84408605,100,SLC34A2,430,rejected,rejected,first decision
+B-84408605,100,SLC34A3,1304,rejected,rejected,first decision
+B-84408605,100,SLC38A1,800,rejected,rejected,first decision
+B-84408605,100,SLC38A2,1202,rejected,rejected,first decision
+B-84408605,100,SLC38A4,370,rejected,rejected,first decision
+B-84408605,100,SLC38A5,1086,rejected,rejected,first decision
+B-84408605,100,SLC39A10,628,rejected,rejected,first decision
+B-84408605,100,SLC39A14,85,rejected,rejected,first decision
+B-84408605,100,SLC39A2,1211,rejected,rejected,first decision
+B-84408605,100,SLC39A4,857,rejected,rejected,first decision
+B-84408605,100,SLC39A5,543,rejected,rejected,first decision
+B-84408605,100,SLC39A6,616,rejected,rejected,first decision
+B-84408605,100,SLC3A1,951,rejected,rejected,first decision
+B-84408605,100,SLC3A2,556,rejected,rejected,first decision
+B-84408605,100,SLC40A1,182,rejected,rejected,first decision
+B-84408605,100,SLC41A1,54,rejected,rejected,first decision
+B-84408605,100,SLC43A1,999,rejected,rejected,first decision
+B-84408605,100,SLC43A2,175,rejected,rejected,first decision
+B-84408605,100,SLC43A3,975,rejected,rejected,first decision
+B-84408605,100,SLC44A1,91,rejected,rejected,first decision
+B-84408605,100,SLC44A2,1078,rejected,rejected,first decision
+B-84408605,100,SLC44A4,197,rejected,rejected,first decision
+B-84408605,100,SLC45A4,25,go,go,first decision
+B-84408605,100,SLC46A1,220,rejected,rejected,first decision
+B-84408605,100,SLC46A3,442,rejected,rejected,first decision
+B-84408605,100,SLC47A1,218,rejected,rejected,first decision
+B-84408605,100,SLC4A1,927,rejected,rejected,first decision
+B-84408605,100,SLC4A10,551,rejected,rejected,first decision
+B-84408605,100,SLC4A2,301,rejected,rejected,first decision
+B-84408605,100,SLC4A4,309,rejected,rejected,first decision
+B-84408605,100,SLC4A5,773,rejected,rejected,first decision
+B-84408605,100,SLC4A7,885,rejected,rejected,first decision
+B-84408605,100,SLC4A8,266,rejected,rejected,first decision
+B-84408605,100,SLC4A9,643,rejected,rejected,first decision
+B-84408605,100,SLC51A,71,rejected,rejected,first decision
+B-84408605,100,SLC51B,563,rejected,rejected,first decision
+B-84408605,100,SLC5A1,806,rejected,rejected,first decision
+B-84408605,100,SLC5A12,732,rejected,rejected,first decision
+B-84408605,100,SLC5A2,1072,rejected,rejected,first decision
+B-84408605,100,SLC5A3,474,rejected,rejected,first decision
+B-84408605,100,SLC5A6,808,rejected,rejected,first decision
+B-84408605,100,SLC5A7,414,rejected,rejected,first decision
+B-84408605,100,SLC5A8,150,rejected,rejected,first decision
+B-84408605,100,SLC6A1,378,rejected,rejected,first decision
+B-84408605,100,SLC6A12,560,rejected,rejected,first decision
+B-84408605,100,SLC6A13,706,rejected,rejected,first decision
+B-84408605,100,SLC6A14,252,rejected,rejected,first decision
+B-84408605,100,SLC6A18,1121,rejected,rejected,first decision
+B-84408605,100,SLC6A19,1228,rejected,rejected,first decision
+B-84408605,100,SLC6A2,792,rejected,rejected,first decision
+B-84408605,100,SLC6A20,895,rejected,rejected,first decision
+B-84408605,100,SLC6A3,658,rejected,rejected,first decision
+B-84408605,100,SLC6A6,687,rejected,rejected,first decision
+B-84408605,100,SLC6A7,1025,rejected,rejected,first decision
+B-84408605,100,SLC6A8,821,rejected,rejected,first decision
+B-84408605,100,SLC6A9,204,rejected,rejected,first decision
+B-84408605,100,SLC7A1,526,rejected,rejected,first decision
+B-84408605,100,SLC7A2,24,go,go,first decision
+B-84408605,100,SLC7A5,884,rejected,rejected,first decision
+B-84408605,100,SLC7A6,776,rejected,rejected,first decision
+B-84408605,100,SLC8A1,1039,rejected,rejected,first decision
+B-84408605,100,SLC8A2,529,rejected,rejected,first decision
+B-84408605,100,SLC8A3,611,rejected,rejected,first decision
+B-84408605,100,SLC8B1,275,rejected,rejected,first decision
+B-84408605,100,SLC9A1,17,go,go,first decision
+B-84408605,100,SLC9A3,332,rejected,rejected,first decision
+B-84408605,100,SLC9A6,947,rejected,rejected,first decision
+B-84408605,100,SLCO1A2,613,rejected,rejected,first decision
+B-84408605,100,SLCO1B1,767,rejected,rejected,first decision
+B-84408605,100,SLCO1B3,699,rejected,rejected,first decision
+B-84408605,100,SLCO1C1,508,rejected,rejected,first decision
+B-84408605,100,SLCO2A1,127,rejected,rejected,first decision
+B-84408605,100,SLCO3A1,50,rejected,rejected,first decision
+B-84408605,100,SLCO4A1,21,go,go,first decision
+B-84408605,100,SLCO4C1,876,rejected,rejected,first decision
+B-84408605,100,SLCO5A1,1143,rejected,rejected,first decision
+B-84408605,100,SLITRK2,316,rejected,rejected,first decision
+B-84408605,100,SLITRK3,646,rejected,rejected,first decision
+B-84408605,100,SLITRK4,1203,rejected,rejected,first decision
+B-84408605,100,SMO,428,rejected,rejected,first decision
+B-84408605,100,SMPD2,801,rejected,rejected,first decision
+B-84408605,100,SORCS1,390,rejected,rejected,first decision
+B-84408605,100,SORCS2,105,rejected,rejected,first decision
+B-84408605,100,SORCS3,271,rejected,rejected,first decision
+B-84408605,100,SORL1,10,go,go,first decision
+B-84408605,100,SORT1,1122,rejected,rejected,first decision
+B-84408605,100,SPN,1172,rejected,rejected,first decision
+B-84408605,100,SPPL2B,1205,rejected,rejected,first decision
+B-84408605,100,SSTR3,1097,rejected,rejected,first decision
+B-84408605,100,SSTR5,1036,rejected,rejected,first decision
+B-84408605,100,STAB1,707,rejected,rejected,first decision
+B-84408605,100,STAB2,1070,rejected,rejected,first decision
+B-84408605,100,STEAP4,161,rejected,rejected,first decision
+B-84408605,100,STIM1,1071,rejected,rejected,first decision
+B-84408605,100,STX4,126,rejected,rejected,first decision
+B-84408605,100,SUCNR1,759,rejected,rejected,first decision
+B-84408605,100,SUSD1,454,rejected,rejected,first decision
+B-84408605,100,SUSD2,89,rejected,rejected,first decision
+B-84408605,100,SUSD5,1169,rejected,rejected,first decision
+B-84408605,100,SV2A,239,rejected,rejected,first decision
+B-84408605,100,TACR1,760,rejected,rejected,first decision
+B-84408605,100,TACR2,782,rejected,rejected,first decision
+B-84408605,100,TACSTD2,1032,rejected,rejected,first decision
+B-84408605,100,TAS2R10,938,rejected,rejected,first decision
+B-84408605,100,TAS2R16,817,rejected,rejected,first decision
+B-84408605,100,TBXA2R,1315,rejected,rejected,first decision
+B-84408605,100,TCTN2,62,rejected,rejected,first decision
+B-84408605,100,TCTN3,48,rejected,rejected,first decision
+B-84408605,100,TECTB,583,rejected,rejected,first decision
+B-84408605,100,TEK,382,rejected,rejected,first decision
+B-84408605,100,TENM1,892,rejected,rejected,first decision
+B-84408605,100,TENM2,506,rejected,rejected,first decision
+B-84408605,100,TENM3,509,rejected,rejected,first decision
+B-84408605,100,TEX101,581,rejected,rejected,first decision
+B-84408605,100,TFPI,1276,rejected,rejected,first decision
+B-84408605,100,TFRC,1382,rejected,rejected,first decision
+B-84408605,100,TGFA,945,rejected,rejected,first decision
+B-84408605,100,TGFB1,678,rejected,rejected,first decision
+B-84408605,100,TGFBR1,860,rejected,rejected,first decision
+B-84408605,100,TGFBR2,769,rejected,rejected,first decision
+B-84408605,100,TGFBR3,918,rejected,rejected,first decision
+B-84408605,100,THBD,577,rejected,rejected,first decision
+B-84408605,100,THBS1,90,rejected,rejected,first decision
+B-84408605,100,THSD1,637,rejected,rejected,first decision
+B-84408605,100,THSD7A,463,rejected,rejected,first decision
+B-84408605,100,THY1,260,rejected,rejected,first decision
+B-84408605,100,TIE1,380,rejected,rejected,first decision
+B-84408605,100,TIGIT,1418,rejected,rejected,first decision
+B-84408605,100,TIMD4,1270,rejected,rejected,first decision
+B-84408605,100,TLR1,1386,rejected,rejected,first decision
+B-84408605,100,TLR10,1300,rejected,rejected,first decision
+B-84408605,100,TLR4,1174,rejected,rejected,first decision
+B-84408605,100,TLR6,1316,rejected,rejected,first decision
+B-84408605,100,TLR8,1224,rejected,rejected,first decision
+B-84408605,100,TM4SF18,241,rejected,rejected,first decision
+B-84408605,100,TM4SF4,1030,rejected,rejected,first decision
+B-84408605,100,TMEM114,1195,rejected,rejected,first decision
+B-84408605,100,TMEM123,1079,rejected,rejected,first decision
+B-84408605,100,TMEM132A,743,rejected,rejected,first decision
+B-84408605,100,TMEM132C,437,rejected,rejected,first decision
+B-84408605,100,TMEM231,496,rejected,rejected,first decision
+B-84408605,100,TMEM25,57,rejected,rejected,first decision
+B-84408605,100,TMEM63B,1031,rejected,rejected,first decision
+B-84408605,100,TMEM67,194,rejected,rejected,first decision
+B-84408605,100,TMEM87A,329,rejected,rejected,first decision
+B-84408605,100,TMEM8B,209,rejected,rejected,first decision
+B-84408605,100,TMEM9,485,rejected,rejected,first decision
+B-84408605,100,TMIGD2,1354,rejected,rejected,first decision
+B-84408605,100,TMPRSS13,1176,rejected,rejected,first decision
+B-84408605,100,TMPRSS15,584,rejected,rejected,first decision
+B-84408605,100,TMPRSS5,753,rejected,rejected,first decision
+B-84408605,100,TMX3,1243,rejected,rejected,first decision
+B-84408605,100,TNFRSF10A,926,rejected,rejected,first decision
+B-84408605,100,TNFRSF10C,493,rejected,rejected,first decision
+B-84408605,100,TNFRSF10D,1167,rejected,rejected,first decision
+B-84408605,100,TNFRSF11A,206,rejected,rejected,first decision
+B-84408605,100,TNFRSF14,1102,rejected,rejected,first decision
+B-84408605,100,TNFRSF17,1375,rejected,rejected,first decision
+B-84408605,100,TNFRSF18,964,rejected,rejected,first decision
+B-84408605,100,TNFRSF1A,1133,rejected,rejected,first decision
+B-84408605,100,TNFRSF21,968,rejected,rejected,first decision
+B-84408605,100,TNFRSF25,1325,rejected,rejected,first decision
+B-84408605,100,TNFRSF4,1415,rejected,rejected,first decision
+B-84408605,100,TNFRSF8,1289,rejected,rejected,first decision
+B-84408605,100,TNFRSF9,1394,rejected,rejected,first decision
+B-84408605,100,TNFSF13B,1407,rejected,rejected,first decision
+B-84408605,100,TNFSF18,641,rejected,rejected,first decision
+B-84408605,100,TNFSF4,574,rejected,rejected,first decision
+B-84408605,100,TPBG,63,rejected,rejected,first decision
+B-84408605,100,TRABD2A,1153,rejected,rejected,first decision
+B-84408605,100,TRABD2B,1065,rejected,rejected,first decision
+B-84408605,100,TREM1,490,rejected,rejected,first decision
+B-84408605,100,TREM2,457,rejected,rejected,first decision
+B-84408605,100,TREML1,1058,rejected,rejected,first decision
+B-84408605,100,TREML2,1220,rejected,rejected,first decision
+B-84408605,100,TRHR,679,rejected,rejected,first decision
+B-84408605,100,TRIL,618,rejected,rejected,first decision
+B-84408605,100,TRPV4,693,rejected,rejected,first decision
+B-84408605,100,TRPV5,1199,rejected,rejected,first decision
+B-84408605,100,TSHR,426,rejected,rejected,first decision
+B-84408605,100,TSPAN15,917,rejected,rejected,first decision
+B-84408605,100,TSPAN6,867,rejected,rejected,first decision
+B-84408605,100,TSPAN9,464,rejected,rejected,first decision
+B-84408605,100,TTYH1,791,rejected,rejected,first decision
+B-84408605,100,TTYH2,466,rejected,rejected,first decision
+B-84408605,100,TTYH3,833,rejected,rejected,first decision
+B-84408605,100,TXNDC15,471,rejected,rejected,first decision
+B-84408605,100,TYRO3,950,rejected,rejected,first decision
+B-84408605,100,TYROBP,1285,rejected,rejected,first decision
+B-84408605,100,ULBP1,922,rejected,rejected,first decision
+B-84408605,100,ULBP2,843,rejected,rejected,first decision
+B-84408605,100,ULBP3,593,rejected,rejected,first decision
+B-84408605,100,UMOD,1034,rejected,rejected,first decision
+B-84408605,100,UMODL1,747,rejected,rejected,first decision
+B-84408605,100,UNC5A,413,rejected,rejected,first decision
+B-84408605,100,UNC5B,222,rejected,rejected,first decision
+B-84408605,100,UNC5C,196,rejected,rejected,first decision
+B-84408605,100,UPK1A,533,rejected,rejected,first decision
+B-84408605,100,UPK1B,1007,rejected,rejected,first decision
+B-84408605,100,UPK2,811,rejected,rejected,first decision
+B-84408605,100,USH2A,875,rejected,rejected,first decision
+B-84408605,100,VAMP5,1384,rejected,rejected,first decision
+B-84408605,100,VASN,446,rejected,rejected,first decision
+B-84408605,100,VCAM1,1148,rejected,rejected,first decision
+B-84408605,100,VIPR1,468,rejected,rejected,first decision
+B-84408605,100,VNN1,1105,rejected,rejected,first decision
+B-84408605,100,VNN2,1210,rejected,rejected,first decision
+B-84408605,100,VSIG1,1090,rejected,rejected,first decision
+B-84408605,100,VSIG10,113,rejected,rejected,first decision
+B-84408605,100,VSTM4,363,rejected,rejected,first decision
+B-84408605,100,VTCN1,1052,rejected,rejected,first decision
+B-84408605,100,XCR1,1185,rejected,rejected,first decision
+B-84408605,100,XPNPEP2,1060,rejected,rejected,first decision
+B-84408605,100,ZDHHC5,216,rejected,rejected,first decision
+B-84408605,100,ZFYVE27,20,go,go,first decision
+B-84408605,100,ZMYND10,3,go,go,first decision
+B-84408605,100,ZP4,473,rejected,rejected,first decision
+B-84408605,100,ZPLD1,538,rejected,rejected,first decision
+B-DFE21FB4,150,ADCY9,3,go,go,
+B-DFE21FB4,150,ADORA1,8,go,go,
+B-DFE21FB4,150,ADRA2A,9,go,rejected,alert: would enter
+B-DFE21FB4,150,CACNA2D2,21,go,go,
+B-DFE21FB4,150,CADM1,23,go,go,
+B-DFE21FB4,150,CDON,15,go,go,
+B-DFE21FB4,150,DISP1,1,go,go,
+B-DFE21FB4,150,FZD1,24,go,rejected,alert: would enter
+B-DFE21FB4,150,GJC1,10,go,rejected,alert: would enter
+B-DFE21FB4,150,GPC1,25,go,rejected,alert: would enter
+B-DFE21FB4,150,GRIK3,34,rejected,go,alert: would leave
+B-DFE21FB4,150,IGF1R,28,rejected,go,alert: would leave
+B-DFE21FB4,150,LRP2,18,go,go,
+B-DFE21FB4,150,LRRC4,17,go,go,
+B-DFE21FB4,150,NALCN,2,go,go,
+B-DFE21FB4,150,NOTCH3,22,go,rejected,alert: would enter
+B-DFE21FB4,150,PDGFC,12,go,rejected,alert: would enter
+B-DFE21FB4,150,PKD2,4,go,go,
+B-DFE21FB4,150,PTPRA,13,go,go,
+B-DFE21FB4,150,RTN4RL1,65,rejected,go,alert: would leave
+B-DFE21FB4,150,SCN4B,19,go,go,
+B-DFE21FB4,150,SGCD,20,go,rejected,alert: would enter
+B-DFE21FB4,150,SIGIRR,54,rejected,go,alert: would leave
+B-DFE21FB4,150,SLC16A5,5,go,go,
+B-DFE21FB4,150,SLC22A5,27,rejected,go,alert: would leave
+B-DFE21FB4,150,SLC23A2,16,go,rejected,alert: would enter
+B-DFE21FB4,150,SLC45A4,318,rejected,go,alert: would leave
+B-DFE21FB4,150,SLC7A2,51,rejected,go,alert: would leave
+B-DFE21FB4,150,SLC9A1,53,rejected,go,alert: would leave
+B-DFE21FB4,150,SLCO4A1,11,go,go,
+B-DFE21FB4,150,SORL1,77,rejected,go,alert: would leave
+B-DFE21FB4,150,TCTN3,14,go,rejected,alert: would enter
+B-DFE21FB4,150,ZFYVE27,7,go,go,
+B-DFE21FB4,150,ZMYND10,6,go,go,
+B-83DD6657,200,ADCY9,3,go,go,
+B-83DD6657,200,ADORA1,9,go,go,
+B-83DD6657,200,ADRA2A,19,go,go,reopened
+B-83DD6657,200,ANO1,20,go,rejected,alert: would enter
+B-83DD6657,200,ASIC1,13,go,rejected,alert: would enter
+B-83DD6657,200,BMPR2,14,go,rejected,alert: would enter
+B-83DD6657,200,CACNA2D2,8,go,go,
+B-83DD6657,200,CADM1,22,go,go,
+B-83DD6657,200,CDON,37,rejected,go,alert: would leave
+B-83DD6657,200,DCHS1,17,go,rejected,alert: would enter
+B-83DD6657,200,DISP1,1,go,go,
+B-83DD6657,200,F2RL1,24,go,rejected,alert: would enter
+B-83DD6657,200,GJC1,12,go,go,reopened
+B-83DD6657,200,GRIK3,85,rejected,rejected,dropped
+B-83DD6657,200,IGF1R,93,rejected,rejected,dropped
+B-83DD6657,200,LRP2,432,rejected,go,alert: would leave
+B-83DD6657,200,LRP6,23,go,rejected,alert: would enter
+B-83DD6657,200,LRRC4,10,go,go,
+B-83DD6657,200,LRRC4C,21,go,rejected,alert: would enter
+B-83DD6657,200,NALCN,2,go,go,
+B-83DD6657,200,NTRK2,16,go,rejected,alert: would enter
+B-83DD6657,200,PKD2,18,go,go,
+B-83DD6657,200,PTPRA,148,rejected,go,alert: would leave
+B-83DD6657,200,RTN4RL1,98,rejected,rejected,dropped
+B-83DD6657,200,SCN4B,6,go,go,
+B-83DD6657,200,SHANK2,7,go,rejected,alert: would enter
+B-83DD6657,200,SIGIRR,119,rejected,rejected,dropped
+B-83DD6657,200,SLC16A5,11,go,go,
+B-83DD6657,200,SLC22A5,15,go,go,
+B-83DD6657,200,SLC45A4,534,rejected,rejected,dropped
+B-83DD6657,200,SLC7A2,151,rejected,rejected,dropped
+B-83DD6657,200,SLC9A1,64,rejected,rejected,dropped
+B-83DD6657,200,SLCO4A1,170,rejected,go,alert: would leave
+B-83DD6657,200,SORL1,141,rejected,rejected,dropped
+B-83DD6657,200,VSIG10,25,go,rejected,alert: would enter
+B-83DD6657,200,ZFYVE27,5,go,go,
+B-83DD6657,200,ZMYND10,4,go,go,
+B-454AEFF3,300,ADCY9,4,go,go,
+B-454AEFF3,300,ADORA1,29,rejected,go,alert: would leave
+B-454AEFF3,300,ADRA2A,7,go,go,
+B-454AEFF3,300,ANO1,5,go,go,reopened
+B-454AEFF3,300,AQP1,23,go,rejected,alert: would enter
+B-454AEFF3,300,BMPR2,20,go,go,reopened
+B-454AEFF3,300,CA12,6,go,rejected,alert: would enter
+B-454AEFF3,300,CACNA2D2,2,go,go,
+B-454AEFF3,300,CADM1,32,rejected,go,alert: would leave
+B-454AEFF3,300,CDON,66,rejected,rejected,dropped
+B-454AEFF3,300,CORIN,22,go,rejected,alert: would enter
+B-454AEFF3,300,CYBRD1,16,go,rejected,alert: would enter
+B-454AEFF3,300,DISP1,3,go,go,
+B-454AEFF3,300,FAM174A,13,go,rejected,alert: would enter
+B-454AEFF3,300,GHR,9,go,rejected,alert: would enter
+B-454AEFF3,300,GJC1,202,rejected,go,alert: would leave
+B-454AEFF3,300,HTR7,25,go,rejected,alert: would enter
+B-454AEFF3,300,LRP2,424,rejected,rejected,dropped
+B-454AEFF3,300,LRRC4,24,go,go,
+B-454AEFF3,300,NALCN,15,go,go,
+B-454AEFF3,300,NPY1R,14,go,rejected,alert: would enter
+B-454AEFF3,300,NTRK2,17,go,go,reopened
+B-454AEFF3,300,PKD2,27,rejected,go,alert: would leave
+B-454AEFF3,300,PTPRA,56,rejected,rejected,dropped
+B-454AEFF3,300,RET,10,go,rejected,alert: would enter
+B-454AEFF3,300,SCN4B,12,go,go,
+B-454AEFF3,300,SGCD,19,go,rejected,alert: would enter
+B-454AEFF3,300,SLC16A5,43,rejected,go,alert: would leave
+B-454AEFF3,300,SLC22A5,8,go,go,
+B-454AEFF3,300,SLCO4A1,633,rejected,rejected,dropped
+B-454AEFF3,300,TMEM25,11,go,rejected,alert: would enter
+B-454AEFF3,300,TPBG,18,go,rejected,alert: would enter
+B-454AEFF3,300,ZFYVE27,21,go,go,
+B-454AEFF3,300,ZMYND10,1,go,go,
+B-A7516253,400,ADCY9,2,go,go,
+B-A7516253,400,ADORA1,315,rejected,rejected,dropped
+B-A7516253,400,ADRA2A,10,go,go,
+B-A7516253,400,ANO1,4,go,go,
+B-A7516253,400,ASIC1,22,go,rejected,alert: would enter
+B-A7516253,400,BMPR2,15,go,go,
+B-A7516253,400,CA12,13,go,go,reopened
+B-A7516253,400,CACNA2D2,5,go,go,
+B-A7516253,400,CADM1,50,rejected,rejected,dropped
+B-A7516253,400,DISP1,3,go,go,
+B-A7516253,400,GHR,6,go,go,reopened
+B-A7516253,400,GJC1,173,rejected,rejected,dropped
+B-A7516253,400,GPER1,16,go,rejected,alert: would enter
+B-A7516253,400,GRIA2,20,go,rejected,alert: would enter
+B-A7516253,400,HTR7,9,go,go,reopened
+B-A7516253,400,IGF1R,25,go,rejected,alert: would enter
+B-A7516253,400,IL6ST,21,go,rejected,alert: would enter
+B-A7516253,400,KITLG,19,go,rejected,alert: would enter
+B-A7516253,400,LRRC4,60,rejected,go,alert: would leave
+B-A7516253,400,NALCN,12,go,go,
+B-A7516253,400,NPY1R,7,go,go,reopened
+B-A7516253,400,NTRK2,14,go,go,
+B-A7516253,400,PKD2,49,rejected,rejected,dropped
+B-A7516253,400,RET,23,go,go,reopened
+B-A7516253,400,SCN4B,8,go,go,
+B-A7516253,400,SGCD,18,go,go,reopened
+B-A7516253,400,SLC16A5,61,rejected,rejected,dropped
+B-A7516253,400,SLC22A5,17,go,go,
+B-A7516253,400,SLC39A6,24,go,rejected,alert: would enter
+B-A7516253,400,TPBG,11,go,go,reopened
+B-A7516253,400,ZFYVE27,126,rejected,go,alert: would leave
+B-A7516253,400,ZMYND10,1,go,go,
+B-5CC7B060,500,ABCC5,24,go,rejected,alert: would enter
+B-5CC7B060,500,ADCY9,7,go,go,
+B-5CC7B060,500,ADRA2A,18,go,go,
+B-5CC7B060,500,ANO1,3,go,go,
+B-5CC7B060,500,BMPR2,25,go,go,
+B-5CC7B060,500,CA12,54,rejected,go,alert: would leave
+B-5CC7B060,500,CACNA2D2,5,go,go,
+B-5CC7B060,500,DISP1,4,go,go,
+B-5CC7B060,500,FAM174A,22,go,rejected,alert: would enter
+B-5CC7B060,500,GHR,6,go,go,
+B-5CC7B060,500,GPER1,9,go,go,reopened
+B-5CC7B060,500,HTR7,2,go,go,
+B-5CC7B060,500,IL6ST,15,go,go,reopened
+B-5CC7B060,500,KITLG,20,go,go,reopened
+B-5CC7B060,500,LRRC4,58,rejected,rejected,dropped
+B-5CC7B060,500,NALCN,10,go,go,
+B-5CC7B060,500,NPY1R,11,go,go,
+B-5CC7B060,500,NTRK2,12,go,go,
+B-5CC7B060,500,PRRT2,23,go,rejected,alert: would enter
+B-5CC7B060,500,RET,145,rejected,go,alert: would leave
+B-5CC7B060,500,SCN2B,19,go,rejected,alert: would enter
+B-5CC7B060,500,SCN4B,8,go,go,
+B-5CC7B060,500,SGCD,21,go,go,
+B-5CC7B060,500,SLC22A5,17,go,go,
+B-5CC7B060,500,SLC39A6,13,go,go,reopened
+B-5CC7B060,500,TMEM67,16,go,rejected,alert: would enter
+B-5CC7B060,500,TPBG,14,go,go,
+B-5CC7B060,500,ZFYVE27,156,rejected,rejected,dropped
+B-5CC7B060,500,ZMYND10,1,go,go,
+B-A671E6EC,600,ADCY9,9,go,go,
+B-A671E6EC,600,ADRA2A,22,go,go,
+B-A671E6EC,600,ANO1,3,go,go,
+B-A671E6EC,600,BMPR2,44,rejected,go,alert: would leave
+B-A671E6EC,600,CA12,25,go,go,
+B-A671E6EC,600,CACNA2D2,4,go,go,
+B-A671E6EC,600,DISP1,11,go,go,
+B-A671E6EC,600,FAM174A,13,go,go,reopened
+B-A671E6EC,600,GHR,5,go,go,
+B-A671E6EC,600,GPER1,8,go,go,
+B-A671E6EC,600,HTR7,1,go,go,
+B-A671E6EC,600,IGF1R,18,go,rejected,alert: would enter
+B-A671E6EC,600,IL6ST,19,go,go,
+B-A671E6EC,600,KITLG,17,go,go,
+B-A671E6EC,600,NALCN,15,go,go,
+B-A671E6EC,600,NPY1R,12,go,go,
+B-A671E6EC,600,NTRK2,26,rejected,go,alert: would leave
+B-A671E6EC,600,PRRT2,14,go,go,reopened
+B-A671E6EC,600,RET,177,rejected,rejected,dropped
+B-A671E6EC,600,SCN2B,23,go,go,reopened
+B-A671E6EC,600,SCN4B,6,go,go,
+B-A671E6EC,600,SGCD,21,go,go,
+B-A671E6EC,600,SLC22A5,10,go,go,
+B-A671E6EC,600,SLC27A1,24,go,rejected,alert: would enter
+B-A671E6EC,600,SLC39A6,7,go,go,
+B-A671E6EC,600,TMEM87A,20,go,rejected,alert: would enter
+B-A671E6EC,600,TPBG,16,go,go,
+B-A671E6EC,600,ZMYND10,2,go,go,
+B-4786BFD6,800,ADCY9,8,go,go,
+B-4786BFD6,800,ADRA2A,107,rejected,go,alert: would leave
+B-4786BFD6,800,ANO1,4,go,go,
+B-4786BFD6,800,BMPR2,101,rejected,rejected,dropped
+B-4786BFD6,800,CA12,15,go,go,
+B-4786BFD6,800,CACNA2D2,1,go,go,
+B-4786BFD6,800,DISP1,7,go,go,
+B-4786BFD6,800,ERBB3,22,go,rejected,alert: would enter
+B-4786BFD6,800,ERBB4,14,go,rejected,alert: would enter
+B-4786BFD6,800,FAM174A,11,go,go,
+B-4786BFD6,800,GHR,6,go,go,
+B-4786BFD6,800,GPER1,13,go,go,
+B-4786BFD6,800,HTR7,5,go,go,
+B-4786BFD6,800,IGF1R,18,go,go,reopened
+B-4786BFD6,800,IL6ST,17,go,go,
+B-4786BFD6,800,KCNJ3,24,go,rejected,alert: would enter
+B-4786BFD6,800,KITLG,16,go,go,
+B-4786BFD6,800,MARVELD2,21,go,rejected,alert: would enter
+B-4786BFD6,800,NALCN,48,rejected,go,alert: would leave
+B-4786BFD6,800,NPY1R,20,go,go,
+B-4786BFD6,800,NTRK2,34,rejected,rejected,dropped
+B-4786BFD6,800,PRRT2,19,go,go,
+B-4786BFD6,800,SCN2B,45,rejected,go,alert: would leave
+B-4786BFD6,800,SCN4B,10,go,go,
+B-4786BFD6,800,SGCD,23,go,go,
+B-4786BFD6,800,SLC22A5,2,go,go,
+B-4786BFD6,800,SLC27A1,25,go,go,reopened
+B-4786BFD6,800,SLC39A6,12,go,go,
+B-4786BFD6,800,TPBG,9,go,go,
+B-4786BFD6,800,ZMYND10,3,go,go,
+B-0B122EBF,986,ADCY9,4,go,go,
+B-0B122EBF,986,ADRA2A,105,rejected,rejected,dropped
+B-0B122EBF,986,ANO1,3,go,go,
+B-0B122EBF,986,CA12,6,go,go,
+B-0B122EBF,986,CACNA2D2,1,go,go,
+B-0B122EBF,986,CLSTN2,13,go,rejected,alert: would enter
+B-0B122EBF,986,DISP1,12,go,go,
+B-0B122EBF,986,ERBB3,21,go,go,reopened
+B-0B122EBF,986,ERBB4,14,go,go,reopened
+B-0B122EBF,986,FAM174A,15,go,go,
+B-0B122EBF,986,GFRA1,24,go,rejected,alert: would enter
+B-0B122EBF,986,GHR,16,go,go,
+B-0B122EBF,986,GPER1,50,rejected,go,alert: would leave
+B-0B122EBF,986,HTR7,7,go,go,
+B-0B122EBF,986,IGF1R,22,go,go,
+B-0B122EBF,986,IL6ST,17,go,go,
+B-0B122EBF,986,KCNJ3,19,go,go,reopened
+B-0B122EBF,986,KITLG,28,rejected,go,alert: would leave
+B-0B122EBF,986,MARVELD2,23,go,go,reopened
+B-0B122EBF,986,NALCN,63,rejected,rejected,dropped
+B-0B122EBF,986,NPY1R,18,go,go,
+B-0B122EBF,986,PRRT2,10,go,go,
+B-0B122EBF,986,PTPRT,25,go,rejected,alert: would enter
+B-0B122EBF,986,SCN2B,85,rejected,rejected,dropped
+B-0B122EBF,986,SCN4B,11,go,go,
+B-0B122EBF,986,SGCD,27,rejected,go,alert: would leave
+B-0B122EBF,986,SLC22A5,2,go,go,
+B-0B122EBF,986,SLC27A1,42,rejected,go,alert: would leave
+B-0B122EBF,986,SLC39A6,8,go,go,
+B-0B122EBF,986,TMEM87A,20,go,rejected,alert: would enter
+B-0B122EBF,986,TPBG,9,go,go,
+B-0B122EBF,986,ZMYND10,5,go,go,

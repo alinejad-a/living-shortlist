@@ -1,0 +1,9 @@
+way,chosen_patients,final_top_on_shortlist,random_patients_same_shortlist,fewer_patients,fewer_pct,saved_usd,random_patients_same_rank_correlation,fewer_pct_rank_correlation
+guided,100,5.11,103.7,3.7,3.57,18855.56,113.53,11.91
+guided,150,6.36,158.86,8.86,5.58,45104.47,168.84,11.16
+guided,200,7.64,210.42,10.42,4.95,53061.13,218.53,8.48
+guided,300,10.63,312.8,12.8,4.09,65164.8,319.41,6.08
+subtype,100,5.06,101.39,1.39,1.37,7070.83,103.06,2.97
+subtype,150,6.34,157.72,7.72,4.89,39298.95,153.39,2.21
+subtype,200,7.41,201.78,1.78,0.88,9076.98,200.59,0.29
+subtype,300,10.13,301.59,1.59,0.53,8094.48,298.82,-0.4

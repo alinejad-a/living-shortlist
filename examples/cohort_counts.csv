@@ -1,0 +1,5 @@
+stratum,share,non_responders,responders,non_responders_left,responders_left
+HR- HER2-,0.3671,26,13,194,129
+HR- HER2+,0.0903,2,3,31,53
+HR+ HER2-,0.3844,38,7,277,57
+HR+ HER2+,0.1582,8,3,91,54

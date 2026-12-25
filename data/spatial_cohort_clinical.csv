@@ -1,0 +1,530 @@
+patient_id,er_status,her2_status,vital_status,months_followed,stratum,alive_10y,alive_5y
+MB-0000,Positive,Negative,Living,140.5,ER+ HER2-,1,1
+MB-0002,Positive,Negative,Living,84.6,ER+ HER2-,,1
+MB-0005,Positive,Negative,Died of Disease,163.7,ER+ HER2-,1,1
+MB-0006,Positive,Negative,Living,164.9,ER+ HER2-,1,1
+MB-0010,Positive,Negative,Died of Disease,7.8,ER+ HER2-,0,0
+MB-0014,Positive,Negative,Living,164.3,ER+ HER2-,1,1
+MB-0022,Positive,Negative,Died of Other Causes,99.5,ER+ HER2-,,1
+MB-0035,Positive,Negative,Died of Disease,36.3,ER+ HER2-,0,0
+MB-0036,Positive,Negative,Died of Disease,132.0,ER+ HER2-,1,1
+MB-0045,Negative,Negative,Living,164.9,ER- HER2-,1,1
+MB-0046,Positive,Positive,Died of Other Causes,14.1,HER2+,,
+MB-0050,Positive,Negative,Living,75.3,ER+ HER2-,,1
+MB-0056,Positive,Negative,Living,62.9,ER+ HER2-,,1
+MB-0059,Positive,Negative,Living,160.9,ER+ HER2-,1,1
+MB-0060,Positive,Negative,Living,140.9,ER+ HER2-,1,1
+MB-0064,Positive,Negative,Living,108.9,ER+ HER2-,,1
+MB-0066,Positive,Negative,Living,157.4,ER+ HER2-,1,1
+MB-0068,Positive,Negative,Living,103.1,ER+ HER2-,,1
+MB-0079,Negative,Negative,Died of Disease,28.5,ER- HER2-,0,0
+MB-0081,Positive,Negative,Living,69.5,ER+ HER2-,,1
+MB-0083,Positive,Negative,Died of Disease,86.1,ER+ HER2-,0,1
+MB-0095,Positive,Negative,Died of Other Causes,49.8,ER+ HER2-,,
+MB-0097,Positive,Negative,Living,98.7,ER+ HER2-,,1
+MB-0099,Positive,Negative,Died of Disease,132.1,ER+ HER2-,1,1
+MB-0100,Negative,Negative,Died of Disease,8.1,ER- HER2-,0,0
+MB-0101,Positive,Negative,Living,148.0,ER+ HER2-,1,1
+MB-0102,Positive,Negative,Died of Disease,140.8,ER+ HER2-,1,1
+MB-0107,Positive,Negative,Living,158.0,ER+ HER2-,1,1
+MB-0109,Positive,Negative,Died of Other Causes,112.4,ER+ HER2-,,1
+MB-0111,Positive,Negative,Living,127.1,ER+ HER2-,1,1
+MB-0112,Positive,Negative,Died of Disease,39.2,ER+ HER2-,0,0
+MB-0114,Positive,Negative,Living,13.4,ER+ HER2-,,
+MB-0115,Negative,Negative,Died of Disease,66.7,ER- HER2-,0,1
+MB-0116,Positive,Negative,Living,122.3,ER+ HER2-,1,1
+MB-0117,Positive,Negative,Living,2.4,ER+ HER2-,,
+MB-0119,Positive,Negative,Died of Disease,95.9,ER+ HER2-,0,1
+MB-0120,Positive,Positive,Died of Disease,29.1,HER2+,0,0
+MB-0121,Positive,Negative,Living,152.2,ER+ HER2-,1,1
+MB-0122,Positive,Negative,Living,138.9,ER+ HER2-,1,1
+MB-0123,Positive,Negative,Died of Other Causes,114.2,ER+ HER2-,,1
+MB-0126,Positive,Negative,Living,127.6,ER+ HER2-,1,1
+MB-0127,Negative,Negative,Living,132.1,ER- HER2-,1,1
+MB-0128,Positive,Negative,Living,137.8,ER+ HER2-,1,1
+MB-0129,Negative,Positive,Died of Other Causes,38.6,HER2+,,
+MB-0130,Positive,Positive,Living,153.6,HER2+,1,1
+MB-0131,Positive,Negative,Died of Disease,66.6,ER+ HER2-,0,1
+MB-0134,Positive,Negative,Died of Disease,12.9,ER+ HER2-,0,0
+MB-0135,Positive,Negative,Living,116.6,ER+ HER2-,,1
+MB-0136,Positive,Negative,Living,88.2,ER+ HER2-,,1
+MB-0138,Positive,Negative,Living,150.6,ER+ HER2-,1,1
+MB-0139,Positive,Negative,Living,109.2,ER+ HER2-,,1
+MB-0140,Positive,Negative,Living,147.9,ER+ HER2-,1,1
+MB-0142,Positive,Negative,Living,12.4,ER+ HER2-,,
+MB-0143,Positive,Negative,Died of Other Causes,54.3,ER+ HER2-,,
+MB-0144,Positive,Negative,Died of Disease,152.1,ER+ HER2-,1,1
+MB-0145,Positive,Negative,Living,147.7,ER+ HER2-,1,1
+MB-0148,Negative,Positive,Living,1.8,HER2+,,
+MB-0149,Negative,Negative,Died of Other Causes,51.7,ER- HER2-,,
+MB-0150,Positive,Negative,Living,111.2,ER+ HER2-,,1
+MB-0151,Positive,Negative,Died of Disease,49.2,ER+ HER2-,0,0
+MB-0152,Negative,Positive,Living,63.0,HER2+,,1
+MB-0154,Positive,Negative,Living,114.8,ER+ HER2-,,1
+MB-0158,Negative,Negative,Living,192.3,ER- HER2-,1,1
+MB-0162,Positive,Negative,Living,55.8,ER+ HER2-,,
+MB-0163,Negative,Negative,Died of Other Causes,98.1,ER- HER2-,,1
+MB-0165,Positive,Positive,Died of Disease,47.6,HER2+,0,0
+MB-0166,Positive,Negative,Living,104.4,ER+ HER2-,,1
+MB-0167,Positive,Negative,Died of Disease,43.1,ER+ HER2-,0,0
+MB-0168,Positive,Negative,Living,122.8,ER+ HER2-,1,1
+MB-0169,Positive,Negative,Died of Other Causes,145.4,ER+ HER2-,1,1
+MB-0170,Positive,Negative,Died of Other Causes,93.4,ER+ HER2-,,1
+MB-0174,Negative,Negative,Living,78.8,ER- HER2-,,1
+MB-0175,Positive,Negative,Living,72.4,ER+ HER2-,,1
+MB-0176,Positive,Negative,Living,113.4,ER+ HER2-,,1
+MB-0177,Positive,Negative,Died of Other Causes,45.6,ER+ HER2-,,
+MB-0178,Positive,Negative,Died of Disease,104.5,ER+ HER2-,0,1
+MB-0180,Positive,Negative,Living,62.3,ER+ HER2-,,1
+MB-0181,Positive,Negative,Living,86.0,ER+ HER2-,,1
+MB-0184,Positive,Negative,Living,109.0,ER+ HER2-,,1
+MB-0185,Positive,Negative,Died of Disease,43.8,ER+ HER2-,0,0
+MB-0188,Negative,Negative,Died of Disease,31.3,ER- HER2-,0,0
+MB-0189,Positive,Negative,Died of Disease,9.1,ER+ HER2-,0,0
+MB-0191,Negative,Negative,Died of Other Causes,15.3,ER- HER2-,,
+MB-0192,Positive,Negative,Living,144.6,ER+ HER2-,1,1
+MB-0193,Positive,Negative,Living,19.0,ER+ HER2-,,
+MB-0194,Positive,Negative,Living,91.6,ER+ HER2-,,1
+MB-0195,Positive,Negative,Living,146.0,ER+ HER2-,1,1
+MB-0198,Positive,Negative,Living,144.8,ER+ HER2-,1,1
+MB-0200,Negative,Negative,Died of Disease,130.9,ER- HER2-,1,1
+MB-0201,Negative,Positive,Living,125.7,HER2+,1,1
+MB-0202,Positive,Negative,Living,128.4,ER+ HER2-,1,1
+MB-0203,Positive,Negative,Died of Other Causes,58.8,ER+ HER2-,,
+MB-0205,Positive,Negative,Living,144.5,ER+ HER2-,1,1
+MB-0206,Negative,Negative,Living,141.2,ER- HER2-,1,1
+MB-0207,Positive,Negative,Living,173.6,ER+ HER2-,1,1
+MB-0211,Negative,Negative,Died of Disease,44.8,ER- HER2-,0,0
+MB-0218,Positive,Negative,Living,131.1,ER+ HER2-,1,1
+MB-0220,Negative,Negative,Died of Disease,39.8,ER- HER2-,0,0
+MB-0221,Negative,Negative,Died of Disease,20.2,ER- HER2-,0,0
+MB-0222,Positive,Negative,Living,212.7,ER+ HER2-,1,1
+MB-0223,Positive,Negative,Died of Disease,81.3,ER+ HER2-,0,1
+MB-0224,Positive,Negative,Living,176.8,ER+ HER2-,1,1
+MB-0225,Positive,Positive,Living,212.2,HER2+,1,1
+MB-0226,Positive,Negative,Living,57.6,ER+ HER2-,,
+MB-0227,Positive,Negative,Living,111.9,ER+ HER2-,,1
+MB-0229,Positive,Negative,Living,71.5,ER+ HER2-,,1
+MB-0232,Positive,Negative,Living,207.6,ER+ HER2-,1,1
+MB-0235,Positive,Negative,Died of Disease,142.6,ER+ HER2-,1,1
+MB-0236,Positive,Positive,Living,205.0,HER2+,1,1
+MB-0238,Negative,Negative,Living,193.2,ER- HER2-,1,1
+MB-0241,Positive,Negative,Died of Disease,73.1,ER+ HER2-,0,1
+MB-0245,Positive,Negative,Living,164.7,ER+ HER2-,1,1
+MB-0247,Positive,Negative,Living,185.6,ER+ HER2-,1,1
+MB-0248,Positive,Negative,Living,71.0,ER+ HER2-,,1
+MB-0249,Negative,Negative,Living,188.3,ER- HER2-,1,1
+MB-0256,Positive,Negative,Living,200.7,ER+ HER2-,1,1
+MB-0258,Positive,Negative,Living,86.1,ER+ HER2-,,1
+MB-0260,Positive,Negative,Died of Other Causes,169.8,ER+ HER2-,1,1
+MB-0261,Positive,Negative,Died of Disease,90.2,ER+ HER2-,0,1
+MB-0262,Positive,Negative,Died of Other Causes,182.3,ER+ HER2-,1,1
+MB-0263,Positive,Negative,Died of Other Causes,176.0,ER+ HER2-,1,1
+MB-0264,Positive,Negative,Died of Disease,43.1,ER+ HER2-,0,0
+MB-0266,Positive,Negative,Died of Other Causes,90.7,ER+ HER2-,,1
+MB-0269,Negative,Negative,Living,22.2,ER- HER2-,,
+MB-0270,Positive,Negative,Living,337.0,ER+ HER2-,1,1
+MB-0272,Positive,Negative,Died of Disease,122.0,ER+ HER2-,1,1
+MB-0273,Positive,Negative,Living,186.5,ER+ HER2-,1,1
+MB-0278,Negative,Negative,Died of Disease,5.8,ER- HER2-,0,0
+MB-0279,Positive,Negative,Died of Other Causes,192.3,ER+ HER2-,1,1
+MB-0282,Positive,Negative,Living,194.2,ER+ HER2-,1,1
+MB-0283,Positive,Negative,Died of Disease,22.0,ER+ HER2-,0,0
+MB-0285,Positive,Negative,Living,3.4,ER+ HER2-,,
+MB-0286,Positive,Negative,Living,192.6,ER+ HER2-,1,1
+MB-0287,Positive,Negative,Died of Other Causes,94.7,ER+ HER2-,,1
+MB-0288,Positive,Positive,Died of Disease,63.8,HER2+,0,1
+MB-0289,Negative,Negative,Died of Other Causes,71.6,ER- HER2-,,1
+MB-0290,Positive,Negative,Living,199.5,ER+ HER2-,1,1
+MB-0291,Positive,Positive,Died of Disease,39.2,HER2+,0,0
+MB-0292,Negative,Negative,Died of Other Causes,49.4,ER- HER2-,,
+MB-0294,Negative,Negative,Living,72.9,ER- HER2-,,1
+MB-0301,Positive,Negative,Died of Other Causes,122.7,ER+ HER2-,1,1
+MB-0302,Positive,Negative,Died of Disease,84.2,ER+ HER2-,0,1
+MB-0304,Positive,Negative,Died of Disease,111.5,ER+ HER2-,0,1
+MB-0305,Positive,Negative,Died of Disease,63.5,ER+ HER2-,0,1
+MB-0307,Positive,Positive,Living,177.3,HER2+,1,1
+MB-0309,Positive,Negative,Died of Other Causes,42.3,ER+ HER2-,,
+MB-0311,Positive,Negative,Died of Other Causes,151.2,ER+ HER2-,1,1
+MB-0312,Positive,Negative,Died of Disease,169.6,ER+ HER2-,1,1
+MB-0314,Negative,Positive,Died of Disease,4.4,HER2+,0,0
+MB-0315,Positive,Negative,Living,186.2,ER+ HER2-,1,1
+MB-0316,Negative,Negative,Living,182.9,ER- HER2-,1,1
+MB-0317,Positive,Negative,Died of Other Causes,151.7,ER+ HER2-,1,1
+MB-0319,Positive,Negative,Died of Disease,40.7,ER+ HER2-,0,0
+MB-0320,Positive,Negative,Living,63.7,ER+ HER2-,,1
+MB-0321,Positive,Negative,Living,174.6,ER+ HER2-,1,1
+MB-0322,Positive,Negative,Died of Other Causes,50.5,ER+ HER2-,,
+MB-0324,Positive,Negative,Died of Disease,145.0,ER+ HER2-,1,1
+MB-0325,Positive,Negative,Living,177.5,ER+ HER2-,1,1
+MB-0328,Positive,Negative,Died of Disease,125.6,ER+ HER2-,1,1
+MB-0336,Positive,Negative,Died of Disease,170.6,ER+ HER2-,1,1
+MB-0339,Positive,Negative,Died of Other Causes,26.7,ER+ HER2-,,
+MB-0340,Negative,Negative,Living,164.7,ER- HER2-,1,1
+MB-0342,Positive,Negative,Died of Disease,125.3,ER+ HER2-,1,1
+MB-0343,Positive,Negative,Died of Disease,91.1,ER+ HER2-,0,1
+MB-0345,Positive,Negative,Living,72.7,ER+ HER2-,,1
+MB-0347,Positive,Negative,Died of Disease,205.6,ER+ HER2-,1,1
+MB-0348,Positive,Negative,Died of Other Causes,122.7,ER+ HER2-,1,1
+MB-0349,Positive,Negative,Died of Other Causes,146.0,ER+ HER2-,1,1
+MB-0350,Negative,Negative,Died of Disease,46.1,ER- HER2-,0,0
+MB-0351,Positive,Negative,Died of Other Causes,195.3,ER+ HER2-,1,1
+MB-0352,Negative,Negative,Died of Disease,55.2,ER- HER2-,0,0
+MB-0353,Positive,Negative,Died of Other Causes,41.8,ER+ HER2-,,
+MB-0354,Negative,Negative,Died of Disease,11.6,ER- HER2-,0,0
+MB-0356,Positive,Negative,Living,213.5,ER+ HER2-,1,1
+MB-0358,Positive,Negative,Living,32.9,ER+ HER2-,,
+MB-0359,Positive,Negative,Living,21.6,ER+ HER2-,,
+MB-0360,Positive,Negative,Died of Disease,132.6,ER+ HER2-,1,1
+MB-0361,Negative,Positive,Died of Other Causes,15.1,HER2+,,
+MB-0362,Positive,Negative,Died of Disease,47.0,ER+ HER2-,0,0
+MB-0363,Positive,Negative,Died of Disease,89.9,ER+ HER2-,0,1
+MB-0366,Positive,Negative,Living,64.2,ER+ HER2-,,1
+MB-0367,Positive,Negative,Living,142.4,ER+ HER2-,1,1
+MB-0368,Positive,Negative,Died of Disease,61.9,ER+ HER2-,0,1
+MB-0369,Positive,Negative,Living,144.3,ER+ HER2-,1,1
+MB-0370,Positive,Negative,Died of Other Causes,93.5,ER+ HER2-,,1
+MB-0371,Positive,Positive,Living,131.1,HER2+,1,1
+MB-0372,Negative,Negative,Died of Disease,62.8,ER- HER2-,0,1
+MB-0373,Positive,Positive,Died of Disease,27.0,HER2+,0,0
+MB-0375,Positive,Negative,Living,143.2,ER+ HER2-,1,1
+MB-0377,Positive,Negative,Living,134.4,ER+ HER2-,1,1
+MB-0378,Negative,Positive,Died of Disease,97.3,HER2+,0,1
+MB-0379,Positive,Negative,Living,135.7,ER+ HER2-,1,1
+MB-0381,Positive,Positive,Living,130.2,HER2+,1,1
+MB-0382,Positive,Negative,Living,136.5,ER+ HER2-,1,1
+MB-0383,Positive,Negative,Died of Disease,85.7,ER+ HER2-,0,1
+MB-0384,Positive,Negative,Died of Disease,61.1,ER+ HER2-,0,1
+MB-0385,Positive,Negative,Died of Disease,36.4,ER+ HER2-,0,0
+MB-0386,Positive,Negative,Living,138.1,ER+ HER2-,1,1
+MB-0388,Positive,Positive,Living,97.6,HER2+,,1
+MB-0389,Positive,Positive,Living,97.0,HER2+,,1
+MB-0390,Negative,Positive,Died of Disease,72.2,HER2+,0,1
+MB-0391,Negative,Positive,Living,142.5,HER2+,1,1
+MB-0393,Positive,Negative,Died of Disease,20.8,ER+ HER2-,0,0
+MB-0394,Positive,Negative,Living,64.2,ER+ HER2-,,1
+MB-0395,Negative,Positive,Died of Disease,29.0,HER2+,0,0
+MB-0397,Positive,Negative,Living,57.2,ER+ HER2-,,
+MB-0398,Positive,Negative,Died of Disease,43.2,ER+ HER2-,0,0
+MB-0399,Negative,Negative,Died of Other Causes,137.1,ER- HER2-,1,1
+MB-0400,Negative,Negative,Died of Disease,22.5,ER- HER2-,0,0
+MB-0401,Negative,Negative,Died of Disease,26.3,ER- HER2-,0,0
+MB-0404,Positive,Negative,Living,63.5,ER+ HER2-,,1
+MB-0405,Positive,Negative,Died of Other Causes,59.1,ER+ HER2-,,
+MB-0406,Positive,Negative,Died of Disease,96.9,ER+ HER2-,0,1
+MB-0408,Positive,Negative,Living,101.8,ER+ HER2-,,1
+MB-0410,Positive,Negative,Living,63.0,ER+ HER2-,,1
+MB-0411,Positive,Negative,Living,139.2,ER+ HER2-,1,1
+MB-0412,Positive,Negative,Living,136.2,ER+ HER2-,1,1
+MB-0413,Positive,Negative,Living,140.1,ER+ HER2-,1,1
+MB-0414,Negative,Negative,Living,76.6,ER- HER2-,,1
+MB-0418,Positive,Negative,Living,102.1,ER+ HER2-,,1
+MB-0419,Positive,Negative,Died of Other Causes,104.3,ER+ HER2-,,1
+MB-0420,Negative,Negative,Living,76.7,ER- HER2-,,1
+MB-0421,Positive,Positive,Died of Other Causes,93.0,HER2+,,1
+MB-0422,Positive,Negative,Died of Other Causes,33.8,ER+ HER2-,,
+MB-0423,Positive,Negative,Living,138.9,ER+ HER2-,1,1
+MB-0425,Positive,Negative,Died of Other Causes,24.4,ER+ HER2-,,
+MB-0426,Positive,Negative,Living,131.1,ER+ HER2-,1,1
+MB-0428,Positive,Negative,Living,55.9,ER+ HER2-,,
+MB-0429,Positive,Negative,Died of Other Causes,74.5,ER+ HER2-,,1
+MB-0431,Positive,Negative,Living,85.1,ER+ HER2-,,1
+MB-0434,Positive,Positive,Died of Disease,45.5,HER2+,0,0
+MB-0436,Negative,Negative,Died of Other Causes,75.5,ER- HER2-,,1
+MB-0437,Positive,Negative,Living,90.6,ER+ HER2-,,1
+MB-0438,Negative,Positive,Living,135.2,HER2+,1,1
+MB-0439,Positive,Negative,Living,112.1,ER+ HER2-,,1
+MB-0440,Positive,Negative,Living,100.8,ER+ HER2-,,1
+MB-0442,Positive,Negative,Died of Disease,103.5,ER+ HER2-,0,1
+MB-0443,Positive,Negative,Living,45.0,ER+ HER2-,,
+MB-0444,Positive,Negative,Died of Disease,55.5,ER+ HER2-,0,0
+MB-0445,Positive,Negative,Living,132.5,ER+ HER2-,1,1
+MB-0446,Negative,Negative,Living,72.3,ER- HER2-,,1
+MB-0448,Positive,Negative,Died of Disease,29.2,ER+ HER2-,0,0
+MB-0449,Positive,Negative,Living,112.6,ER+ HER2-,,1
+MB-0451,Positive,Negative,Living,50.1,ER+ HER2-,,
+MB-0453,Negative,Negative,Died of Disease,43.1,ER- HER2-,0,0
+MB-0454,Positive,Negative,Died of Other Causes,46.8,ER+ HER2-,,
+MB-0455,Positive,Negative,Living,99.3,ER+ HER2-,,1
+MB-0458,Positive,Negative,Living,134.5,ER+ HER2-,1,1
+MB-0459,Positive,Negative,Died of Other Causes,35.6,ER+ HER2-,,
+MB-0460,Positive,Negative,Died of Disease,114.0,ER+ HER2-,0,1
+MB-0462,Negative,Positive,Living,132.8,HER2+,1,1
+MB-0463,Positive,Negative,Died of Disease,120.6,ER+ HER2-,1,1
+MB-0464,Negative,Negative,Died of Disease,39.3,ER- HER2-,0,0
+MB-0465,Positive,Positive,Died of Disease,28.6,HER2+,0,0
+MB-0467,Negative,Positive,Died of Disease,105.6,HER2+,0,1
+MB-0469,Positive,Negative,Living,131.3,ER+ HER2-,1,1
+MB-0470,Negative,Negative,Living,88.2,ER- HER2-,,1
+MB-0474,Positive,Negative,Died of Disease,111.1,ER+ HER2-,0,1
+MB-0475,Positive,Negative,Living,130.7,ER+ HER2-,1,1
+MB-0476,Positive,Negative,Living,130.4,ER+ HER2-,1,1
+MB-0479,Negative,Positive,Living,132.8,HER2+,1,1
+MB-0481,Negative,Negative,Died of Disease,36.4,ER- HER2-,0,0
+MB-0482,Negative,Positive,Died of Disease,24.9,HER2+,0,0
+MB-0483,Positive,Negative,Died of Disease,74.5,ER+ HER2-,0,1
+MB-0484,Positive,Positive,Living,82.6,HER2+,,1
+MB-0485,Positive,Negative,Died of Disease,36.8,ER+ HER2-,0,0
+MB-0486,Positive,Negative,Living,90.0,ER+ HER2-,,1
+MB-0487,Positive,Negative,Living,86.9,ER+ HER2-,,1
+MB-0488,Positive,Negative,Living,112.9,ER+ HER2-,,1
+MB-0490,Positive,Negative,Living,102.0,ER+ HER2-,,1
+MB-0491,Positive,Negative,Living,125.8,ER+ HER2-,1,1
+MB-0492,Positive,Negative,Died of Other Causes,81.1,ER+ HER2-,,1
+MB-0494,Negative,Negative,Died of Disease,36.6,ER- HER2-,0,0
+MB-0495,Negative,Negative,Died of Disease,71.8,ER- HER2-,0,1
+MB-0496,Positive,Negative,Living,130.9,ER+ HER2-,1,1
+MB-0500,Negative,Negative,Living,67.5,ER- HER2-,,1
+MB-0501,Positive,Negative,Living,71.5,ER+ HER2-,,1
+MB-0502,Negative,Negative,Living,82.1,ER- HER2-,,1
+MB-0503,Positive,Negative,Living,101.2,ER+ HER2-,,1
+MB-0504,Positive,Negative,Living,130.5,ER+ HER2-,1,1
+MB-0505,Positive,Negative,Living,60.7,ER+ HER2-,,1
+MB-0508,Positive,Negative,Living,114.3,ER+ HER2-,,1
+MB-0510,Positive,Negative,Living,128.4,ER+ HER2-,1,1
+MB-0511,Positive,Negative,Living,61.7,ER+ HER2-,,1
+MB-0512,Positive,Negative,Living,121.5,ER+ HER2-,1,1
+MB-0513,Positive,Negative,Living,117.0,ER+ HER2-,,1
+MB-0519,Positive,Negative,Living,111.0,ER+ HER2-,,1
+MB-0521,Positive,Negative,Living,212.2,ER+ HER2-,1,1
+MB-0525,Negative,Negative,Living,65.9,ER- HER2-,,1
+MB-0526,Positive,Negative,Died of Other Causes,139.6,ER+ HER2-,1,1
+MB-0527,Positive,Negative,Died of Other Causes,109.8,ER+ HER2-,,1
+MB-0528,Positive,Negative,Living,194.0,ER+ HER2-,1,1
+MB-0529,Positive,Negative,Died of Disease,48.5,ER+ HER2-,0,0
+MB-0532,Positive,Negative,Died of Disease,143.1,ER+ HER2-,1,1
+MB-0534,Positive,Negative,Living,124.1,ER+ HER2-,1,1
+MB-0535,Positive,Negative,Living,199.1,ER+ HER2-,1,1
+MB-0536,Positive,Negative,Died of Other Causes,147.4,ER+ HER2-,1,1
+MB-0537,Positive,Negative,Living,113.6,ER+ HER2-,,1
+MB-0538,Positive,Negative,Died of Disease,24.1,ER+ HER2-,0,0
+MB-0542,Positive,Negative,Died of Disease,48.6,ER+ HER2-,0,0
+MB-0543,Positive,Negative,Living,154.8,ER+ HER2-,1,1
+MB-0544,Positive,Negative,Died of Other Causes,79.3,ER+ HER2-,,1
+MB-0545,Positive,Negative,Died of Other Causes,41.2,ER+ HER2-,,
+MB-0549,Positive,Positive,Living,26.0,HER2+,,
+MB-0551,Positive,Negative,Died of Disease,52.0,ER+ HER2-,0,0
+MB-0559,Positive,Negative,Living,161.8,ER+ HER2-,1,1
+MB-0568,Positive,Negative,Living,181.5,ER+ HER2-,1,1
+MB-0569,Positive,Negative,Died of Disease,59.5,ER+ HER2-,0,0
+MB-0570,Positive,Negative,Living,272.2,ER+ HER2-,1,1
+MB-0571,Positive,Negative,Living,149.9,ER+ HER2-,1,1
+MB-0573,Positive,Negative,Died of Other Causes,163.2,ER+ HER2-,1,1
+MB-0574,Positive,Negative,Living,119.8,ER+ HER2-,,1
+MB-0575,Positive,Negative,Living,128.6,ER+ HER2-,1,1
+MB-0576,Positive,Negative,Died of Disease,31.0,ER+ HER2-,0,0
+MB-0578,Positive,Negative,Living,110.1,ER+ HER2-,,1
+MB-0579,Positive,Negative,Died of Other Causes,92.8,ER+ HER2-,,1
+MB-0580,Positive,Negative,Died of Disease,79.4,ER+ HER2-,0,1
+MB-0581,Negative,Negative,Died of Disease,7.9,ER- HER2-,0,0
+MB-0582,Negative,Negative,Died of Other Causes,15.5,ER- HER2-,,
+MB-0583,Positive,Negative,Living,62.6,ER+ HER2-,,1
+MB-0584,Positive,Negative,Living,118.2,ER+ HER2-,,1
+MB-0586,Positive,Negative,Died of Other Causes,77.2,ER+ HER2-,,1
+MB-0587,Positive,Negative,Living,91.3,ER+ HER2-,,1
+MB-0588,Negative,Negative,Living,119.7,ER- HER2-,,1
+MB-0589,Positive,Positive,Living,125.8,HER2+,1,1
+MB-0590,Positive,Negative,Died of Other Causes,72.5,ER+ HER2-,,1
+MB-0591,Positive,Negative,Died of Disease,119.5,ER+ HER2-,0,1
+MB-0593,Negative,Positive,Died of Disease,34.7,HER2+,0,0
+MB-0594,Positive,Negative,Living,44.2,ER+ HER2-,,
+MB-0596,Positive,Negative,Died of Other Causes,107.1,ER+ HER2-,,1
+MB-0597,Positive,Negative,Died of Other Causes,113.2,ER+ HER2-,,1
+MB-0598,Positive,Negative,Died of Disease,89.4,ER+ HER2-,0,1
+MB-0599,Positive,Negative,Living,123.3,ER+ HER2-,1,1
+MB-0600,Positive,Negative,Living,111.0,ER+ HER2-,,1
+MB-0601,Positive,Negative,Died of Disease,29.7,ER+ HER2-,0,0
+MB-0603,Positive,Negative,Living,122.0,ER+ HER2-,1,1
+MB-0605,Positive,Negative,Living,114.6,ER+ HER2-,,1
+MB-0606,Positive,Negative,Died of Disease,27.5,ER+ HER2-,0,0
+MB-0607,Positive,Negative,Living,87.8,ER+ HER2-,,1
+MB-0608,Negative,Negative,Died of Other Causes,64.0,ER- HER2-,,1
+MB-0609,Positive,Negative,Died of Disease,98.7,ER+ HER2-,0,1
+MB-0610,Positive,Negative,Living,76.7,ER+ HER2-,,1
+MB-0613,Negative,Negative,Living,48.8,ER- HER2-,,
+MB-0614,Positive,Negative,Living,119.3,ER+ HER2-,,1
+MB-0616,Positive,Negative,Died of Other Causes,29.0,ER+ HER2-,,
+MB-0620,Positive,Negative,Living,112.8,ER+ HER2-,,1
+MB-0621,Positive,Negative,Living,33.6,ER+ HER2-,,
+MB-0623,Positive,Negative,Living,111.1,ER+ HER2-,,1
+MB-0624,Positive,Negative,Living,64.0,ER+ HER2-,,1
+MB-0626,Positive,Negative,Died of Disease,35.5,ER+ HER2-,0,0
+MB-0627,Negative,Negative,Living,0.8,ER- HER2-,,
+MB-0628,Positive,Negative,Living,106.0,ER+ HER2-,,1
+MB-0631,Positive,Negative,Died of Disease,47.4,ER+ HER2-,0,0
+MB-0635,Negative,Negative,Living,88.0,ER- HER2-,,1
+MB-0636,Positive,Negative,Died of Disease,32.6,ER+ HER2-,0,0
+MB-0637,Positive,Negative,Living,80.7,ER+ HER2-,,1
+MB-0638,Positive,Negative,Died of Other Causes,103.8,ER+ HER2-,,1
+MB-0641,Positive,Negative,Living,102.6,ER+ HER2-,,1
+MB-0642,Positive,Negative,Died of Other Causes,84.2,ER+ HER2-,,1
+MB-0643,Negative,Positive,Died of Other Causes,19.7,HER2+,,
+MB-0644,Positive,Negative,Living,93.3,ER+ HER2-,,1
+MB-0646,Positive,Negative,Died of Disease,15.2,ER+ HER2-,0,0
+MB-0650,Positive,Negative,Living,25.5,ER+ HER2-,,
+MB-0652,Positive,Positive,Died of Disease,96.6,HER2+,0,1
+MB-0653,Negative,Negative,Died of Disease,24.8,ER- HER2-,0,0
+MB-0657,Positive,Negative,Living,30.4,ER+ HER2-,,
+MB-0659,Negative,Negative,Died of Disease,23.3,ER- HER2-,0,0
+MB-0660,Negative,Negative,Died of Disease,18.9,ER- HER2-,0,0
+MB-0661,Positive,Negative,Died of Disease,20.0,ER+ HER2-,0,0
+MB-0662,Positive,Positive,Died of Disease,69.8,HER2+,0,1
+MB-0663,Negative,Positive,Living,55.4,HER2+,,
+MB-0664,Negative,Negative,Died of Disease,11.1,ER- HER2-,0,0
+MB-0666,Positive,Negative,Died of Disease,24.3,ER+ HER2-,0,0
+MB-0869,Negative,Negative,Died of Other Causes,112.4,ER- HER2-,,1
+MB-0872,Positive,Negative,Died of Other Causes,152.1,ER+ HER2-,1,1
+MB-0877,Positive,Negative,Died of Disease,14.4,ER+ HER2-,0,0
+MB-0880,Positive,Negative,Living,1.2,ER+ HER2-,,
+MB-0882,Positive,Negative,Died of Disease,42.4,ER+ HER2-,0,0
+MB-0884,Positive,Negative,Died of Disease,93.7,ER+ HER2-,0,1
+MB-0891,Positive,Negative,Living,149.4,ER+ HER2-,1,1
+MB-0893,Negative,Negative,Living,175.6,ER- HER2-,1,1
+MB-0897,Positive,Negative,Died of Other Causes,31.0,ER+ HER2-,,
+MB-0899,Positive,Negative,Living,175.8,ER+ HER2-,1,1
+MB-0901,Negative,Negative,Living,136.2,ER- HER2-,1,1
+MB-0904,Positive,Negative,Died of Other Causes,144.7,ER+ HER2-,1,1
+MB-0906,Negative,Negative,Died of Other Causes,63.9,ER- HER2-,,1
+MB-2513,Negative,Positive,Died of Disease,59.7,HER2+,0,0
+MB-2536,Positive,Negative,Died of Other Causes,47.9,ER+ HER2-,,
+MB-2556,Negative,Negative,Died of Other Causes,220.9,ER- HER2-,1,1
+MB-2564,Positive,Negative,Living,285.4,ER+ HER2-,1,1
+MB-2610,Positive,Negative,Living,280.7,ER+ HER2-,1,1
+MB-2614,Positive,Negative,Died of Disease,64.9,ER+ HER2-,0,1
+MB-2616,Positive,Negative,Died of Disease,219.2,ER+ HER2-,1,1
+MB-2617,Positive,Negative,Died of Disease,89.1,ER+ HER2-,0,1
+MB-2626,Positive,Positive,Living,193.7,HER2+,1,1
+MB-2629,Positive,Negative,Living,279.1,ER+ HER2-,1,1
+MB-2645,Positive,Negative,Died of Disease,44.8,ER+ HER2-,0,0
+MB-2669,Positive,Negative,Died of Disease,73.7,ER+ HER2-,0,1
+MB-2686,Positive,Negative,Living,177.3,ER+ HER2-,1,1
+MB-2708,Positive,Negative,Died of Disease,133.2,ER+ HER2-,1,1
+MB-2718,Negative,Negative,Living,278.3,ER- HER2-,1,1
+MB-2721,Positive,Negative,Living,251.6,ER+ HER2-,1,1
+MB-2728,Positive,Negative,Died of Disease,51.4,ER+ HER2-,0,0
+MB-2730,Positive,Negative,Living,133.7,ER+ HER2-,1,1
+MB-2742,Negative,Positive,Died of Disease,24.9,HER2+,0,0
+MB-2750,Positive,Negative,Died of Other Causes,145.4,ER+ HER2-,1,1
+MB-2752,Positive,Negative,Died of Disease,81.9,ER+ HER2-,0,1
+MB-2758,Negative,Positive,Died of Disease,35.0,HER2+,0,0
+MB-2765,Positive,Negative,Died of Other Causes,227.9,ER+ HER2-,1,1
+MB-2770,Positive,Negative,Living,274.4,ER+ HER2-,1,1
+MB-2771,Negative,Negative,Died of Disease,44.8,ER- HER2-,0,0
+MB-2772,Positive,Negative,Died of Other Causes,150.7,ER+ HER2-,1,1
+MB-2774,Positive,Negative,Died of Other Causes,131.7,ER+ HER2-,1,1
+MB-2781,Positive,Negative,Died of Other Causes,40.4,ER+ HER2-,,
+MB-2786,Positive,Positive,Died of Disease,68.3,HER2+,0,1
+MB-2791,Positive,Negative,Living,271.9,ER+ HER2-,1,1
+MB-2792,Positive,Negative,Died of Disease,110.8,ER+ HER2-,0,1
+MB-2796,Positive,Negative,Died of Disease,87.7,ER+ HER2-,0,1
+MB-2801,Positive,Negative,Living,271.3,ER+ HER2-,1,1
+MB-2820,Positive,Negative,Living,254.6,ER+ HER2-,1,1
+MB-2834,Negative,Negative,Died of Other Causes,153.8,ER- HER2-,1,1
+MB-2838,Positive,Negative,Living,270.3,ER+ HER2-,1,1
+MB-2843,Positive,Negative,Died of Other Causes,231.5,ER+ HER2-,1,1
+MB-2844,Positive,Negative,Living,146.7,ER+ HER2-,1,1
+MB-2846,Positive,Negative,Died of Disease,149.7,ER+ HER2-,1,1
+MB-2847,Negative,Positive,Died of Disease,39.5,HER2+,0,0
+MB-2848,Positive,Negative,Died of Other Causes,227.7,ER+ HER2-,1,1
+MB-2849,Negative,Negative,Died of Disease,43.2,ER- HER2-,0,0
+MB-2851,Positive,Negative,Died of Disease,159.0,ER+ HER2-,1,1
+MB-2854,Positive,Negative,Living,270.4,ER+ HER2-,1,1
+MB-2857,Negative,Negative,Living,250.7,ER- HER2-,1,1
+MB-2858,Positive,Negative,Died of Other Causes,141.6,ER+ HER2-,1,1
+MB-2863,Positive,Negative,Living,258.3,ER+ HER2-,1,1
+MB-2867,Positive,Negative,Living,269.3,ER+ HER2-,1,1
+MB-2896,Positive,Negative,Died of Other Causes,237.4,ER+ HER2-,1,1
+MB-2900,Positive,Negative,Died of Other Causes,20.7,ER+ HER2-,,
+MB-2904,Negative,Negative,Died of Disease,125.6,ER- HER2-,1,1
+MB-2922,Negative,Negative,Died of Disease,14.4,ER- HER2-,0,0
+MB-2923,Negative,Positive,Died of Disease,14.1,HER2+,0,0
+MB-2927,Positive,Negative,Died of Disease,263.7,ER+ HER2-,1,1
+MB-2929,Negative,Negative,Died of Other Causes,262.9,ER- HER2-,1,1
+MB-2931,Positive,Negative,Died of Other Causes,228.1,ER+ HER2-,1,1
+MB-2933,Positive,Negative,Died of Other Causes,161.9,ER+ HER2-,1,1
+MB-2947,Positive,Negative,Living,112.0,ER+ HER2-,,1
+MB-2951,Positive,Negative,Living,263.4,ER+ HER2-,1,1
+MB-2954,Positive,Negative,Died of Disease,5.5,ER+ HER2-,0,0
+MB-2957,Negative,Negative,Living,262.1,ER- HER2-,1,1
+MB-2966,Positive,Negative,Living,265.0,ER+ HER2-,1,1
+MB-2969,Positive,Negative,Died of Other Causes,172.9,ER+ HER2-,1,1
+MB-2971,Positive,Negative,Living,264.2,ER+ HER2-,1,1
+MB-2984,Positive,Positive,Living,261.2,HER2+,1,1
+MB-2993,Negative,Negative,Living,187.0,ER- HER2-,1,1
+MB-2994,Positive,Positive,Living,254.5,HER2+,1,1
+MB-3002,Positive,Negative,Died of Other Causes,140.6,ER+ HER2-,1,1
+MB-3006,Positive,Negative,Died of Disease,15.7,ER+ HER2-,0,0
+MB-3013,Positive,Negative,Living,238.4,ER+ HER2-,1,1
+MB-3025,Negative,Positive,Living,256.0,HER2+,1,1
+MB-3026,Positive,Negative,Living,261.2,ER+ HER2-,1,1
+MB-3035,Positive,Negative,Living,260.7,ER+ HER2-,1,1
+MB-3062,Negative,Negative,Living,146.4,ER- HER2-,1,1
+MB-3079,Positive,Negative,Living,149.6,ER+ HER2-,1,1
+MB-3088,Positive,Negative,Living,256.5,ER+ HER2-,1,1
+MB-3102,Positive,Negative,Living,258.3,ER+ HER2-,1,1
+MB-3121,Positive,Negative,Died of Other Causes,131.3,ER+ HER2-,1,1
+MB-3165,Positive,Negative,Living,221.2,ER+ HER2-,1,1
+MB-3167,Positive,Negative,Living,136.9,ER+ HER2-,1,1
+MB-3181,Positive,Negative,Died of Disease,178.2,ER+ HER2-,1,1
+MB-3218,Negative,Negative,Living,248.8,ER- HER2-,1,1
+MB-3222,Positive,Negative,Died of Other Causes,23.9,ER+ HER2-,,
+MB-3253,Positive,Negative,Died of Disease,55.8,ER+ HER2-,0,0
+MB-3272,Positive,Positive,Died of Disease,22.7,HER2+,0,0
+MB-3275,Positive,Negative,Died of Disease,41.5,ER+ HER2-,0,0
+MB-3292,Negative,Negative,Living,217.8,ER- HER2-,1,1
+MB-3300,Positive,Negative,Living,247.0,ER+ HER2-,1,1
+MB-3329,Negative,Positive,Died of Disease,38.0,HER2+,0,0
+MB-3350,Positive,Negative,Died of Other Causes,227.8,ER+ HER2-,1,1
+MB-3355,Negative,Positive,Living,109.0,HER2+,,1
+MB-3357,Positive,Negative,Died of Disease,38.0,ER+ HER2-,0,0
+MB-3360,Positive,Positive,Died of Disease,26.8,HER2+,0,0
+MB-3361,Positive,Positive,Died of Disease,68.2,HER2+,0,1
+MB-3363,Positive,Negative,Died of Disease,10.9,ER+ HER2-,0,0
+MB-3367,Positive,Negative,Living,179.4,ER+ HER2-,1,1
+MB-3381,Positive,Negative,Living,236.6,ER+ HER2-,1,1
+MB-3382,Positive,Positive,Living,136.2,HER2+,1,1
+MB-3386,Negative,Positive,Died of Disease,55.6,HER2+,0,0
+MB-3388,Positive,Negative,Died of Other Causes,228.6,ER+ HER2-,1,1
+MB-3389,Positive,Negative,Living,240.7,ER+ HER2-,1,1
+MB-3395,Negative,Negative,Living,243.8,ER- HER2-,1,1
+MB-3403,Positive,Negative,Living,138.3,ER+ HER2-,1,1
+MB-3412,Positive,Negative,Living,228.8,ER+ HER2-,1,1
+MB-3430,Positive,Negative,Died of Other Causes,219.8,ER+ HER2-,1,1
+MB-3435,Negative,Positive,Died of Disease,25.4,HER2+,0,0
+MB-3436,Positive,Negative,Died of Disease,50.8,ER+ HER2-,0,0
+MB-3439,Positive,Negative,Living,188.7,ER+ HER2-,1,1
+MB-3450,Positive,Negative,Living,240.5,ER+ HER2-,1,1
+MB-3453,Negative,Negative,Died of Disease,32.8,ER- HER2-,0,0
+MB-3459,Positive,Negative,Living,241.4,ER+ HER2-,1,1
+MB-3462,Positive,Negative,Living,234.2,ER+ HER2-,1,1
+MB-3466,Positive,Negative,Died of Other Causes,234.1,ER+ HER2-,1,1
+MB-3467,Negative,Positive,Died of Disease,38.8,HER2+,0,0
+MB-3470,Negative,Positive,Died of Disease,62.5,HER2+,0,1
+MB-3479,Positive,Negative,Living,231.7,ER+ HER2-,1,1
+MB-3487,Positive,Negative,Living,237.1,ER+ HER2-,1,1
+MB-3488,Positive,Positive,Died of Disease,27.5,HER2+,0,0
+MB-3492,Positive,Negative,Died of Disease,118.1,ER+ HER2-,0,1
+MB-3502,Negative,Negative,Living,229.3,ER- HER2-,1,1
+MB-3510,Positive,Negative,Died of Other Causes,59.6,ER+ HER2-,,
+MB-3525,Positive,Negative,Living,236.7,ER+ HER2-,1,1
+MB-3526,Positive,Negative,Died of Disease,86.1,ER+ HER2-,0,1
+MB-3528,Negative,Positive,Living,113.7,HER2+,,1
+MB-3536,Positive,Negative,Died of Disease,86.2,ER+ HER2-,0,1
+MB-3545,Positive,Negative,Died of Disease,232.7,ER+ HER2-,1,1
+MB-3567,Negative,Negative,Living,236.0,ER- HER2-,1,1
+MB-3576,Positive,Negative,Died of Disease,24.9,ER+ HER2-,0,0
+MB-3600,Positive,Negative,Living,214.7,ER+ HER2-,1,1
+MB-3606,Negative,Positive,Living,110.6,HER2+,,1
+MB-3614,Positive,Negative,Living,235.4,ER+ HER2-,1,1
+MB-3702,Negative,Negative,Living,230.5,ER- HER2-,1,1
+MB-3707,Positive,Negative,Died of Disease,228.8,ER+ HER2-,1,1
+MB-3711,Positive,Negative,Living,222.1,ER+ HER2-,1,1
+MB-3752,Negative,Negative,Died of Disease,75.3,ER- HER2-,0,1
+MB-3754,Positive,Negative,Died of Disease,92.7,ER+ HER2-,0,1
+MB-3781,Positive,Negative,Living,224.6,ER+ HER2-,1,1
+MB-3797,Positive,Negative,Living,228.3,ER+ HER2-,1,1
+MB-3823,Positive,Negative,Living,222.5,ER+ HER2-,1,1
+MB-3824,Positive,Negative,Died of Disease,126.5,ER+ HER2-,1,1
+MB-3838,Positive,Negative,Died of Disease,134.5,ER+ HER2-,1,1
+MB-3854,Positive,Negative,Living,99.2,ER+ HER2-,,1
+MB-3978,Negative,Positive,Died of Disease,100.9,HER2+,0,1

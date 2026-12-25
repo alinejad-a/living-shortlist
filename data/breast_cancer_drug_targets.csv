@@ -1,0 +1,601 @@
+gene,highest_stage,example_drug,drug_type,biologic,n_drugs
+ABCB1,PHASE_3,Valspodar,Protein,1,3
+ABCC9,EARLY_PHASE_1,Minoxidil,Small molecule,0,1
+ABL1,APPROVAL,Bosutinib,Small molecule,0,11
+ACVR1,PHASE_1_2,Pacritinib,Small molecule,0,1
+ADORA1,PHASE_2,Caffeine,Small molecule,0,1
+ADORA2A,PHASE_2,Pentoxifylline,Small molecule,0,2
+ADORA2B,PHASE_2,Pentoxifylline,Small molecule,0,2
+ADORA3,PHASE_2,Caffeine,Small molecule,0,1
+ADRA1A,PHASE_2,Carvedilol,Small molecule,0,1
+ADRA1B,PHASE_2,Carvedilol,Small molecule,0,1
+ADRA1D,PHASE_2,Carvedilol,Small molecule,0,1
+ADRA2A,PHASE_2_3,Dexmedetomidine,Small molecule,0,1
+ADRA2B,PHASE_2_3,Dexmedetomidine,Small molecule,0,1
+ADRA2C,PHASE_2_3,Dexmedetomidine,Small molecule,0,1
+ADRB1,PHASE_2,Propranolol,Small molecule,0,3
+ADRB2,PHASE_2,Propranolol,Small molecule,0,3
+ADRB3,PHASE_2,Carvedilol,Small molecule,0,1
+ADRM1,PHASE_2,Carfilzomib,Protein,1,3
+AKR1B1,PHASE_2,Epalrestat,Small molecule,0,1
+AKT1,APPROVAL,Capivasertib,Small molecule,0,9
+AKT2,APPROVAL,Capivasertib,Small molecule,0,8
+AKT3,APPROVAL,Capivasertib,Small molecule,0,9
+ALCAM,PHASE_2,Praluzatamab Ravtansine,Antibody drug conjugate,1,1
+ALDH2,PHASE_2,Disulfiram,Small molecule,0,1
+ALDH5A1,PHASE_2,Valproic Acid,Small molecule,0,1
+ALK,PHASE_2,Entrectinib,Small molecule,0,4
+ANGPT1,PHASE_3,Trebananib,Unknown,0,1
+ANGPT2,PHASE_3,Trebananib,Unknown,0,1
+ANO1,PHASE_2,Crofelemer,Small molecule,0,1
+APH1A,PHASE_2,Rg-4733,Small molecule,0,2
+APH1B,PHASE_2,Rg-4733,Small molecule,0,2
+AR,APPROVAL,Methyltestosterone,Small molecule,0,14
+ATP1A1,PHASE_2,Digoxin,Small molecule,0,1
+ATP1A2,PHASE_2,Digoxin,Small molecule,0,1
+ATP1A3,PHASE_2,Digoxin,Small molecule,0,1
+ATP1A4,PHASE_2,Digoxin,Small molecule,0,1
+ATP1B1,PHASE_2,Digoxin,Small molecule,0,1
+ATP1B2,PHASE_2,Digoxin,Small molecule,0,1
+ATP1B3,PHASE_2,Digoxin,Small molecule,0,1
+ATP4A,PHASE_3,Lansoprazole,Small molecule,0,2
+ATP4B,PHASE_3,Lansoprazole,Small molecule,0,2
+ATR,PHASE_2,Ceralasertib,Small molecule,0,3
+AURKA,PHASE_2,Alisertib,Small molecule,0,1
+AVPR1A,PHASE_2,Desmopressin,Protein,1,1
+AVPR1B,PHASE_2,Desmopressin,Protein,1,1
+AVPR2,PHASE_2,Desmopressin,Protein,1,1
+AXL,PHASE_2,Bemcentinib,Small molecule,0,1
+BCL2,PHASE_2,Venetoclax,Small molecule,0,3
+BCL2L1,PHASE_1,Navitoclax,Small molecule,0,1
+BCL2L2,PHASE_1,Navitoclax,Small molecule,0,1
+BCL2L2-PABPN1,PHASE_1,Navitoclax,Small molecule,0,1
+BCR,APPROVAL,Bosutinib,Small molecule,0,8
+BLK,PHASE_2,Dasatinib Anhydrous,Small molecule,0,1
+BRAF,PHASE_3,Sorafenib,Small molecule,0,4
+BRD2,PHASE_1,Molibresib,Small molecule,0,2
+BRD3,PHASE_1,Molibresib,Small molecule,0,2
+BRD4,PHASE_1,Molibresib,Small molecule,0,2
+BRDT,PHASE_1,Molibresib,Small molecule,0,2
+BTK,PHASE_1_2,Ibrutinib,Small molecule,0,1
+CACNA1A,PHASE_3,Gabapentin,Small molecule,0,2
+CACNA1B,PHASE_3,Gabapentin,Small molecule,0,2
+CACNA1C,PHASE_3,Gabapentin,Small molecule,0,2
+CACNA1D,PHASE_3,Gabapentin,Small molecule,0,2
+CACNA1E,PHASE_3,Gabapentin,Small molecule,0,2
+CACNA1F,PHASE_3,Gabapentin,Small molecule,0,2
+CACNA1G,PHASE_3,Gabapentin,Small molecule,0,2
+CACNA1H,PHASE_3,Gabapentin,Small molecule,0,2
+CACNA1I,PHASE_3,Gabapentin,Small molecule,0,2
+CACNA1S,PHASE_3,Gabapentin,Small molecule,0,2
+CACNA2D1,PHASE_3,Gabapentin,Small molecule,0,2
+CACNA2D2,PHASE_3,Gabapentin,Small molecule,0,2
+CACNA2D3,PHASE_3,Gabapentin,Small molecule,0,2
+CACNA2D4,PHASE_3,Gabapentin,Small molecule,0,2
+CACNB1,PHASE_3,Gabapentin,Small molecule,0,2
+CACNB2,PHASE_3,Gabapentin,Small molecule,0,2
+CACNB3,PHASE_3,Gabapentin,Small molecule,0,2
+CACNB4,PHASE_3,Gabapentin,Small molecule,0,2
+CACNG1,PHASE_3,Gabapentin,Small molecule,0,2
+CACNG2,PHASE_3,Gabapentin,Small molecule,0,2
+CACNG3,PHASE_3,Gabapentin,Small molecule,0,2
+CACNG4,PHASE_3,Gabapentin,Small molecule,0,2
+CACNG5,PHASE_3,Gabapentin,Small molecule,0,2
+CACNG6,PHASE_3,Gabapentin,Small molecule,0,2
+CACNG7,PHASE_3,Gabapentin,Small molecule,0,2
+CACNG8,PHASE_3,Gabapentin,Small molecule,0,2
+CCDC6,PHASE_2,Selpercatinib,Small molecule,0,2
+CCND1,APPROVAL,Palbociclib,Small molecule,0,1
+CD27,PHASE_1,Varlilumab,Antibody,1,1
+CD274,APPROVAL,Atezolizumab,Antibody,1,8
+CD38,PHASE_1,Daratumumab,Antibody,1,1
+CD3E,PHASE_2,Ertumaxomab,Antibody,1,1
+CD40,PHASE_1,Selicrelumab,Antibody,1,2
+CD44,PHASE_1,Bivatuzumab,Antibody,1,1
+CD47,PHASE_2,Evorpacept,Protein,1,2
+CD52,PHASE_2,Alemtuzumab,Antibody,1,1
+CDA,PHASE_1,Cedazuridine,Small molecule,0,1
+CDK1,PHASE_2,Dinaciclib,Small molecule,0,3
+CDK2,PHASE_2,Dinaciclib,Small molecule,0,4
+CDK4,APPROVAL,Ribociclib Succinate,Small molecule,0,7
+CDK5,PHASE_2,Dinaciclib,Small molecule,0,2
+CDK6,APPROVAL,Ribociclib Succinate,Small molecule,0,7
+CDK7,PHASE_1_2,Alvocidib,Small molecule,0,2
+CDK9,PHASE_2,Dinaciclib,Small molecule,0,3
+CEACAM5,APPROVAL,Arcitumomab,Antibody,1,2
+CFTR,PHASE_2,Crofelemer,Small molecule,0,1
+CHEK1,PHASE_2,Prexasertib,Small molecule,0,2
+CHEK2,PHASE_2,Prexasertib,Small molecule,0,1
+CHRM1,PHASE_1,Glycopyrronium Bromide,Small molecule,0,1
+CHRM2,PHASE_3,Oxybutynin,Small molecule,0,1
+CHRM3,PHASE_3,Oxybutynin,Small molecule,0,2
+CHRNA4,EARLY_PHASE_1,Varenicline,Small molecule,0,1
+CHRNB2,EARLY_PHASE_1,Varenicline,Small molecule,0,1
+CLU,PHASE_3,Custirsen,Oligonucleotide,0,2
+CNR1,PHASE_3,Cannabidiol,Small molecule,0,2
+COXFA4,PHASE_3,Metformin,Small molecule,0,3
+COXFA4L2,PHASE_3,Metformin,Small molecule,0,3
+CRBN,PHASE_2,Thalidomide,Small molecule,0,2
+CSF1,PHASE_1,Mcs-110,Unknown,0,1
+CSF1R,PHASE_3,Axatilimab,Antibody,1,9
+CSF2RA,PHASE_3,Sargramostim,Protein,1,1
+CSF2RB,PHASE_3,Sargramostim,Protein,1,1
+CSF3R,PHASE_3,Regramostim,Protein,1,7
+CTLA4,PHASE_2,Tremelimumab,Antibody,1,4
+CTSK,PHASE_2,Odanacatib,Small molecule,0,1
+CUL4A,PHASE_2,Thalidomide,Small molecule,0,2
+CXCR1,PHASE_2,Reparixin,Small molecule,0,1
+CXCR2,PHASE_2,Reparixin,Small molecule,0,1
+CXCR4,PHASE_3,Balixafortide,Protein,1,2
+CYP11A1,PHASE_3,Aminoglutethimide,Small molecule,0,1
+CYP17A1,PHASE_2,Seviteronel,Small molecule,0,3
+CYP19A1,APPROVAL,Testolactone,Small molecule,0,6
+CYP3A4,PHASE_1,Ritonavir,Small molecule,0,1
+CYP3A43,PHASE_1,Ritonavir,Small molecule,0,1
+CYP3A5,PHASE_1,Ritonavir,Small molecule,0,1
+CYP3A7,PHASE_1,Ritonavir,Small molecule,0,1
+DDB1,PHASE_2,Thalidomide,Small molecule,0,2
+DDR2,PHASE_2,Regorafenib,Small molecule,0,1
+DHFR,APPROVAL,Pralatrexate,Small molecule,0,5
+DHODH,PHASE_1,Leflunomide,Small molecule,0,2
+DNMT1,PHASE_2,Decitabine,Small molecule,0,2
+DNMT3A,PHASE_2,Decitabine,Small molecule,0,2
+DPYD,PHASE_2,Gimeracil,Small molecule,0,2
+DRD2,EARLY_PHASE_1,Cabergoline,Small molecule,0,1
+EDNRA,PHASE_2,Zibotentan,Small molecule,0,1
+EEF2,PHASE_1_2,Denileukin Diftitox,Protein,1,2
+EFNB2,PHASE_1,Sephb4-Hsa,Unknown,0,1
+EGFR,APPROVAL,Panitumumab,Antibody,1,25
+EML4,PHASE_2,Crizotinib,Small molecule,0,2
+ENG,PHASE_1_2,Carotuximab,Antibody,1,1
+EPAS1,PHASE_2,Belzutifan,Small molecule,0,1
+EPHA1,PHASE_2,Vandetanib,Small molecule,0,1
+EPHA10,PHASE_2,Vandetanib,Small molecule,0,1
+EPHA2,PHASE_2,Vandetanib,Small molecule,0,3
+EPHA3,PHASE_2,Vandetanib,Small molecule,0,1
+EPHA4,PHASE_2,Vandetanib,Small molecule,0,1
+EPHA5,PHASE_2,Vandetanib,Small molecule,0,1
+EPHA6,PHASE_2,Vandetanib,Small molecule,0,1
+EPHA7,PHASE_2,Vandetanib,Small molecule,0,1
+EPHA8,PHASE_2,Vandetanib,Small molecule,0,1
+EPHB1,PHASE_2,Vandetanib,Small molecule,0,1
+EPHB2,PHASE_2,Vandetanib,Small molecule,0,1
+EPHB3,PHASE_2,Vandetanib,Small molecule,0,1
+EPHB4,PHASE_2,Vandetanib,Small molecule,0,2
+EPOR,PHASE_3,Epoetin Alfa,Protein,1,2
+ERBB2,APPROVAL,Trastuzumab Emtansine,Antibody drug conjugate,1,35
+ERBB3,PHASE_3,Patritumab Deruxtecan,Antibody drug conjugate,1,10
+ERBB4,APPROVAL,Neratinib Maleate,Small molecule,0,8
+ESR1,APPROVAL,Toremifene Citrate,Small molecule,0,28
+ESR2,APPROVAL,Toremifene Citrate,Small molecule,0,18
+ESRRG,PHASE_2,Afimoxifene,Small molecule,0,1
+FDPS,APPROVAL,Pamidronate Disodium,Small molecule,0,7
+FGA,PHASE_3,"Fibrinogen, Human",Unknown,0,1
+FGB,PHASE_3,"Fibrinogen, Human",Unknown,0,1
+FGF1,PHASE_1_2,Suramin Hexasodium,Small molecule,0,1
+FGFR1,PHASE_3,Brivanib,Small molecule,0,15
+FGFR2,PHASE_3,Aprutumab Ixadotin,Antibody drug conjugate,1,13
+FGFR3,PHASE_3,Brivanib,Small molecule,0,13
+FGFR4,PHASE_3,Brivanib,Small molecule,0,7
+FGG,PHASE_3,"Fibrinogen, Human",Unknown,0,1
+FGR,PHASE_2,Dasatinib Anhydrous,Small molecule,0,1
+FKBP1A,APPROVAL,Everolimus,Small molecule,0,3
+FLT1,PHASE_3,Icrucumab,Antibody,1,27
+FLT3,PHASE_3,Sunitinib Malate,Small molecule,0,13
+FLT4,PHASE_3,Sunitinib Malate,Small molecule,0,27
+FNTA,PHASE_2,Tipifarnib,Small molecule,0,2
+FNTB,PHASE_2,Tipifarnib,Small molecule,0,2
+FOLH1,PHASE_1,Lutetium Lu-177 Vipivotide Tetraxetan,Protein,1,1
+FOLR1,PHASE_1,Mirvetuximab Soravtansine,Antibody drug conjugate,1,1
+FRK,PHASE_2,Regorafenib,Small molecule,0,2
+FSHR,PHASE_2,Follitropin Alfa,Protein,1,1
+FXYD2,PHASE_2,Digoxin,Small molecule,0,1
+FYN,PHASE_2,Dasatinib Anhydrous,Small molecule,0,1
+FZD1,PHASE_1,Vantictumab,Antibody,1,1
+FZD2,PHASE_1,Vantictumab,Antibody,1,1
+FZD5,PHASE_1,Vantictumab,Antibody,1,1
+FZD7,PHASE_1,Vantictumab,Antibody,1,1
+FZD8,PHASE_1,Vantictumab,Antibody,1,1
+GABRA1,PHASE_3,Propofol,Small molecule,0,2
+GABRA2,PHASE_3,Propofol,Small molecule,0,2
+GABRA3,PHASE_3,Propofol,Small molecule,0,2
+GABRA4,PHASE_3,Propofol,Small molecule,0,2
+GABRA5,PHASE_3,Propofol,Small molecule,0,2
+GABRA6,PHASE_3,Propofol,Small molecule,0,2
+GABRB1,PHASE_3,Propofol,Small molecule,0,2
+GABRB2,PHASE_3,Propofol,Small molecule,0,2
+GABRB3,PHASE_3,Propofol,Small molecule,0,2
+GABRD,PHASE_3,Propofol,Small molecule,0,2
+GABRE,PHASE_3,Propofol,Small molecule,0,2
+GABRG1,PHASE_3,Propofol,Small molecule,0,2
+GABRG2,PHASE_3,Propofol,Small molecule,0,2
+GABRG3,PHASE_3,Propofol,Small molecule,0,2
+GABRP,PHASE_3,Propofol,Small molecule,0,2
+GABRQ,PHASE_3,Propofol,Small molecule,0,2
+GART,PHASE_2,Pemetrexed Disodium,Small molecule,0,2
+GCGR,PHASE_1,Volagidemab,Antibody,1,1
+GIPR,PHASE_2,Tirzepatide,Protein,1,1
+GLP1R,PHASE_2,Tirzepatide,Protein,1,1
+GLRA1,PHASE_2,Sevoflurane,Small molecule,0,1
+GLRB,PHASE_2,Sevoflurane,Small molecule,0,1
+GLS,PHASE_2,Telaglenastat,Small molecule,0,1
+GNRHR,APPROVAL,Leuprolide Acetate,Protein,1,10
+GPD2,PHASE_3,Metformin,Small molecule,0,2
+GPNMB,PHASE_2,Glembatumumab Vedotin,Antibody drug conjugate,1,1
+GRIN1,PHASE_2,Ketamine,Small molecule,0,1
+GRIN2A,PHASE_2,Ketamine,Small molecule,0,1
+GRIN2B,PHASE_2,Ketamine,Small molecule,0,1
+GRIN2C,PHASE_2,Ketamine,Small molecule,0,1
+GRIN2D,PHASE_2,Ketamine,Small molecule,0,1
+GRIN3A,PHASE_2,Ketamine,Small molecule,0,1
+GRIN3B,PHASE_2,Ketamine,Small molecule,0,1
+GSK3A,PHASE_1,Ly-2090314,Small molecule,0,1
+GSK3B,PHASE_2,Elraglusib,Small molecule,0,2
+GSR,PHASE_3,Carmustine,Small molecule,0,1
+GUCY1A1,PHASE_2_3,Nitroglycerin,Small molecule,0,1
+GUCY1A2,PHASE_2_3,Nitroglycerin,Small molecule,0,1
+GUCY1B1,PHASE_2_3,Nitroglycerin,Small molecule,0,1
+HBA1,PHASE_3,Efaproxiral,Small molecule,0,1
+HBA2,PHASE_3,Efaproxiral,Small molecule,0,1
+HBB,PHASE_3,Efaproxiral,Small molecule,0,1
+HCK,APPROVAL,Bosutinib,Small molecule,0,2
+HCRTR1,PHASE_2,Lemborexant,Small molecule,0,1
+HCRTR2,PHASE_2,Lemborexant,Small molecule,0,1
+HDAC1,PHASE_3,Romidepsin,Protein,1,7
+HDAC10,PHASE_3,Romidepsin,Protein,1,6
+HDAC11,PHASE_3,Romidepsin,Protein,1,6
+HDAC2,PHASE_3,Romidepsin,Protein,1,7
+HDAC3,PHASE_3,Romidepsin,Protein,1,7
+HDAC4,PHASE_3,Romidepsin,Protein,1,6
+HDAC5,PHASE_3,Romidepsin,Protein,1,6
+HDAC6,PHASE_3,Romidepsin,Protein,1,8
+HDAC7,PHASE_3,Romidepsin,Protein,1,6
+HDAC8,PHASE_3,Romidepsin,Protein,1,6
+HDAC9,PHASE_3,Romidepsin,Protein,1,6
+HMGCR,PHASE_3,Atorvastatin,Small molecule,0,6
+HRH1,PHASE_2_3,Diphenhydramine,Small molecule,0,1
+HRH2,PHASE_2_3,Ranitidine,Small molecule,0,3
+HSP90AA1,PHASE_2,Tanespimycin,Small molecule,0,8
+HSP90AB1,PHASE_2,Tanespimycin,Small molecule,0,8
+HSPB1,PHASE_2,Apatorsen Sodium,Oligonucleotide,0,2
+IFNAR1,PHASE_1_2,Peginterferon Alfa-2A,Protein,1,2
+IFNAR2,PHASE_1_2,Peginterferon Alfa-2A,Protein,1,2
+IFNGR1,PHASE_3,Interferon Gamma-1B,Protein,1,1
+IFNGR2,PHASE_3,Interferon Gamma-1B,Protein,1,1
+IGF1,PHASE_2,Xentuzumab,Antibody,1,2
+IGF1R,PHASE_2,Veligrotug,Antibody,1,9
+IGF2,PHASE_2,Xentuzumab,Antibody,1,2
+IL11RA,PHASE_2,Oprelvekin,Protein,1,1
+IL1R1,PHASE_2,Anakinra,Protein,1,1
+IL2RA,PHASE_3,Aldesleukin,Protein,1,4
+IL2RB,PHASE_3,Aldesleukin,Protein,1,4
+IL2RG,PHASE_3,Aldesleukin,Protein,1,4
+IL4R,PHASE_2,Dupilumab,Antibody,1,1
+IL6R,PHASE_3,Tocilizumab,Antibody,1,1
+IMPDH1,APPROVAL,Merimepodib,Small molecule,0,2
+INSR,PHASE_2,Linsitinib,Small molecule,0,3
+IRAK1,PHASE_1_2,Pacritinib,Small molecule,0,1
+ITK,PHASE_2,Pazopanib Hydrochloride,Small molecule,0,2
+JAK1,PHASE_2,Ruxolitinib,Small molecule,0,2
+JAK2,PHASE_2,Ruxolitinib,Small molecule,0,3
+JAK3,PHASE_2,Ruxolitinib,Small molecule,0,1
+KCNJ11,EARLY_PHASE_1,Minoxidil,Small molecule,0,1
+KCNK10,PHASE_2,Sevoflurane,Small molecule,0,1
+KCNK18,PHASE_2,Sevoflurane,Small molecule,0,1
+KCNK2,PHASE_2,Sevoflurane,Small molecule,0,1
+KCNK3,PHASE_2,Sevoflurane,Small molecule,0,1
+KCNK9,PHASE_2,Sevoflurane,Small molecule,0,1
+KDR,APPROVAL,Ramucirumab,Antibody,1,32
+KIF11,PHASE_2,Litronesib,Small molecule,0,2
+KIF5B,PHASE_2,Selpercatinib,Small molecule,0,2
+KIT,PHASE_3,Sunitinib Malate,Small molecule,0,21
+KLKB1,PHASE_1,Aprotinin,Unknown,0,1
+KLRC1,PHASE_2,Monalizumab,Antibody,1,1
+KRAS,PHASE_2,Sotorasib,Small molecule,0,2
+LAG3,PHASE_2_3,Eftilagimod Alfa,Unknown,0,1
+LCK,PHASE_2,Pazopanib Hydrochloride,Small molecule,0,3
+LRP1,PHASE_3,Ang1005,Protein,1,1
+LYN,APPROVAL,Bosutinib,Small molecule,0,2
+MAOA,PHASE_1,Phenelzine Sulfate,Small molecule,0,1
+MAOB,PHASE_1,Phenelzine Sulfate,Small molecule,0,1
+MAP2K1,PHASE_2,Trametinib,Small molecule,0,9
+MAP2K2,PHASE_2,Trametinib,Small molecule,0,9
+MAPK11,PHASE_2,Regorafenib,Small molecule,0,1
+MAPK14,PHASE_2,Ralimetinib,Small molecule,0,1
+MDM2,PHASE_1_2,Idasanutlin,Small molecule,0,1
+MET,PHASE_2,Onartuzumab,Antibody,1,8
+MKNK1,PHASE_2,Tomivosertib,Small molecule,0,1
+MKNK2,PHASE_2,Tomivosertib,Small molecule,0,1
+MLST8,PHASE_2,Indoximod,Small molecule,0,1
+MMP1,PHASE_3,Marimastat,Small molecule,0,3
+MMP12,PHASE_3,Marimastat,Small molecule,0,1
+MMP13,PHASE_2,Rebimastat,Small molecule,0,2
+MMP14,PHASE_2,Rebimastat,Small molecule,0,1
+MMP2,PHASE_3,Marimastat,Small molecule,0,2
+MMP3,PHASE_3,Marimastat,Small molecule,0,1
+MMP7,PHASE_3,Marimastat,Small molecule,0,2
+MMP8,PHASE_2,Rebimastat,Small molecule,0,2
+MMP9,PHASE_3,Andecaliximab,Antibody,1,3
+MPL,PHASE_2,Romiplostim,Protein,1,1
+MS4A1,PHASE_1,Rituximab,Antibody,1,2
+MSLN,PHASE_1,Anetumab Ravtansine,Antibody drug conjugate,1,1
+MST1R,PHASE_2,Crizotinib,Small molecule,0,1
+MT-ND1,PHASE_3,Metformin,Small molecule,0,3
+MT-ND2,PHASE_3,Metformin,Small molecule,0,3
+MT-ND3,PHASE_3,Metformin,Small molecule,0,3
+MT-ND4,PHASE_3,Metformin,Small molecule,0,3
+MT-ND4L,PHASE_3,Metformin,Small molecule,0,3
+MT-ND5,PHASE_3,Metformin,Small molecule,0,3
+MT-ND6,PHASE_3,Metformin,Small molecule,0,3
+MTNR1A,PHASE_2,Melatonin,Small molecule,0,1
+MTNR1B,PHASE_2,Melatonin,Small molecule,0,1
+MTOR,PHASE_3,Gedatolisib,Small molecule,0,12
+MUC1,PHASE_3,Tecemotide,Protein,1,6
+NCSTN,PHASE_2,Rg-4733,Small molecule,0,2
+NDUFA1,PHASE_3,Metformin,Small molecule,0,3
+NDUFA10,PHASE_3,Metformin,Small molecule,0,3
+NDUFA11,PHASE_3,Metformin,Small molecule,0,3
+NDUFA12,PHASE_3,Metformin,Small molecule,0,3
+NDUFA13,PHASE_3,Metformin,Small molecule,0,3
+NDUFA2,PHASE_3,Metformin,Small molecule,0,3
+NDUFA3,PHASE_3,Metformin,Small molecule,0,3
+NDUFA5,PHASE_3,Metformin,Small molecule,0,3
+NDUFA6,PHASE_3,Metformin,Small molecule,0,3
+NDUFA7,PHASE_3,Metformin,Small molecule,0,3
+NDUFA8,PHASE_3,Metformin,Small molecule,0,3
+NDUFA9,PHASE_3,Metformin,Small molecule,0,3
+NDUFAB1,PHASE_3,Metformin,Small molecule,0,3
+NDUFAF1,PHASE_3,Metformin,Small molecule,0,3
+NDUFAF2,PHASE_3,Metformin,Small molecule,0,3
+NDUFAF3,PHASE_3,Metformin,Small molecule,0,3
+NDUFAF4,PHASE_3,Metformin,Small molecule,0,3
+NDUFB1,PHASE_3,Metformin,Small molecule,0,3
+NDUFB10,PHASE_3,Metformin,Small molecule,0,3
+NDUFB11,PHASE_3,Metformin,Small molecule,0,3
+NDUFB2,PHASE_3,Metformin,Small molecule,0,3
+NDUFB3,PHASE_3,Metformin,Small molecule,0,3
+NDUFB4,PHASE_3,Metformin,Small molecule,0,3
+NDUFB5,PHASE_3,Metformin,Small molecule,0,3
+NDUFB6,PHASE_3,Metformin,Small molecule,0,3
+NDUFB7,PHASE_3,Metformin,Small molecule,0,3
+NDUFB8,PHASE_3,Metformin,Small molecule,0,3
+NDUFB9,PHASE_3,Metformin,Small molecule,0,3
+NDUFC1,PHASE_3,Metformin,Small molecule,0,3
+NDUFC2,PHASE_3,Metformin,Small molecule,0,3
+NDUFS1,PHASE_3,Metformin,Small molecule,0,3
+NDUFS2,PHASE_3,Metformin,Small molecule,0,3
+NDUFS3,PHASE_3,Metformin,Small molecule,0,3
+NDUFS4,PHASE_3,Metformin,Small molecule,0,3
+NDUFS5,PHASE_3,Metformin,Small molecule,0,3
+NDUFS6,PHASE_3,Metformin,Small molecule,0,3
+NDUFS7,PHASE_3,Metformin,Small molecule,0,3
+NDUFS8,PHASE_3,Metformin,Small molecule,0,3
+NDUFV1,PHASE_3,Metformin,Small molecule,0,3
+NDUFV2,PHASE_3,Metformin,Small molecule,0,3
+NDUFV3,PHASE_3,Metformin,Small molecule,0,3
+NECTIN4,PHASE_1_2,Enfortumab Vedotin,Antibody drug conjugate,1,1
+NOS1,PHASE_1_2,Tilarginine,Small molecule,0,1
+NOS2,PHASE_1_2,Tilarginine,Small molecule,0,1
+NOS3,PHASE_1_2,Tilarginine,Small molecule,0,1
+NPM1,PHASE_2,Crizotinib,Small molecule,0,1
+NR1H4,PHASE_2,Ursodiol,Small molecule,0,1
+NR3C1,PHASE_3,Mifepristone,Small molecule,0,4
+NT5E,PHASE_2,Oleclumab,Antibody,1,1
+NTRK1,PHASE_2,Regorafenib,Small molecule,0,3
+NTRK2,PHASE_2,Larotrectinib,Small molecule,0,2
+NTRK3,PHASE_2,Larotrectinib,Small molecule,0,2
+ODC1,PHASE_1_2,Eflornithine Hydrochloride,Small molecule,0,2
+OPRD1,PHASE_2,Naltrexone,Small molecule,0,1
+OPRK1,PHASE_2,Naltrexone,Small molecule,0,1
+OPRM1,PHASE_3,Morphine,Small molecule,0,5
+P2RY12,PHASE_2,Clopidogrel,Small molecule,0,1
+PARP1,APPROVAL,Talazoparib Tosylate,Small molecule,0,10
+PARP2,APPROVAL,Talazoparib Tosylate,Small molecule,0,10
+PARP3,PHASE_3,Veliparib,Small molecule,0,3
+PDCD1,PHASE_3,Toripalimab,Antibody,1,15
+PDE10A,PHASE_2,Pentoxifylline,Small molecule,0,1
+PDE1A,PHASE_2,Pentoxifylline,Small molecule,0,1
+PDE1B,PHASE_2,Pentoxifylline,Small molecule,0,1
+PDE1C,PHASE_2,Pentoxifylline,Small molecule,0,1
+PDE2A,PHASE_2,Pentoxifylline,Small molecule,0,1
+PDE3A,PHASE_2,Pentoxifylline,Small molecule,0,1
+PDE3B,PHASE_2,Pentoxifylline,Small molecule,0,1
+PDE4A,PHASE_2,Pentoxifylline,Small molecule,0,1
+PDE4B,PHASE_2,Pentoxifylline,Small molecule,0,1
+PDE4C,PHASE_2,Pentoxifylline,Small molecule,0,1
+PDE4D,PHASE_2,Pentoxifylline,Small molecule,0,1
+PDE5A,PHASE_2,Pentoxifylline,Small molecule,0,1
+PDE6A,PHASE_2,Pentoxifylline,Small molecule,0,1
+PDE6B,PHASE_2,Pentoxifylline,Small molecule,0,1
+PDE6C,PHASE_2,Pentoxifylline,Small molecule,0,1
+PDE6D,PHASE_2,Pentoxifylline,Small molecule,0,1
+PDE6G,PHASE_2,Pentoxifylline,Small molecule,0,1
+PDE6H,PHASE_2,Pentoxifylline,Small molecule,0,1
+PDE7A,PHASE_2,Pentoxifylline,Small molecule,0,1
+PDE7B,PHASE_2,Pentoxifylline,Small molecule,0,1
+PDE8A,PHASE_2,Pentoxifylline,Small molecule,0,1
+PDE8B,PHASE_2,Pentoxifylline,Small molecule,0,1
+PDE9A,PHASE_2,Pentoxifylline,Small molecule,0,1
+PDGFRA,PHASE_3,Sunitinib Malate,Small molecule,0,14
+PDGFRB,PHASE_3,Sunitinib Malate,Small molecule,0,22
+PDPK1,PHASE_1,Ucn-01,Small molecule,0,1
+PGF,PHASE_2,Aflibercept,Protein,1,1
+PGR,APPROVAL,Nomegestrol Acetate,Small molecule,0,9
+PIK3CA,APPROVAL,Alpelisib,Small molecule,0,19
+PIK3CB,PHASE_3,Taselisib,Small molecule,0,14
+PIK3CD,PHASE_3,Taselisib,Small molecule,0,18
+PIK3CG,PHASE_3,Taselisib,Small molecule,0,15
+PIK3R1,PHASE_3,Taselisib,Small molecule,0,13
+PIK3R2,PHASE_3,Taselisib,Small molecule,0,13
+PIK3R3,PHASE_3,Taselisib,Small molecule,0,13
+PIK3R5,PHASE_3,Taselisib,Small molecule,0,13
+PLG,PHASE_1,Aprotinin,Unknown,0,1
+PLK1,PHASE_2,Bi-2536,Small molecule,0,2
+PLK4,PHASE_2,Cfi-400945,Small molecule,0,1
+POLA1,APPROVAL,Gemcitabine Hydrochloride,Small molecule,0,4
+POLA2,APPROVAL,Gemcitabine Hydrochloride,Small molecule,0,4
+POLD1,APPROVAL,Gemcitabine Hydrochloride,Small molecule,0,4
+POLD2,APPROVAL,Gemcitabine Hydrochloride,Small molecule,0,4
+POLD3,APPROVAL,Gemcitabine Hydrochloride,Small molecule,0,4
+POLD4,APPROVAL,Gemcitabine Hydrochloride,Small molecule,0,4
+POLE,APPROVAL,Gemcitabine Hydrochloride,Small molecule,0,4
+POLE2,APPROVAL,Gemcitabine Hydrochloride,Small molecule,0,4
+POLE3,APPROVAL,Gemcitabine Hydrochloride,Small molecule,0,4
+PPARG,PHASE_2,Pioglitazone,Small molecule,0,2
+PPAT,PHASE_2,Mercaptopurine,Small molecule,0,1
+PPIA,PHASE_3,Cyclosporine,Protein,1,1
+PPP2CA,PHASE_1,Lb-100,Small molecule,0,1
+PPP2CB,PHASE_1,Lb-100,Small molecule,0,1
+PPP5C,PHASE_1,Lb-100,Small molecule,0,1
+PRIM1,APPROVAL,Gemcitabine Hydrochloride,Small molecule,0,4
+PRIM2,APPROVAL,Gemcitabine Hydrochloride,Small molecule,0,4
+PRKCA,PHASE_1,Ucn-01,Small molecule,0,1
+PRKCB,PHASE_2,Enzastaurin,Small molecule,0,2
+PRKCD,PHASE_1,Ucn-01,Small molecule,0,1
+PRKCE,PHASE_1,Ucn-01,Small molecule,0,1
+PRKCG,PHASE_1,Ucn-01,Small molecule,0,1
+PRKCH,PHASE_1,Ucn-01,Small molecule,0,1
+PRKCI,PHASE_1,Ucn-01,Small molecule,0,1
+PRKCQ,PHASE_1,Ucn-01,Small molecule,0,1
+PRKCZ,PHASE_1,Ucn-01,Small molecule,0,1
+PRKD1,PHASE_1,Ucn-01,Small molecule,0,1
+PRKD3,PHASE_1,Ucn-01,Small molecule,0,1
+PRMT5,PHASE_2,Pemrametostat,Small molecule,0,1
+PSEN1,PHASE_2,Rg-4733,Small molecule,0,2
+PSEN2,PHASE_2,Rg-4733,Small molecule,0,2
+PSENEN,PHASE_2,Rg-4733,Small molecule,0,2
+PSMA1,PHASE_2,Carfilzomib,Protein,1,3
+PSMA2,PHASE_2,Carfilzomib,Protein,1,3
+PSMA3,PHASE_2,Carfilzomib,Protein,1,3
+PSMA4,PHASE_2,Carfilzomib,Protein,1,3
+PSMA5,PHASE_2,Carfilzomib,Protein,1,3
+PSMA6,PHASE_2,Carfilzomib,Protein,1,3
+PSMA7,PHASE_2,Carfilzomib,Protein,1,3
+PSMA8,PHASE_2,Carfilzomib,Protein,1,3
+PSMB1,PHASE_2,Carfilzomib,Protein,1,3
+PSMB10,PHASE_2,Carfilzomib,Protein,1,3
+PSMB11,PHASE_2,Carfilzomib,Protein,1,3
+PSMB2,PHASE_2,Carfilzomib,Protein,1,3
+PSMB3,PHASE_2,Carfilzomib,Protein,1,3
+PSMB4,PHASE_2,Carfilzomib,Protein,1,3
+PSMB5,PHASE_2,Carfilzomib,Protein,1,3
+PSMB6,PHASE_2,Carfilzomib,Protein,1,3
+PSMB7,PHASE_2,Carfilzomib,Protein,1,3
+PSMB8,PHASE_2,Carfilzomib,Protein,1,3
+PSMB9,PHASE_2,Carfilzomib,Protein,1,3
+PSMC1,PHASE_2,Carfilzomib,Protein,1,3
+PSMC2,PHASE_2,Carfilzomib,Protein,1,3
+PSMC3,PHASE_2,Carfilzomib,Protein,1,3
+PSMC4,PHASE_2,Carfilzomib,Protein,1,3
+PSMC5,PHASE_2,Carfilzomib,Protein,1,3
+PSMC6,PHASE_2,Carfilzomib,Protein,1,3
+PSMD1,PHASE_2,Carfilzomib,Protein,1,3
+PSMD11,PHASE_2,Carfilzomib,Protein,1,3
+PSMD12,PHASE_2,Carfilzomib,Protein,1,3
+PSMD13,PHASE_2,Carfilzomib,Protein,1,3
+PSMD14,PHASE_2,Carfilzomib,Protein,1,3
+PSMD2,PHASE_2,Carfilzomib,Protein,1,3
+PSMD3,PHASE_2,Carfilzomib,Protein,1,3
+PSMD4,PHASE_2,Carfilzomib,Protein,1,3
+PSMD6,PHASE_2,Carfilzomib,Protein,1,3
+PSMD7,PHASE_2,Carfilzomib,Protein,1,3
+PSMD8,PHASE_2,Carfilzomib,Protein,1,3
+PTGER4,PHASE_2,Grapiprant,Small molecule,0,1
+PTGS1,PHASE_2_3,Aspirin,Small molecule,0,3
+PTGS2,PHASE_3,Celecoxib,Small molecule,0,6
+PTHLH,PHASE_1_2,Cal,Unknown,0,1
+PTK6,PHASE_2,Vandetanib,Small molecule,0,1
+RAF1,PHASE_3,Sorafenib,Small molecule,0,3
+RARA,PHASE_3,Tretinoin,Small molecule,0,2
+RARB,PHASE_3,Tretinoin,Small molecule,0,2
+RARG,PHASE_3,Tretinoin,Small molecule,0,2
+RBX1,PHASE_2,Thalidomide,Small molecule,0,2
+RET,PHASE_3,Sunitinib Malate,Small molecule,0,10
+ROR1,PHASE_1,Cirmtuzumab,Antibody,1,1
+ROS1,PHASE_2,Entrectinib,Small molecule,0,2
+RPS6KB1,PHASE_1_2,Ly-2780301,Unknown,0,2
+RPS6KB2,PHASE_1_2,Ly-2780301,Unknown,0,2
+RPTOR,PHASE_2,Indoximod,Small molecule,0,1
+RRM1,APPROVAL,Gemcitabine Hydrochloride,Small molecule,0,4
+RRM2,APPROVAL,Gemcitabine Hydrochloride,Small molecule,0,4
+RRM2B,APPROVAL,Gemcitabine Hydrochloride,Small molecule,0,4
+RXRA,PHASE_2,Bexarotene,Small molecule,0,3
+RXRB,PHASE_2,Bexarotene,Small molecule,0,3
+RXRG,PHASE_2,Bexarotene,Small molecule,0,3
+SCN10A,PHASE_3,Lidocaine,Small molecule,0,2
+SCN11A,PHASE_3,Lidocaine,Small molecule,0,2
+SCN1A,PHASE_3,Lidocaine,Small molecule,0,2
+SCN2A,PHASE_3,Lidocaine,Small molecule,0,2
+SCN3A,PHASE_3,Lidocaine,Small molecule,0,2
+SCN4A,PHASE_3,Lidocaine,Small molecule,0,4
+SCN5A,PHASE_3,Lidocaine,Small molecule,0,2
+SCN7A,PHASE_3,Lidocaine,Small molecule,0,2
+SCN8A,PHASE_3,Lidocaine,Small molecule,0,2
+SCN9A,PHASE_3,Lidocaine,Small molecule,0,2
+SCNN1A,PHASE_2,Amiloride,Small molecule,0,1
+SCNN1B,PHASE_2,Amiloride,Small molecule,0,1
+SCNN1G,PHASE_2,Amiloride,Small molecule,0,1
+SEM1,PHASE_2,Carfilzomib,Protein,1,3
+SEMA4D,PHASE_1,Pepinemab,Antibody,1,1
+SERPINC1,PHASE_3,Dalteparin Sodium,Oligosaccharide,0,1
+SLC39A6,PHASE_2,Ladiratuzumab Vedotin,Antibody drug conjugate,1,1
+SLC5A2,PHASE_2,Dapagliflozin,Small molecule,0,1
+SLC6A2,APPROVAL,Nomifensine,Small molecule,0,3
+SLC6A3,APPROVAL,Nomifensine,Small molecule,0,3
+SLC6A4,APPROVAL,Nomifensine,Small molecule,0,5
+SMO,PHASE_2,Vismodegib,Small molecule,0,2
+SRC,APPROVAL,Bosutinib,Small molecule,0,5
+SRMS,PHASE_2,Dasatinib Anhydrous,Small molecule,0,1
+SSTR1,PHASE_3,Octreotide Acetate,Protein,1,2
+SSTR2,PHASE_3,Octreotide Acetate,Protein,1,4
+SSTR3,PHASE_3,Octreotide Acetate,Protein,1,2
+SSTR4,PHASE_3,Octreotide Acetate,Protein,1,3
+SSTR5,PHASE_3,Octreotide Acetate,Protein,1,4
+TACSTD2,APPROVAL,Sacituzumab Govitecan,Antibody drug conjugate,1,2
+TEK,PHASE_2,Vandetanib,Small molecule,0,3
+TERT,PHASE_2,Imetelstat Sodium,Unknown,0,2
+TGFB1,PHASE_2,Fresolimumab,Antibody,1,2
+TGFB2,PHASE_2,Fresolimumab,Antibody,1,2
+TGFB3,PHASE_2,Fresolimumab,Antibody,1,2
+TGFBR1,PHASE_2,Galunisertib,Small molecule,0,2
+TIGIT,PHASE_2,Ociperlimab,Antibody,1,1
+TLR3,PHASE_1_2,Rintatolimod,Unknown,0,1
+TLR7,PHASE_3,Hydroxychloroquine,Small molecule,0,3
+TLR9,PHASE_3,Hydroxychloroquine,Small molecule,0,2
+TNC,PHASE_1_2,Tenatumomab,Antibody,1,2
+TNFRSF10B,PHASE_2,Tigatuzumab,Antibody,1,1
+TNFRSF4,PHASE_1,Medi-6469,Unknown,0,1
+TNFRSF9,PHASE_2,Utomilumab,Antibody,1,1
+TNFSF11,APPROVAL,Denosumab,Antibody,1,1
+TNKS,PHASE_2,2X-121,Small molecule,0,1
+TNKS2,PHASE_2,2X-121,Small molecule,0,1
+TOP1,APPROVAL,Trastuzumab Deruxtecan,Antibody drug conjugate,1,14
+TOP2A,APPROVAL,Gancotamab,Antibody,1,13
+TOP2B,APPROVAL,Dexrazoxane Hydrochloride,Small molecule,0,6
+TP53,PHASE_2,Contusugene Ladenovec,Gene,0,2
+TUBA1A,APPROVAL,Trastuzumab Emtansine,Antibody drug conjugate,1,30
+TUBA1B,APPROVAL,Trastuzumab Emtansine,Antibody drug conjugate,1,30
+TUBA1C,APPROVAL,Trastuzumab Emtansine,Antibody drug conjugate,1,30
+TUBA3C,APPROVAL,Trastuzumab Emtansine,Antibody drug conjugate,1,30
+TUBA3E,APPROVAL,Trastuzumab Emtansine,Antibody drug conjugate,1,30
+TUBA4A,APPROVAL,Trastuzumab Emtansine,Antibody drug conjugate,1,30
+TUBB,APPROVAL,Trastuzumab Emtansine,Antibody drug conjugate,1,31
+TUBB1,APPROVAL,Trastuzumab Emtansine,Antibody drug conjugate,1,31
+TUBB2A,APPROVAL,Trastuzumab Emtansine,Antibody drug conjugate,1,31
+TUBB2B,APPROVAL,Trastuzumab Emtansine,Antibody drug conjugate,1,31
+TUBB3,APPROVAL,Trastuzumab Emtansine,Antibody drug conjugate,1,31
+TUBB4A,APPROVAL,Trastuzumab Emtansine,Antibody drug conjugate,1,31
+TUBB4B,APPROVAL,Trastuzumab Emtansine,Antibody drug conjugate,1,31
+TUBB6,APPROVAL,Trastuzumab Emtansine,Antibody drug conjugate,1,31
+TUBB8,APPROVAL,Trastuzumab Emtansine,Antibody drug conjugate,1,31
+TUBB8B,PHASE_2,Abt-751,Small molecule,0,1
+TXNRD1,PHASE_2,Arsenic Trioxide,Small molecule,0,1
+TYK2,PHASE_2,Ruxolitinib,Small molecule,0,1
+TYMP,PHASE_2,Tipiracil,Small molecule,0,1
+TYMS,APPROVAL,Capecitabine,Small molecule,0,5
+VDR,PHASE_3,Ergocalciferol,Small molecule,0,5
+VEGFA,APPROVAL,Bevacizumab,Antibody,1,2
+WEE1,PHASE_1,Azenosertib,Small molecule,0,1
+WT1,PHASE_1_2,Galinpepimut-S,Unknown,0,1
+XPO1,PHASE_1_2,Selinexor,Small molecule,0,1
+YES1,PHASE_2,Dasatinib Anhydrous,Small molecule,0,1

@@ -1,0 +1,10 @@
+way,review_at_patients,places_changing_hands,first_time_alerts,alerts_ending_in_final_top_pct,alerts_ending_in_twice_the_top_pct,confirmed2,confirmed2_in_final_top_pct,confirmed2_in_twice_the_top_pct,confirmed3,confirmed3_in_final_top_pct,confirmed3_in_twice_the_top_pct
+random,150,6.3,6.3,36.94,62.01,,,,,,
+random,200,5.38,4.33,44.66,72.86,3.6,48.0,75.31,,,
+random,300,6.31,4.43,60.62,92.15,2.13,68.67,91.84,2.13,69.55,91.35
+guided,150,6.37,6.37,38.85,64.51,,,,,,
+guided,200,5.39,4.24,47.55,74.34,3.6,50.42,75.9,,,
+guided,300,6.27,4.47,64.27,91.59,2.19,72.74,89.75,2.08,73.87,89.34
+subtype,150,6.24,6.24,38.77,62.22,,,,,,
+subtype,200,5.22,4.23,42.24,71.71,3.67,50.55,74.1,,,
+subtype,300,6.21,4.47,61.47,92.89,2.12,66.95,93.2,2.21,70.91,93.04

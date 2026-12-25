@@ -1,0 +1,23 @@
+dataset,archive_patients,chosen_patients,observed_fewer_pct,predicted_fewer_pct,large_archive_fewer_pct,less_common_outcome_pct
+I-SPY2 (GEO GSE194040),986,100,28.66,25.12,25.21,32.35
+I-SPY2 (GEO GSE194040),986,150,27.63,25.19,25.21,32.35
+I-SPY2 (GEO GSE194040),986,200,24.71,25.2,25.21,32.35
+I-SPY2 (GEO GSE194040),986,300,27.82,25.19,25.21,32.35
+I-SPY2 (GEO GSE194040),986,400,26.88,24.63,25.21,32.35
+I-SPY2 (GEO GSE194040),986,500,24.8,22.44,25.21,32.35
+I-SPY2 (GEO GSE194040),986,600,20.62,19.46,25.21,32.35
+I-SPY2 (GEO GSE194040),986,800,10.89,11.32,25.21,32.35
+Hatzis et al. 2011 (GEO GSE25066),482,100,46.51,50.52,50.53,20.33
+Hatzis et al. 2011 (GEO GSE25066),482,150,45.94,47.7,50.53,20.33
+Hatzis et al. 2011 (GEO GSE25066),482,200,39.94,42.3,50.53,20.33
+Hatzis et al. 2011 (GEO GSE25066),482,300,27.91,29.28,50.53,20.33
+Hatzis et al. 2011 (GEO GSE25066),482,400,12.54,13.82,50.53,20.33
+"Spatial cohort, outcome at 10 years",364,100,3.57,12.36,12.41,38.46
+"Spatial cohort, outcome at 10 years",364,150,5.58,12.39,12.41,38.46
+"Spatial cohort, outcome at 10 years",364,200,4.95,12.39,12.41,38.46
+"Spatial cohort, outcome at 10 years",364,300,4.09,8.03,12.41,38.46
+"Spatial cohort, outcome at 5 years",476,100,39.22,48.27,48.29,19.12
+"Spatial cohort, outcome at 5 years",476,150,38.99,47.06,48.29,19.12
+"Spatial cohort, outcome at 5 years",476,200,34.99,42.08,48.29,19.12
+"Spatial cohort, outcome at 5 years",476,300,26.24,28.69,48.29,19.12
+"Spatial cohort, outcome at 5 years",476,400,13.02,12.92,48.29,19.12

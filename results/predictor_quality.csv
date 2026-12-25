@@ -1,0 +1,15 @@
+predictor,auc,simulated,rule,fewer_pct_mean,fewer_pct_min,fewer_pct_max,weighted_fewer_pct_mean,weighted_fewer_pct_min,weighted_fewer_pct_max,trial
+Subtype alone,0.5,False,,5.47,2.89,9.53,5.47,2.89,9.53,ispy2
+Response known,1.0,False,,27.14,24.71,28.66,27.14,24.71,28.66,ispy2
+"MammaPrint risk class, known before treatment",0.59,False,chase,9.1,3.72,27.02,3.87,-33.26,35.7,ispy2
+"Simulated predictor, AUC 0.60",0.6,True,chase,6.27,2.58,10.92,-86.86,-128.34,-40.31,ispy2
+"Simulated predictor, AUC 0.70",0.7,True,chase,12.82,8.21,15.76,-71.96,-102.61,-31.2,ispy2
+"Simulated predictor, AUC 0.80",0.8,True,chase,20.8,13.64,23.31,-62.13,-95.55,-31.14,ispy2
+"Simulated predictor, AUC 0.90",0.9,True,chase,22.0,11.08,25.75,-64.96,-100.7,-36.48,ispy2
+"Simulated predictor, AUC 0.95",0.95,True,chase,26.05,24.21,27.59,-46.75,-78.87,-24.57,ispy2
+"MammaPrint risk class, known before treatment",0.59,False,weighted,13.82,12.41,15.45,6.52,1.81,9.81,ispy2
+"Simulated predictor, AUC 0.60",0.6,True,weighted,4.14,1.24,6.29,3.58,1.14,6.34,ispy2
+"Simulated predictor, AUC 0.70",0.7,True,weighted,2.61,-6.75,7.26,1.44,-7.86,5.22,ispy2
+"Simulated predictor, AUC 0.80",0.8,True,weighted,6.8,2.14,8.58,5.7,2.22,7.55,ispy2
+"Simulated predictor, AUC 0.90",0.9,True,weighted,15.56,9.06,20.16,13.9,8.39,18.86,ispy2
+"Simulated predictor, AUC 0.95",0.95,True,weighted,14.68,8.43,18.46,13.28,8.36,15.4,ispy2

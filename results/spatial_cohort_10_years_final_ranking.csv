@@ -1,0 +1,145 @@
+rank,measurement,score
+1,c-Caspase3 | stroma cells,0.4366
+2,c-Caspase3 | stroma cells at the border,0.4025
+3,Ki-67 | tumour cells at the border,0.3951
+4,CK5 | stroma cells,0.3894
+5,Ki-67 | tumour cells,0.3806
+6,CD57 | stroma cells,0.3784
+7,HLA-ABC | stroma cells,0.3723
+8,PD-1 | stroma cells at the border,0.3708
+9,CD11c | stroma cells,0.3696
+10,Ki-67 | stroma cells,0.3674
+11,CD4 | stroma cells,0.3511
+12,CD163 | stroma cells at the border,0.349
+13,CD163 | stroma cells,0.3444
+14,CD16 | stroma cells,0.343
+15,GITR | stroma cells at the border,0.3426
+16,CD4 | stroma cells at the border,0.3423
+17,PD-1 | stroma cells,0.3414
+18,HLA-ABC | stroma cells at the border,0.3414
+19,CD4 | tumour cells at the border,0.3384
+20,ER | stroma cells,0.3379
+21,CD4 | tumour cells,0.3367
+22,B2M | stroma cells,0.3334
+23,CD57 | stroma cells at the border,0.328
+24,ER | stroma cells at the border,0.3261
+25,PD-1 | tumour cells,0.3199
+26,PD-1 | tumour cells at the border,0.3153
+27,CD16 | stroma cells at the border,0.3132
+28,GITR | stroma cells,0.3093
+29,Ki-67 | stroma cells at the border,0.3043
+30,B2M | stroma cells at the border,0.3029
+31,CD11c | stroma cells at the border,0.2964
+32,CD163 | tumour cells at the border,0.2935
+33,HER2 (D8F12) | stroma cells,0.2883
+34,OX40 | stroma cells,0.2805
+35,ICOS | tumour cells,0.2762
+36,CK5 | stroma cells at the border,0.2696
+37,B2M | tumour cells at the border,0.2696
+38,ICOS | tumour cells at the border,0.2686
+39,ICOS | stroma cells,0.2655
+40,FOXP3 | stroma cells,0.2653
+41,HER2 (D8F12) | stroma cells at the border,0.2647
+42,HER2 (3B5) | stroma cells,0.2637
+43,CD11c | tumour cells,0.259
+44,HLA-ABC | tumour cells at the border,0.2583
+45,CD31-vWF | tumour cells,0.2563
+46,B2M | tumour cells,0.2558
+47,CD163 | tumour cells,0.2502
+48,CD11c | tumour cells at the border,0.2499
+49,CD3 | stroma cells at the border,0.2471
+50,panCK | stroma cells,0.2458
+51,CD8 | stroma cells,0.2451
+52,CD57 | tumour cells at the border,0.2443
+53,HLA-ABC | tumour cells,0.2435
+54,CD3 | stroma cells,0.2415
+55,CD31-vWF | tumour cells at the border,0.2414
+56,CD16 | tumour cells at the border,0.2408
+57,CD31-vWF | stroma cells at the border,0.2397
+58,FSP1 | stroma cells,0.2337
+59,ICOS | stroma cells at the border,0.2334
+60,FOXP3 | stroma cells at the border,0.2315
+61,CD57 | tumour cells,0.2311
+62,FSP1 | stroma cells at the border,0.2284
+63,CD45RA | stroma cells,0.2279
+64,OX40 | stroma cells at the border,0.2229
+65,CD8 | stroma cells at the border,0.2185
+66,CD38 | stroma cells,0.2185
+67,CD31-vWF | stroma cells,0.217
+68,GITR | tumour cells at the border,0.2168
+69,HER2 (3B5) | stroma cells at the border,0.2163
+70,CD16 | tumour cells,0.2155
+71,GITR | tumour cells,0.2138
+72,HER2 (D8F12) | tumour cells,0.2096
+73,CD45RA | stroma cells at the border,0.2073
+74,FSP1 | tumour cells at the border,0.2016
+75,CD68 | stroma cells,0.1973
+76,panCK | stroma cells at the border,0.1954
+77,HER2 (D8F12) | tumour cells at the border,0.1921
+78,CD68 | stroma cells at the border,0.1902
+79,CXCL12 | stroma cells,0.1878
+80,CD45RA | tumour cells,0.1866
+81,FSP1 | tumour cells,0.1835
+82,CD3 | tumour cells,0.1763
+83,FOXP3 | tumour cells at the border,0.1725
+84,Podoplanin | stroma cells,0.171
+85,CD38 | stroma cells at the border,0.1684
+86,CD3 | tumour cells at the border,0.1671
+87,CD45RA | tumour cells at the border,0.1655
+88,FOXP3 | tumour cells,0.1634
+89,PDGFRB | stroma cells,0.1626
+90,CD20 | tumour cells,0.1614
+91,CD8 | tumour cells,0.1576
+92,CD8 | tumour cells at the border,0.1547
+93,CD20 | tumour cells at the border,0.1468
+94,CD38 | tumour cells,0.1413
+95,CK8-18 | stroma cells,0.1406
+96,ER | tumour cells,0.1404
+97,ER | tumour cells at the border,0.1366
+98,HER2 (3B5) | tumour cells,0.1357
+99,CD38 | tumour cells at the border,0.1321
+100,c-Caspase3 | tumour cells at the border,0.1298
+101,CXCL12 | stroma cells at the border,0.127
+102,c-Caspase3 | tumour cells,0.1251
+103,HER2 (3B5) | tumour cells at the border,0.121
+104,OX40 | tumour cells at the border,0.1083
+105,CD20 | stroma cells at the border,0.1066
+106,Podoplanin | stroma cells at the border,0.1057
+107,CD45RO | stroma cells,0.1048
+108,HLA-DR | tumour cells,0.1009
+109,OX40 | tumour cells,0.0991
+110,HLA-DR | tumour cells at the border,0.0984
+111,CD20 | stroma cells,0.0905
+112,HLA-DR | stroma cells,0.0901
+113,PDGFRB | stroma cells at the border,0.0852
+114,CD15 | stroma cells,0.0826
+115,CK8-18 | stroma cells at the border,0.0826
+116,CD68 | tumour cells at the border,0.0819
+117,PDGFRB | tumour cells,0.074
+118,CK5 | tumour cells at the border,0.0727
+119,PDGFRB | tumour cells at the border,0.0716
+120,CD15 | stroma cells at the border,0.0664
+121,CD15 | tumour cells,0.0626
+122,Caveolin-1 | tumour cells,0.0625
+123,HLA-DR | stroma cells at the border,0.0541
+124,CD15 | tumour cells at the border,0.0496
+125,CD68 | tumour cells,0.048
+126,CD45RO | stroma cells at the border,0.043
+127,Caveolin-1 | stroma cells at the border,0.0427
+128,CK5 | tumour cells,0.0323
+129,panCK | tumour cells at the border,0.0311
+130,Caveolin-1 | tumour cells at the border,0.0299
+131,Caveolin-1 | stroma cells,0.0276
+132,panCK | tumour cells,0.023
+133,SMA | stroma cells,0.0015
+134,CXCL12 | tumour cells,-0.0185
+135,CXCL12 | tumour cells at the border,-0.0291
+136,CK8-18 | tumour cells at the border,-0.0342
+137,Podoplanin | tumour cells at the border,-0.0415
+138,CK8-18 | tumour cells,-0.0445
+139,Podoplanin | tumour cells,-0.0545
+140,SMA | stroma cells at the border,-0.0639
+141,CD45RO | tumour cells at the border,-0.1513
+142,CD45RO | tumour cells,-0.1546
+143,SMA | tumour cells at the border,-0.2033
+144,SMA | tumour cells,-0.2089
