@@ -58,7 +58,7 @@ from the archive's counts alone, with no expression data. Measured and forecast 
 |---|---|---|---|---|
 | I-SPY2 | 986 | 32% | 27% (25 to 29) | 25% |
 | Second trial | 482 | 20% | 40% (28 to 47) | 42% |
-| Spatial cohort, outcome at 10 years | 364 | 39% | 5% (4 to 6) | 11% |
+| Spatial cohort, outcome at 10 years | 364 | 38% | 5% (4 to 6) | 11% |
 | Spatial cohort, outcome at 5 years | 476 | 19% | 35% (26 to 39) | 42% |
 
 Over all 22 review sizes of these replays the forecast is off by 3.6 points on average (correlation 0.96). It was too high on the spatial cohort, by up to 9 points.

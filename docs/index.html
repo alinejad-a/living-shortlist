@@ -679,7 +679,8 @@ function cohortTable(S, id){          // a chosen cohort against a random one, r
       `<td class="r num">${fmt(f2)} (${fmt(100 * f2 / b.random)}%)</td><td class="r num">${pct(S.decisions.random.decided_once_number_one_rejected_pct[j])}</td><td class="r num">${pct(S.decisions.guided.decided_once_number_one_rejected_pct[j])}</td></tr>`; });
   $(id).innerHTML = h; return fewer;
 }
-const SPK = Object.keys(D.spatial || {});
+const SPBASE = Object.keys(D.spatial || {})[0];                                                   // the outcome the "other choices" runs belong to
+const SPK = Object.keys(D.spatial || {}).sort((a, b) => parseFloat(a) - parseFloat(b));           // shortest follow-up first: it opens by default
 let spWhich = SPK[0];
 function seg(el, options, value, onPick){
   el.innerHTML = options.map(([k, v]) => `<button type="button" data-k="${esc(k)}" aria-pressed="${k === value}">${esc(v)}</button>`).join("");
@@ -696,8 +697,8 @@ function spatialCard(){
     `The loss of targets does not depend on the outcome window: at the ${m.reviews[0]}-patient review ${fmt(R.decided_once_final_top_rejected[0], 1)} of the final top ${m.shortlist} are rejected, and the eventual number one in ${pct(R.decided_once_number_one_rejected_pct[0])} of replays.`;
   $("spTop").textContent = "Top of the final ranking: " + S.final.slice(0, 6).map(f => f.name.replace(" | ", " in ")).join("; ") + ". These are known markers of cell death, proliferation and immune cells, as expected from a 36-protein panel.";
   const V = D.spatial_robustness;
-  if(V && spWhich === SPK[0]){
-    let h = `<tr><th>The ${esc(SPK[0].replace(" years", "-year"))} replay under other choices</th><th class="r">Measurements</th><th class="r">Shortlist</th><th class="r">Fewer patients for the same shortlist</th><th class="r">Final-top targets rejected at 100</th><th class="r">Number one rejected at 100</th></tr>`;
+  if(V && spWhich === SPBASE){
+    let h = `<tr><th>The ${esc(SPBASE.replace(" years", "-year"))} replay under other choices</th><th class="r">Measurements</th><th class="r">Shortlist</th><th class="r">Fewer patients for the same shortlist</th><th class="r">Final-top targets rejected at 100</th><th class="r">Number one rejected at 100</th></tr>`;
     V.forEach((r, i) => { h += `<tr${i ? "" : ' style="color:var(--good)"'}><td>${esc(r.variant)}</td><td class="r num">${r.measurements}</td><td class="r num">top ${r.shortlist}</td><td class="r num">${fmt(r.fewer_pct_mean)}% <span style="color:var(--muted)">(${fmt(r.fewer_pct_min)} to ${fmt(r.fewer_pct_max)})</span></td><td class="r num">${fmt(r.final_top_rejected_at_100_pct)}%</td><td class="r num">${fmt(r.number_one_rejected_at_100_pct)}%</td></tr>`; });
     $("spRobust").innerHTML = h;
   } else $("spRobust").innerHTML = "";

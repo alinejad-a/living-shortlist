@@ -873,7 +873,7 @@ def write_outputs(r, checks, robust, second, predictors, out_results, out_docs, 
                                             for i in np.argsort(s["final"])[:s["shortlist"]]])
                          for label, s in (spatial or {}).items()},
                 spatial_robustness=None if spatial_robust is None else json.loads(spatial_robust.round(1).to_json(orient="records")),
-                predicted=None if predicted is None else json.loads(predicted.round(1).to_json(orient="records")),
+                predicted=None if predicted is None else json.loads(predicted.round(2).to_json(orient="records")),
                 adjusted=None if adjusted is None else json.loads(adjusted.round(2).to_json(orient="records")),
                 known=None if known is None else dict(summary=known[1], reviews=r["reviews"][:-1],
                                                       second_reviews=None if second is None else second["reviews"][:-1],
