@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Living shortlist: the same shortlist with fewer patients, and a measure of how far a small shortlist can be trusted"
+type: software
+authors:
+  - given-names: Alireza
+    family-names: Alinejad Lashkariani
+version: 1.0.0
+date-released: "2026-12-25"
+license: MIT
+repository-code: "https://github.com/alinejad-a/living-shortlist"
+url: "https://alinejad-a.github.io/living-shortlist/"
+keywords:
+  - computational biology
+  - target discovery
+  - cohort selection
+  - two-phase sampling
+  - spatial omics

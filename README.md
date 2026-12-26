@@ -10,6 +10,8 @@ Small shortlists are unstable in every cohort. What they do not support: that th
 
 **Live demo:** https://alinejad-a.github.io/living-shortlist/
 
+[![300 chosen patients reach the same shortlist as 416 patients taken as they come](docs/preview.png)](https://alinejad-a.github.io/living-shortlist/)
+
 Built by Alireza Alinejad. This is the second demo in a series. The first one, a target dossier that rebuilds itself, is at https://github.com/alinejad-a/target-dossier-demo.
 
 ## The problem
@@ -358,3 +360,17 @@ The small input tables are in `data/`:
   Rueda et al., Nature 2019). cBioPortal makes its data available under the Open Database License; `data/spatial_cohort_clinical.csv` is offered under the same licence.
 - Drug targets: Open Targets Platform (https://platform.opentargets.org), drugs and clinical candidates for breast cancer (MONDO_0007254) with their targets, released under CC0.
 - Surface proteins: the five database columns of the table in Zenodo record 24853723 (doi:10.5281/zenodo.24853723, CC0). No other column of that table is used.
+
+## Licence
+
+The code and the page are under the MIT licence, see `LICENSE`. The tables in `data/` keep the terms of their sources, listed above:
+
+| Table | Terms |
+|---|---|
+| `spatial_cohort_measurements.tsv.gz` | CC BY 4.0, derived from Zenodo record 5850952 |
+| `spatial_cohort_clinical.csv` | Open Database License, from cBioPortal |
+| `breast_cancer_drug_targets.csv` | CC0, from the Open Targets Platform |
+| `surface_genes.csv` | CC0, from Zenodo record 24853723 |
+| `clinical.csv`, `gse25066_clinical.csv` | sample records of NCBI GEO, see NCBI's notice above |
+
+To cite this work, use the "Cite this repository" button on GitHub or the file `CITATION.cff`.
